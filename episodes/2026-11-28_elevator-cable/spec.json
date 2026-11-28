@@ -1,0 +1,331 @@
+{
+ "workflow": "v4",
+ "title": "What happens if an elevator cable snaps?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261128-016",
+ "slot_date": "2026-11-28",
+ "slot": "B",
+ "environment": "hoistway",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "What happens if an elevator cable snaps?",
+  "audience_reason": "Almost everyone rides elevators and has seen the movie plunge; the real answer is a chain of hidden, purely mechanical safety layers most riders never picture, and elevator-safety explainers are breaking out (IG 5.0M, 24x creator median, measured Nov 26 in the trend bank).",
+  "editorial_contribution": {
+   "type": "visual model (build-up from parts)",
+   "statement": "We build the hoistway one safety layer at a time from Otis, TK Elevator and HowStuffWorks descriptions: several hoist ropes where one is usually enough, a separate governor rope loop, flyweights that swing out with speed and trip a clamp, the stopped rope yanking the safeties onto the guide rails, pit buffers, and the 1854 spring-on-toothed-rails catch it all grew from."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "In a concrete hoistway cutaway, one of four hoist ropes snaps with a spark while a red ghost 'movie version' car plunges and the real car stays put; a close-up counts six ropes in and leaves one yellow; a side cutaway lights up the governor rope loop between a top wheel and a pit wheel, tied to the car; inside the governor wheel, flyweights swing out as the spin and a speed bar rise until a jaw clamps the rope; the shaft walls scroll past the moving car until the stopped governor rope lifts a lever and wedges clamp both guide rails with sparks; the car settles onto pit buffers; on paper, an 1854 platform lift's rope is cut and a spring catches toothed wooden rails; the shaft returns with the governor loop in yellow.",
+  "cover_composition": {
+   "type": "diagram_hero",
+   "layout": "top",
+   "environment": "hoistway",
+   "text_amount": "two short lines",
+   "main_object": "hoistway cutaway with a snapping rope spark, the car held and the governor loop in yellow"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: a generic traction (cable) elevator, simplified; six ropes drawn as an example within the sourced 4-8; flyweight governor shown (Otis/HowStuffWorks description; other governor designs exist); safeties drawn as wedges (generic); buffers drawn as springs (illustration; types vary); the 1854 drop height is illustrative; the speed bar is illustrative. No rope safety factor, stopping distance or accident statistics are stated (single-source or unverified).",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic shaft, car, sheaves, governor, wooden tower and a plain silhouette (not a likeness of Otis); no logos or real elevator designs; Inter (OFL); narration Kokoro bf_isabella (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "BB-20261123-009 How does an aircraft carrier stop a landing jet? (also build-up from parts and a braking mechanism, but a v3 infographic of arresting wires; this is a v4 cutaway of an elevator's layered safety chain)",
+   "BB-20261127-014 Why does airport security swab your hands? (also a cutaway of a hidden machine, but a journey of one particle; this one stacks independent safety layers)"
+  ],
+  "render_review_status": "qa_passed (52.2 s, qa-report pass_, 0 layout issues, fact-check PASS r2, editorial gate PASS)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "hoistway cutaway: one hoist rope snaps with a spark; a ghost 'movie version' car falls, the real car stays",
+   "changes": [
+    "rope snaps on 'snaps'",
+    "ghost car falls",
+    "chip 'real elevator: still hanging' on 'Real elevators'"
+   ],
+   "explain": {
+    "understand": "the myth: one snapped cable means a plunge; real elevators are designed for it",
+    "objects": "shaft, sheave, 4 ropes, car, counterweight, ghost car",
+    "change": "one rope breaks, ghost car falls, real car stays",
+    "cause": "the remaining ropes still hold the car",
+    "text": [
+     "ELEVATOR SHAFT · ILLUSTRATION",
+     "the movie version",
+     "real elevator: still hanging"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "snaps",
+     "sound": "crack"
+    },
+    {
+     "at": "plunges",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "In movies, the cable snaps and the car plunges. Real elevators are built for that moment.",
+   "caption": "In movies,|the cable snaps|and the car plunges.|Real elevators|are built|for that moment.",
+   "params": {
+    "fn": "el_hook",
+    "snap_at": "snaps",
+    "real_at": "Real elevators"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.06,
+   "subject": "car top with six hoist ropes counted in; five dim, one turns yellow",
+   "changes": [
+    "ropes appear one by one",
+    "'4 to 8 steel ropes'",
+    "five dim, one yellow on 'any one'"
+   ],
+   "explain": {
+    "understand": "layer 1: redundancy; there are several ropes and one is usually enough",
+    "objects": "car, crosshead, six ropes (within 4-8)",
+    "change": "ropes counted in, then one highlighted",
+    "cause": "each rope is sized with a big margin",
+    "text": [
+     "LAYER 1 · HOIST ROPES",
+     "4 to 8 steel ropes",
+     "usually 1 can hold the car",
+     "Source: HowStuffWorks; Otis"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "any one",
+     "sound": "pop"
+    }
+   ],
+   "tts": "Most cable elevators hang from four to eight steel ropes. Usually, any one could hold the car.",
+   "caption": "Most cable elevators|hang from|four to eight|steel ropes.|Usually, any one|could hold the car.",
+   "params": {
+    "fn": "el_ropes",
+    "one_at": "any one"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "side cutaway: governor wheel at the top and tension wheel in the pit with a rope loop tied to the car, turning yellow",
+   "changes": [
+    "car moves",
+    "governor loop turns yellow on 'a wheel'",
+    "labels"
+   ],
+   "explain": {
+    "understand": "layer 2: a second, separate rope loop moves with the car and drives the governor wheel",
+    "objects": "shaft, hoist ropes, car, governor wheel, tension wheel, governor rope",
+    "change": "the loop lights up and runs with the car",
+    "cause": "the rope is tied to the car, so the wheel turns at the car's speed",
+    "text": [
+     "LAYER 2 · THE GOVERNOR",
+     "governor",
+     "its own rope loop"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "a wheel",
+     "sound": "swoosh_up"
+    }
+   ],
+   "tts": "But what if the car falls too fast anyway? A separate rope loops over a wheel called the governor.",
+   "caption": "But what if|the car falls|too fast anyway?|A separate rope|loops over a wheel|called the governor.",
+   "params": {
+    "fn": "el_gov",
+    "show_at": "a wheel"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.05,
+   "subject": "governor wheel close-up: spin speeds up, two flyweights swing outward, a jaw clamps the rope",
+   "changes": [
+    "spin and speed bar rise",
+    "flyweights swing out",
+    "clamp closes on 'trip a clamp', rope stops"
+   ],
+   "explain": {
+    "understand": "overspeed makes centrifugal flyweights trip a clamp that grabs the governor rope",
+    "objects": "governor wheel, two flyweights, rope, clamp jaw, speed bar",
+    "change": "speed up, weights out, clamp shut",
+    "cause": "centrifugal force on the flyweights",
+    "text": [
+     "INSIDE THE GOVERNOR · SIMPLIFIED",
+     "flyweights",
+     "clamp",
+     "car speed"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "faster spin",
+     "sound": "riser"
+    },
+    {
+     "at": "trip a clamp",
+     "sound": "clink"
+    }
+   ],
+   "tts": "Faster car, faster spin... until weights inside swing out and trip a clamp on that rope.",
+   "caption": "Faster car,|faster spin...|until weights inside|swing out|and trip a clamp|on that rope.",
+   "params": {
+    "fn": "el_fly",
+    "clamp_at": "trip a clamp"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "car between two guide rails; walls scroll (moving), lever lifts wedges that clamp the rails with sparks; motion stops",
+   "changes": [
+    "shaft scrolls = car moving",
+    "lever lifts after 'yanks up'",
+    "wedges clamp rails on 'guide rails', motion stops"
+   ],
+   "explain": {
+    "understand": "layer 3: the stopped governor rope pulls the safety linkage; safeties grip the rails and stop the car",
+    "objects": "car, two guide rails, governor rope, lever, wedges",
+    "change": "lever rises, wedges close, scrolling stops",
+    "cause": "the car keeps moving while its governor rope is held",
+    "text": [
+     "LAYER 3 · SAFETIES",
+     "guide rail",
+     "safeties clamp"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "guide rails",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "The rope stops. The car keeps going, so the rope yanks up the safeties, which clamp the guide rails.",
+   "caption": "The rope stops.|The car|keeps going,|so the rope yanks up|the safeties,|which clamp|the guide rails.",
+   "params": {
+    "fn": "el_safe",
+    "stop_at": "The rope stops",
+    "clamp_at": "guide rails"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.05,
+   "subject": "pit with two spring buffers; the car eases down and compresses them",
+   "changes": [
+    "car descends",
+    "buffers compress on 'buffers'"
+   ],
+   "explain": {
+    "understand": "layer 4: buffers at the bottom absorb a descending car's energy",
+    "objects": "pit floor, two buffers, car",
+    "change": "buffers squash",
+    "cause": "the car's energy goes into the buffers",
+    "text": [
+     "LAYER 4 · PIT BUFFERS · ILLUSTRATION",
+     "buffer"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "absorb",
+     "sound": "thump"
+    }
+   ],
+   "tts": "In the pit, buffers absorb a descending car's energy.",
+   "caption": "In the pit,|buffers absorb|a descending car's|energy.",
+   "params": {
+    "fn": "el_buffer",
+    "hit_at": "buffers"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.04,
+   "subject": "paper world: wooden tower with toothed rails, platform with a plain silhouette; rope cut, small drop, spring ends catch the teeth",
+   "changes": [
+    "rope cut on 'rope cut'",
+    "platform drops a little",
+    "'held' on 'and held'"
+   ],
+   "explain": {
+    "understand": "the original safety catch: a spring that engages toothed rails when the rope goes slack",
+    "objects": "tower posts, saw teeth, platform, silhouette, rope, spring",
+    "change": "rope severed, platform drops a few inches and stops",
+    "cause": "the spring snaps out into the teeth",
+    "text": [
+     "1854 · NEW YORK · SIMPLIFIED",
+     "toothed rails",
+     "spring catches",
+     "held",
+     "Source: ASME; Otis"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "rope cut",
+     "sound": "crack"
+    },
+    {
+     "at": "and held",
+     "sound": "clink"
+    }
+   ],
+   "tts": "In 1854, Elisha Otis stood on a platform lift in New York and had its rope cut. It dropped a few inches... and held.",
+   "caption": "In 1854,|Elisha Otis|stood on a platform lift|in New York|and had its rope cut.|It dropped|a few inches...|and held.",
+   "params": {
+    "fn": "el_1854",
+    "cut_at": "rope cut",
+    "held_at": "and held"
+   },
+   "environment": "case_file"
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "shaft again: hoist ropes white, governor loop yellow, label 'pulls the safeties', slow push in",
+   "changes": [
+    "label appears",
+    "slow push in"
+   ],
+   "explain": {
+    "understand": "the takeaway image: the life-saving rope is the governor rope, not the hoist rope",
+    "objects": "shaft, hoist ropes, car, governor loop",
+    "change": "camera pushes in",
+    "cause": "payoff",
+    "text": [
+     "pulls the safeties"
+    ]
+   },
+   "sfx": [],
+   "tts": "The rope that saves you just pulls the brakes. Follow for one bonus braincell per scroll.",
+   "caption": "The rope|that saves you|just pulls|the brakes.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "el_payoff"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "tense",
+  "bpm": 90,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

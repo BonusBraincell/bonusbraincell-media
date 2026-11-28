@@ -349,6 +349,22 @@
    ],
    "light": true,
    "_use": "everyday life, outdoors, weather, cities"
+  },
+  "hoistway": {
+   "top": "#27303D",
+   "bottom": "#12161D",
+   "texture": "none",
+   "surface": "#343E4E",
+   "line": "#56627A",
+   "ink": "#F4F6FB",
+   "muted": "#AEB8C8",
+   "support": [
+    "#C9CFD8",
+    "#E07A3F",
+    "#7FD3FF"
+   ],
+   "light": false,
+   "_use": "shafts, machinery rooms, industrial interiors, concrete and steel (added 2026-11-28 for the elevator episode)"
   }
  },
  "sfx": {

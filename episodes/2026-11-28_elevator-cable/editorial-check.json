@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "What happens if an elevator cable snaps?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "136 narrated words"
+ ]
+}

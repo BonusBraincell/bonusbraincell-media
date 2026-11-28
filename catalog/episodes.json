@@ -372,6 +372,28 @@
    "opener_pattern": "question + contradiction (8% of imports)",
    "ending_pattern": "image to remember (receipt + traffic jam)",
    "environment": "dusk_map"
+  },
+  {
+   "id": "BB-20261128-016",
+   "date": "2026-11-28",
+   "title": "What happens if an elevator cable snaps?",
+   "series": "How Does That Even Work?",
+   "premise": [
+    "elevator",
+    "cable",
+    "rope",
+    "governor",
+    "safeties",
+    "brake",
+    "otis",
+    "snap"
+   ],
+   "narrative_structure": "build_up_from_parts",
+   "animation_approach": "SYSTEM_CUTAWAY",
+   "cover_composition": "diagram_hero",
+   "opener_pattern": "myth_contradiction (In movies...)",
+   "ending_pattern": "image_to_remember (the rope that saves you)",
+   "environment": "hoistway"
   }
  ]
 }
