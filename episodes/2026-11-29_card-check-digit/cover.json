@@ -1,0 +1,16 @@
+{
+ "v4": true,
+ "series": "How Does That Even Work?",
+ "environment": "slate",
+ "art": {
+  "fn": "cn_cover",
+  "t": 0,
+  "params": {
+   "_dur": 6
+  }
+ },
+ "layout": "top",
+ "headline": "Your card number|*isn't random*",
+ "size": 128,
+ "scrim": true
+}

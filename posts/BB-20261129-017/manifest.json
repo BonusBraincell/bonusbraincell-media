@@ -1,0 +1,27 @@
+{
+ "post_id": "BB-20261129-017",
+ "slot_date": "2026-11-29",
+ "slot": "A",
+ "series": "How Does That Even Work?",
+ "narrator": "af_river",
+ "caption": "TL;DR: Card numbers have structure: issuer digits first, your account in the middle, and a final digit that checks the rest.\n\nOne-liner: \"It catches typos, not thieves.\"\n\nKnowledge pearl: The Luhn check catches any single mistyped digit and almost every swap of two neighbouring digits. The one swap it misses: 09 and 90.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #creditcard #math #howitworks #explained",
+ "tiktok_caption": "TL;DR: Card numbers have structure: issuer digits first, your account in the middle, and a final digit that checks the rest.\n\nOne-liner: \"It catches typos, not thieves.\"\n\nKnowledge pearl: The Luhn check catches any single mistyped digit and almost every swap of two neighbouring digits. The one swap it misses: 09 and 90.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #creditcard #math #howitworks #explained",
+ "youtube_title": "Why aren't credit card numbers random?",
+ "youtube_description": "Why aren't credit card numbers random? The first digits identify the card's issuer (Visa cards start with a 4), the middle digits identify the account, and the last digit is a check digit. With the Luhn check, you double every second digit from the right, add the digits of any two-digit result, and total everything: a valid number's total ends in zero, so a single mistyped digit is caught before any bank is asked. IBM scientist Hans Peter Luhn patented the method in 1960. It catches typos, not fraud.\n\nKey moments\n0:00 Card numbers only look random\n0:08 Issuer, account, check digit\n0:18 The Luhn check on a made-up number\n\nSources: Scientific American, \"What Is the Luhn Algorithm?\"; Wikipedia, \"Luhn algorithm\"; ANSI, \"Issuer Identification Numbers\"; Chase, \"What is a Credit Card Number & What Does it Mean?\"; Stripe, \"What is the Luhn algorithm and how does it work?\" (2025); Visa, \"8-digit BIN expansion\".\nThe example number is made up; no real card numbers are shown.\nMore in this series: How Does That Even Work? playlist on our channel.\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #creditcard #math",
+ "youtube_tags": [
+  "why aren't credit card numbers random",
+  "credit card numbers explained",
+  "luhn algorithm",
+  "check digit",
+  "credit card check digit",
+  "what do credit card numbers mean",
+  "hans peter luhn",
+  "math explained",
+  "How Does That Even Work",
+  "explained"
+ ],
+ "pinned_comment": "Which number in your wallet should we decode next? 🧠",
+ "is_ai_generated": true,
+ "package_folder": "Ready to Upload/2026-11-29_BB-20261129-017_why-arent-credit-card-numbers-random",
+ "published": null
+}

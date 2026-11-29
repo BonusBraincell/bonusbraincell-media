@@ -1,0 +1,11 @@
+{
+ "spec": "spec.json",
+ "title": "Why aren't credit card numbers random?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "121 narrated words",
+  "possible similar episodes: BB-20261117-003 What happens when you tap your card? (shared: card)"
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "workflow": "v4",
+ "title": "Why aren't credit card numbers random?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261129-017",
+ "slot_date": "2026-11-29",
+ "slot": "A",
+ "environment": "slate",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "Why aren't credit card numbers random?",
+  "audience_reason": "Everyone types a card number at checkout and has seen the instant 'invalid number' warning; the number's structure and its built-in typo check are hidden in plain sight, and card-number explainers draw large audiences (Half as Interesting 'credit card numbers' 8.7M views, competitor-adjacent research 2026-11-16).",
+  "editorial_contribution": {
+   "type": "comparison/calculation from verified inputs (labeled worked example)",
+   "statement": "We run the Luhn check live on our own made-up 7-digit number (5281373): double every second digit from the right, add the digits of 14, total 30 ends in 0 and passes; then change one digit (8 to 9) and the total becomes 31 and fails, which is exactly the instant checkout warning."
+  },
+  "narrative_structure": "calculation_reveal",
+  "animation_approach": "DATA_STORY",
+  "secondary_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "On a chalkboard-dark slate, seven digit tiles of a made-up number appear; x2 badges land right to left on every second digit and the results drop into a second row; the 14 collapses to 5 (1 + 4); dots stream from the second row into a total box that counts up to 30 and a green 'ends in 0: passes' chip appears; then one tile flips from 8 to a red 9, the total ticks to a red 31 and 'ends in 1: fails' appears. Around it: a generic card whose flickering digits freeze, its anatomy (issuer bracket with 4 = Visa, account bracket, the circled check digit with arcs from every other digit), a 1960 patent sheet with a stamp, and the red checkout field.",
+  "cover_composition": {
+   "type": "macro_closeup",
+   "layout": "top",
+   "environment": "slate",
+   "text_amount": "two short lines",
+   "main_object": "a large tilted generic card, digits masked, the last digit a yellow ? in a circle with arcs from every other digit"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: the worked example is a made-up 7-digit number (Luhn works on any length), not a card number; the card is generic and unbranded with masked or random-flicker digits; 'first 6-8' issuer digits per ANSI (8-digit IINs from the 2017 ISO/IEC 7812-1 revision) and Chase (6); the checkout field is an illustration; 'Often' because forms may also reject numbers for other reasons; 'any single digit' per Scientific American and Wikipedia (single-digit errors; we do not claim all transpositions).",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic card, digit tiles, patent sheet with a simplified invented drawing (not the patent's figures), checkout field; no logos, brand marks or real card numbers; Inter (OFL); narration Kokoro af_river (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "BB-20261117-003 What happens in the 2 seconds after you tap your card? (same object, but a journey of the payment through networks; this one is the number itself and its arithmetic check)",
+   "BB-20261124-010 Why do U.S. rockets launch east from Florida? (also a calculation reveal, but a v3 infographic of a speed calculation; this is a v4 worked example on digit tiles)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "generic card slides in with flickering digits; digits freeze; a checkout field gets a wrong digit and turns red",
+   "changes": [
+    "digits flicker",
+    "freeze + 'not random' on 'It isn't'",
+    "field typed with a wrong digit",
+    "red outline + 'check failed' on 'flag it'"
+   ],
+   "explain": {
+    "understand": "the number has structure; a form can spot a typo by itself",
+    "objects": "card, 16 digit slots, checkout field",
+    "change": "digits stop changing; field turns red",
+    "cause": "the number carries its own check",
+    "text": "CHECKOUT · ILLUSTRATION / not random / card number / check failed: retype number"
+   },
+   "sfx": [
+    {
+     "at": "It isn't",
+     "sound": "pop"
+    },
+    {
+     "at": "flag it",
+     "sound": "beep"
+    }
+   ],
+   "tts": "Your card number looks random. It isn't. One wrong digit, and checkout can flag it before asking any bank.",
+   "caption": "Your card number|looks random.|It isn't.|One wrong digit,|and checkout|can flag it|before asking|any bank.",
+   "params": {
+    "fn": "cn_hook",
+    "still_at": "It isn't",
+    "wrong_at": "One wrong digit",
+    "flag_at": "flag it"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.06,
+   "subject": "card anatomy: first 8 slots yellow under an 'issuer' bracket; the first slot shows 4 with '4 = Visa'",
+   "changes": [
+    "issuer bracket",
+    "'4' appears on 'Visa cards'"
+   ],
+   "explain": {
+    "understand": "the opening digits identify who issued the card",
+    "objects": "card, digit slots, bracket",
+    "change": "first digit revealed",
+    "cause": "the issuer identification number",
+    "text": "SAMPLE CARD · NOT A REAL NUMBER / issuer · first 6-8 / 4 = Visa / Source line"
+   },
+   "sfx": [
+    {
+     "at": "Visa cards",
+     "sound": "pop"
+    }
+   ],
+   "tts": "The first digits name the issuer. Visa cards start with a 4.",
+   "caption": "The first digits|name the issuer.|Visa cards|start with a 4.",
+   "params": {
+    "fn": "cn_card",
+    "phase": 1,
+    "visa_at": "Visa cards"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.04,
+   "subject": "same card: account bracket, then the last slot circled with a yellow ?, arcs from every other digit into it",
+   "changes": [
+    "account bracket on 'middle'",
+    "last digit circled on 'last digit'",
+    "arcs on 'checks'"
+   ],
+   "explain": {
+    "understand": "the last digit is computed from all the others",
+    "objects": "card, slots, two brackets, arcs",
+    "change": "arcs connect every digit to the last",
+    "cause": "it is a check digit",
+    "text": "account / check digit"
+   },
+   "sfx": [
+    {
+     "at": "checks",
+     "sound": "tick"
+    }
+   ],
+   "tts": "The middle is your account. And the last digit?... It checks all the others.",
+   "caption": "The middle|is your account.|And the last digit?...|It checks|all the others.",
+   "params": {
+    "fn": "cn_card",
+    "phase": 2,
+    "acct_at": "middle",
+    "last_at": "last digit",
+    "check_at": "checks"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "seven digit tiles 5281373 on slate; x2 badges land right to left on the 6th, 4th, 2nd tiles; results drop below",
+   "changes": [
+    "tiles appear",
+    "x2 badges on 'Double', right to left",
+    "results 4, 2, 14 and copies drop to row 2"
+   ],
+   "explain": {
+    "understand": "step 1 of the Luhn check",
+    "objects": "7 tiles, x2 badges, second row",
+    "change": "doubled values appear",
+    "cause": "every second digit from the right is doubled",
+    "text": "MADE-UP EXAMPLE · LUHN CHECK / check / ×2"
+   },
+   "sfx": [
+    {
+     "at": "Double",
+     "sound": "tick"
+    }
+   ],
+   "tts": "On a made-up number: double every second digit, from the right.",
+   "caption": "On a made-up number:|double|every second digit,|from the right.",
+   "params": {
+    "fn": "cn_math",
+    "phase": 1,
+    "double_at": "double"
+   },
+   "environment": "slate"
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.06,
+   "subject": "the 14 tile is yellow; it collapses to 5 with '1 + 4 =' beside it",
+   "changes": [
+    "14 highlighted",
+    "14 -> 5 on 'one plus four'"
+   ],
+   "explain": {
+    "understand": "step 2: two-digit results get their digits added",
+    "objects": "the 14 tile",
+    "change": "14 becomes 5",
+    "cause": "digit sum keeps each place a single digit",
+    "text": "1 + 4 ="
+   },
+   "sfx": [
+    {
+     "at": "five",
+     "sound": "pop"
+    }
+   ],
+   "tts": "Seven doubles to fourteen. Add those digits: five.",
+   "caption": "Seven doubles|to fourteen.|Add those digits:|five.",
+   "params": {
+    "fn": "cn_math",
+    "phase": 2,
+    "split_at": "Add those"
+   },
+   "environment": "slate"
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.06,
+   "subject": "dots stream from row 2 into a total box that counts up to 30; green 'ends in 0: passes'",
+   "changes": [
+    "dots stream on 'add everything'",
+    "counter 0 -> 30",
+    "pass chip on 'so the number'"
+   ],
+   "explain": {
+    "understand": "step 3: the total must end in zero",
+    "objects": "row 2, total box",
+    "change": "counter rises to 30",
+    "cause": "5+4+8+2+3+5+3 = 30",
+    "text": "total / 30 / ends in 0: passes"
+   },
+   "sfx": [
+    {
+     "at": "passes",
+     "sound": "chime"
+    }
+   ],
+   "tts": "Add it all up: thirty. It ends in zero, so it passes.",
+   "caption": "Add it all up:|thirty.|It ends in zero,|so it passes.",
+   "params": {
+    "fn": "cn_math",
+    "phase": 3,
+    "add_at": "Add it all",
+    "pass_at": "so it passes"
+   },
+   "environment": "slate"
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.06,
+   "subject": "the 8 tile turns red as a 9; the total ticks to 31 in red; 'ends in 1: fails'",
+   "changes": [
+    "8 -> 9 on 'Change'",
+    "total 30 -> 31",
+    "fail chip on 'stops ending'"
+   ],
+   "explain": {
+    "understand": "a one-digit typo breaks the check",
+    "objects": "tiles, total box",
+    "change": "one tile and the total change",
+    "cause": "any single-digit error changes the total's last digit",
+    "text": "31 / ends in 1: fails"
+   },
+   "sfx": [
+    {
+     "at": "Typo caught",
+     "sound": "beep"
+    }
+   ],
+   "tts": "Change any single digit, and the total stops ending in zero. Typo caught.",
+   "caption": "Change|any single digit,|and the total|stops ending in zero.|Typo caught.",
+   "params": {
+    "fn": "cn_math",
+    "phase": 4,
+    "change_at": "Change",
+    "fail_at": "stops ending"
+   },
+   "environment": "slate"
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.04,
+   "subject": "paper world: a patent sheet with a simplified drawing of digit wheels; a red 1960 stamp lands",
+   "changes": [
+    "sheet slides in",
+    "stamp on '1960'"
+   ],
+   "explain": {
+    "understand": "the method is old and public",
+    "objects": "patent sheet, simplified wheels, stamp",
+    "change": "stamp lands",
+    "cause": "Luhn patented it at IBM",
+    "text": "1960 · SIMPLIFIED DRAWING / PATENT / H. P. Luhn · IBM / 1960 / Source: Scientific American; Wikipedia"
+   },
+   "sfx": [
+    {
+     "at": "1960",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "IBM scientist Hans Peter Luhn patented this in 1960.",
+   "caption": "IBM scientist|Hans Peter Luhn|patented this|in 1960.",
+   "params": {
+    "fn": "cn_patent",
+    "stamp_at": "1960"
+   },
+   "environment": "case_file"
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "card with the last digit yellow; chips 'typos: caught' and 'thieves: no'; red checkout field with 'Luhn's math'",
+   "changes": [
+    "typos chip",
+    "thieves chip on 'not thieves'",
+    "red field, then 'Luhn's math'",
+    "slow push in"
+   ],
+   "explain": {
+    "understand": "it is an error check, not security; it explains the instant warning",
+    "objects": "card, two chips, checkout field",
+    "change": "chips and field appear",
+    "cause": "anyone can compute the check digit",
+    "text": "typos: caught / thieves: no / check failed / Luhn's math"
+   },
+   "sfx": [],
+   "tts": "It catches typos, not thieves. That instant red warning at checkout? Often, that's Luhn's math. Follow for one bonus braincell per scroll.",
+   "caption": "It catches typos,|not thieves.|That instant|red warning|at checkout?|Often,|that's Luhn's math.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "cn_payoff",
+    "thief_at": "not thieves",
+    "luhn_at": "Luhn's math"
+   },
+   "environment": "slate",
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "curious",
+  "bpm": 94,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

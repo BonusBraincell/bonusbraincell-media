@@ -365,6 +365,22 @@
    ],
    "light": false,
    "_use": "shafts, machinery rooms, industrial interiors, concrete and steel (added 2026-11-28 for the elevator episode)"
+  },
+  "slate": {
+   "top": "#1E3A33",
+   "bottom": "#11251F",
+   "texture": "none",
+   "surface": "#29483F",
+   "line": "#4E7A6C",
+   "ink": "#F4F6FB",
+   "muted": "#B3CCC2",
+   "support": [
+    "#FFFFFF",
+    "#FF6B5B",
+    "#7FE0B5"
+   ],
+   "light": false,
+   "_use": "worked examples, arithmetic, checks and codes; a chalkboard-dark green (added 2026-11-29 for the card check-digit episode)"
   }
  },
  "sfx": {

@@ -394,6 +394,26 @@
    "opener_pattern": "myth_contradiction (In movies...)",
    "ending_pattern": "image_to_remember (the rope that saves you)",
    "environment": "hoistway"
+  },
+  {
+   "id": "BB-20261129-017",
+   "date": "2026-11-29",
+   "title": "Why aren't credit card numbers random?",
+   "series": "How Does That Even Work?",
+   "premise": [
+    "credit card number",
+    "check digit",
+    "Luhn algorithm",
+    "issuer identification number",
+    "typo detection",
+    "checkout validation"
+   ],
+   "narrative_structure": "calculation_reveal",
+   "animation_approach": "DATA_STORY",
+   "cover_composition": "macro_closeup",
+   "opener_pattern": "myth_contradiction (looks random. It isn't.)",
+   "ending_pattern": "consequence_reveal (the red checkout warning = Luhn's math)",
+   "environment": "slate"
   }
  ]
 }
