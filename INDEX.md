@@ -22,6 +22,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-24 | Why do U.S. rockets launch east from Florida? | https://www.instagram.com/reel/DgIVkDVTRWT/ | https://www.tiktok.com/@bonusbraincell/video/7711768588687772942 | https://www.youtube.com/watch?v=22EC_6jSKxM |
 | 2026-11-27 | Why does airport security swab your hands? | https://www.instagram.com/reel/DgRNawvgNJn/ | https://www.tiktok.com/@bonusbraincell/video/7713047513154063629 | https://www.youtube.com/watch?v=W0qtvvUXmF0 |
 | 2026-11-28 | What happens if an elevator cable snaps? | https://www.instagram.com/reel/DgTZmI-s2QN/ | https://www.tiktok.com/@bonusbraincell/video/7713362964513950990 | https://www.youtube.com/watch?v=8Xwv_JmUnXc |
+| 2026-11-29 | Why aren't credit card numbers random? | https://www.instagram.com/reel/DgVO8fmqnVQ/ | https://www.tiktok.com/@bonusbraincell/video/7713627219091819790 | https://www.youtube.com/watch?v=XJjJfxhcMi4 |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
