@@ -1,0 +1,263 @@
+{
+ "workflow": "v4",
+ "title": "Why don't undersea cable breaks freeze your video?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261130-020",
+ "slot_date": "2026-11-30",
+ "slot": "B",
+ "environment": "seabed",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "Undersea internet cables break all the time, so why doesn't your video freeze?",
+  "audience_reason": "Everyone streams video and few picture it crossing an ocean on a hose-wide cable; cable cuts are in the news, and the trend bank lists infrastructure 'how it secretly works' explainers as our strongest lane (calendar slot B trend pick, weekly review 2026-11-29).",
+  "editorial_contribution": {
+   "type": "visual model (journey)",
+   "statement": "We follow one video across a miniature ocean: the hose-wide cable it rides, the dragged anchor that snaps it (most of the ~200 faults a year, ICPC data via TeleGeography and APNIC), the routing that shifts traffic onto the other cables (slower, not stopped), and the grapnel repair, ending on why countries lay several cables."
+  },
+  "narrative_structure": "journey",
+  "animation_approach": "MINIATURE_WORLD",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "In a water-column cutaway a ship's anchor sinks toward a seafloor cable that pulses with yellow data; top-down, a yellow play badge crosses between two coasts on one cable and an inset sets the cable beside a garden hose; on the seafloor a dragged anchor ploughs sand, hooks the cable and snaps it with a spark; the central sequence goes top-down again with three cables between two coasts: the middle one breaks, its pulses die and the traffic shifts onto the other two, labeled 'slower, not stopped'; a white repair ship drags a grapnel, lifts the cable and a yellow splice joins it; the payoff shows five cables, one broken, and the play badge taking another road.",
+  "cover_composition": {
+   "type": "miniature_world",
+   "layout": "top",
+   "environment": "seabed",
+   "text_amount": "two short lines",
+   "main_object": "water-column cutaway: ship on the surface, its anchor hooking the yellow internet cable on the seafloor with a spark"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: generic ship, coasts and routes (not a real cable map); the three- and five-cable networks are simplified models; the inset shows relative width only (simplified); 'about 200 a year' is TeleGeography's/APNIC's ICPC-based figure (ITU: over 170 repairs in 2025); repair shown simplified (APNIC: grapnel, splicing aboard). No repair-ship count, repair times, costs or traffic share stated (single-source or not needed).",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic ships, anchor, grapnel, coasts and cables; no real routes, maps, logos or vessels; Inter (OFL); narration Kokoro af_nova (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "BB-20261128-015 Why can one narrow strait move your gas price? (also ships and a sea route, but a counterfactual price model on a map; this is a journey through seafloor infrastructure and redundancy)",
+   "BB-20261128-016 What happens if an elevator cable snaps? (also a snapped cable and a backup, but steel hoist ropes and mechanical safeties; this is internet routing and repair)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "water-column cutaway: ship on the surface, anchor dropping toward the seafloor internet cable with yellow data pulses",
+   "changes": [
+    "ship moves, anchor drops",
+    "chip '~200 faults a year' on 'two hundred'"
+   ],
+   "explain": {
+    "understand": "undersea internet cables get damaged often (about 200 faults a year), yet your video keeps playing: why?",
+    "objects": "sea surface, cargo ship, anchor and chain, seafloor, internet cable, data pulses",
+    "change": "the anchor sinks toward the cable while data keeps flowing",
+    "cause": "ships and their anchors share the sea with the cables",
+    "text": [
+     "SEAFLOOR · ILLUSTRATION",
+     "internet cable",
+     "~200 faults a year",
+     "Source: TeleGeography; APNIC"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "two hundred",
+     "sound": "pop"
+    }
+   ],
+   "tts": "About two hundred times a year, an internet cable on the ocean floor gets broken. So why doesn't your video freeze?",
+   "caption": "About two hundred|times a year,|an internet cable|on the ocean floor|gets broken.|So why doesn't|your video freeze?",
+   "params": {
+    "fn": "cb_hook",
+    "n_at": "two hundred"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.06,
+   "subject": "top-down: two coasts and one cable across the ocean; a yellow play badge (your video) travels it; inset: cable next to a garden hose",
+   "changes": [
+    "video badge crosses the ocean",
+    "inset on 'garden hose'"
+   ],
+   "explain": {
+    "understand": "the video you watch can cross an ocean on a seafloor cable only about as wide as a garden hose",
+    "objects": "two coastlines, one cable, play badge, cable section, garden hose section",
+    "change": "the badge travels coast to coast, then the size comparison appears",
+    "cause": "intercontinental internet traffic runs on submarine cables",
+    "text": [
+     "ACROSS THE OCEAN · NOT A REAL ROUTE",
+     "you",
+     "video server",
+     "the cable",
+     "garden hose",
+     "Source: TeleGeography · simplified"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Follow your video",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "Follow your video across the ocean. It rides a cable about as wide as a garden hose, lying on the seafloor.",
+   "caption": "Follow your video|across the ocean.|It rides a cable|about as wide as|a garden hose,|lying on the seafloor.",
+   "params": {
+    "fn": "cb_journey",
+    "hose_at": "garden hose"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "seafloor close-up: a dragged anchor ploughs the sand, hooks the cable and snaps it with a spark; chip: most faults from fishing gear + anchors",
+   "changes": [
+    "anchor drags",
+    "cable snaps on 'snap'",
+    "chip on 'Fishing gear'"
+   ],
+   "explain": {
+    "understand": "most cable faults are accidents: fishing gear and dragged anchors",
+    "objects": "ship, chain, anchor, sand plume, cable, spark",
+    "change": "the anchor drags into the cable and breaks it; data stops at the break",
+    "cause": "a ship drags its anchor along the seabed",
+    "text": [
+     "SEAFLOOR · ILLUSTRATION",
+     "most faults: fishing gear + anchors",
+     "Source: TeleGeography; APNIC"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "snap",
+     "sound": "crack"
+    }
+   ],
+   "tts": "Up above, a ship drags its anchor... snap. Fishing gear and anchors cause most of these breaks.",
+   "caption": "Up above,|a ship drags|its anchor...|snap.|Fishing gear|and anchors|cause most|of these breaks.",
+   "params": {
+    "fn": "cb_break",
+    "snap_at": "snap",
+    "cause_at": "Fishing gear"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "top-down: three cables between two coasts; the middle one breaks, its yellow traffic shifts onto the other two; chip 'slower, not stopped'",
+   "changes": [
+    "middle cable breaks at the start",
+    "traffic shifts on 'shifts traffic'",
+    "chip on 'slower'"
+   ],
+   "explain": {
+    "understand": "networks use several cables, so traffic from a broken cable is rerouted over the others; the internet slows, it doesn't shut down",
+    "objects": "two coasts, three cables, two landing nodes, yellow traffic pulses, red break mark",
+    "change": "one cable breaks, its pulses stop, the other cables carry more",
+    "cause": "routing moves traffic to working paths",
+    "text": [
+     "THREE CABLES · SIMPLIFIED",
+     "traffic shifts",
+     "slower, not stopped"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "never riding",
+     "sound": "crack"
+    },
+    {
+     "at": "shifts traffic",
+     "sound": "riser"
+    }
+   ],
+   "tts": "But your data was never riding just one cable. The network shifts traffic onto the others. Things can get slower. They keep going.",
+   "caption": "But your data|was never riding|just one cable.|The network|shifts traffic|onto the others.|Things|can get slower.|They keep going.",
+   "params": {
+    "fn": "cb_reroute",
+    "cut_at": "never riding",
+    "shift_at": "shifts traffic",
+    "slow_at": "get slower"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.05,
+   "subject": "repair ship on the surface lowers a grapnel; it drags the sand, hooks the cable, lifts it; a yellow splice joins the ends",
+   "changes": [
+    "grapnel drags",
+    "hooks on 'hook'",
+    "lifts on 'lifts'",
+    "splice on 'splices'"
+   ],
+   "explain": {
+    "understand": "repair: a ship drags a grapnel to hook the cable, brings it aboard and splices it",
+    "objects": "repair ship with crane, grapnel line, grapnel, cable, splice joint",
+    "change": "grapnel sweeps, catches the cable and lifts it; the joint appears",
+    "cause": "the broken ends must be brought to the ship to be joined",
+    "text": [
+     "REPAIR · SIMPLIFIED",
+     "grapnel",
+     "spliced on board"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "lifts",
+     "sound": "clink"
+    },
+    {
+     "at": "splices",
+     "sound": "chime"
+    }
+   ],
+   "tts": "Meanwhile, a repair ship drags a hook along the seabed, lifts the cable aboard, and splices it back together.",
+   "caption": "Meanwhile,|a repair ship|drags a hook|along the seabed,|lifts the cable aboard,|and splices|it back together.",
+   "params": {
+    "fn": "cb_repair",
+    "hook_at": "along the seabed",
+    "lift_at": "lifts",
+    "splice_at": "splices"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "payoff network: five cables between two coasts, one broken; the yellow play badge travels another road; slow push in",
+   "changes": [
+    "badge travels a working cable",
+    "chip 'several cables, one break'",
+    "slow push in"
+   ],
+   "explain": {
+    "understand": "the takeaway image: countries lay several cables so one break means a detour, not a blackout",
+    "objects": "two coasts, five cables, one red break, play badge",
+    "change": "the badge takes a different cable",
+    "cause": "redundancy",
+    "text": [
+     "several cables, one break"
+    ]
+   },
+   "sfx": [],
+   "tts": "That's why countries lay several cables. One break, and your video just takes another road. Follow for one bonus braincell per scroll.",
+   "caption": "That's why countries|lay several cables.|One break,|and your video|just takes|another road.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "cb_payoff"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "curious",
+  "bpm": 92,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "spec": "spec.json",
+ "title": "Why don't undersea cable breaks freeze your video?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "narrative_structure 'journey' repeats one of the last two episodes; keep it only if it clearly serves this story"
+ ],
+ "notes": [
+  "123 narrated words",
+  "possible similar episodes: BB-20261128-016 What happens if an elevator cable snaps? (shared: cable)"
+ ]
+}

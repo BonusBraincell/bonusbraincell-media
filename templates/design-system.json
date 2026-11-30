@@ -413,6 +413,22 @@
    ],
    "light": true,
    "_use": "offices, desks, computers, 2000s workplaces; a pale teal-grey office (added 2026-11-30 for the Cyber Monday episode)"
+  },
+  "seabed": {
+   "top": "#0E4257",
+   "bottom": "#03131C",
+   "texture": "none",
+   "surface": "#155A6F",
+   "line": "#2E7C8F",
+   "ink": "#F4F6FB",
+   "muted": "#A9CBD3",
+   "support": [
+    "#E7D3A1",
+    "#FF7A59",
+    "#7FE0F0"
+   ],
+   "light": false,
+   "_use": "oceans, seafloor, underwater infrastructure; a deep teal water column fading to near-black (added 2026-11-30 for the undersea cables episode)"
   }
  },
  "sfx": {
