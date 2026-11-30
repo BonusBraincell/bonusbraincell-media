@@ -1,0 +1,10 @@
+{
+ "v4": true,
+ "series": "The Fine Print",
+ "environment": "neon_street",
+ "art": {"fn": "pk_cover", "t": 0, "params": {"_dur": 6}},
+ "layout": "top",
+ "headline": "How is pachinko|*legal in Japan?*",
+ "size": 124,
+ "scrim": true
+}

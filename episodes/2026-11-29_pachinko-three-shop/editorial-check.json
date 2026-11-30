@@ -1,0 +1,13 @@
+{
+ "spec": "spec.json",
+ "title": "Why is pachinko legal in Japan?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "animation_approach 'TWO_WORLDS' repeats one of the last two episodes; keep it only if it clearly serves this story",
+  "cover_composition 'object_hero' repeats one of the last two episodes; keep it only if it clearly serves this story"
+ ],
+ "notes": [
+  "115 narrated words"
+ ]
+}

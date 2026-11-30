@@ -414,6 +414,28 @@
    "opener_pattern": "myth_contradiction (looks random. It isn't.)",
    "ending_pattern": "consequence_reveal (the red checkout warning = Luhn's math)",
    "environment": "slate"
+  },
+  {
+   "id": "BB-20261129-018",
+   "date": "2026-11-29",
+   "title": "Why is pachinko legal in Japan?",
+   "series": "The Fine Print",
+   "premise": [
+    "pachinko",
+    "japan",
+    "gambling law",
+    "three-shop system",
+    "special prizes",
+    "loophole",
+    "exchange shop",
+    "wholesaler"
+   ],
+   "narrative_structure": "myth_then_mechanism",
+   "animation_approach": "TWO_WORLDS",
+   "cover_composition": "object_hero",
+   "opener_pattern": "myth/contradiction (rule vs what you see)",
+   "ending_pattern": "image to remember (cash paid outside)",
+   "environment": "neon_street"
   }
  ]
 }

@@ -381,6 +381,22 @@
    ],
    "light": false,
    "_use": "worked examples, arithmetic, checks and codes; a chalkboard-dark green (added 2026-11-29 for the card check-digit episode)"
+  },
+  "neon_street": {
+   "top": "#2A1220",
+   "bottom": "#12070D",
+   "texture": "none",
+   "surface": "#3A1B2B",
+   "line": "#6B3550",
+   "ink": "#F4F6FB",
+   "muted": "#D9B8C6",
+   "support": [
+    "#FF5FA2",
+    "#5EE6E0",
+    "#7FE0B5"
+   ],
+   "light": false,
+   "_use": "night streets, arcades, shops and signage; a dark oxblood night with neon accents (added 2026-11-29 for the pachinko three-shop episode)"
   }
  },
  "sfx": {
