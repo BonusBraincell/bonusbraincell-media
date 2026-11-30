@@ -24,6 +24,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-27 | Why does airport security swab your hands? | https://www.instagram.com/reel/DgRNawvgNJn/ | https://www.tiktok.com/@bonusbraincell/video/7713047513154063629 | https://www.youtube.com/watch?v=W0qtvvUXmF0 |
 | 2026-11-28 | What happens if an elevator cable snaps? | https://www.instagram.com/reel/DgTZmI-s2QN/ | https://www.tiktok.com/@bonusbraincell/video/7713362964513950990 | https://www.youtube.com/watch?v=8Xwv_JmUnXc |
 | 2026-11-29 | Why aren't credit card numbers random? | https://www.instagram.com/reel/DgVO8fmqnVQ/ | https://www.tiktok.com/@bonusbraincell/video/7713627219091819790 | https://www.youtube.com/watch?v=XJjJfxhcMi4 |
+| 2026-11-30 | Why don't undersea cable breaks freeze your video? | https://www.instagram.com/reel/DgYjs9yBb6f/ | https://www.tiktok.com/@bonusbraincell/video/7714106511655472398 | https://www.youtube.com/watch?v=JZxPSQs2Fog |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
