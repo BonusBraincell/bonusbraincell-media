@@ -1,0 +1,293 @@
+{
+ "workflow": "v4",
+ "title": "Why does Cyber Monday exist?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261130-019",
+ "slot_date": "2026-11-30",
+ "slot": "A",
+ "environment": "cubicle",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.06,
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "bright",
+  "bpm": 96,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ],
+ "record": {
+  "question": "Why does Cyber Monday exist?",
+  "audience_reason": "Today is Cyber Monday (Nov 30, 2026); everyone sees the deals, few know the day was named by a press release before it was a big day. A timely, true origin story with a resolved misconception.",
+  "editorial_contribution": {
+   "type": "resolved contradiction/misconception",
+   "statement": "We put the 2005 press release (its real headline: 'one of the biggest', not 'the biggest') next to comScore's year-by-year ranking of the day (8th in 2005, 12th, 9th, 3rd, 2nd, 1st in 2010) on one rank chart, so the viewer sees the name came five years before the crown; then Adobe's 2025 record."
+  },
+  "narrative_structure": "countdown_or_timeline",
+  "animation_approach": "DATA_STORY",
+  "secondary_approach": "VISUAL_CASE_FILE",
+  "custom_scene": "In a pale teal 2005 office, a November 2005 wall calendar shows a crown floating onto Monday Nov 28 under '#1 online shopping day?'; a CYBER MONDAY sticker lands, the crown falls off and a NOT #1 IN 2005 stamp hits. The central sequence is an exact rank chart (#1 at top, #12 at bottom; 2005-2010): a small CYBER MON calendar tile walks comScore's ranks 8, 12, 9, 3, 2, 1, leaving a trail, and a crown drops onto 2010. Around it, the press release sheet (Exhibit A) reveals its verbatim headline with the highlight moving from the name to 'One of the Biggest'.",
+  "cover_composition": {
+   "type": "document_still_life",
+   "layout": "top",
+   "environment": "cubicle",
+   "text_amount": "two short lines",
+   "main_object": "the Nov. 21, 2005 press release with the date highlighted, under a Nov 2005 calendar corner with a CYBER MONDAY sticker on the 28th"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: comScore's 2005-2010 ranks are its measure of holiday-season online spending days (as reported in its Nov 22, 2011 blog); Adobe's $14.25B is Adobe Analytics' U.S. online spending measure, not comparable with comScore figures, so no cross-source dollar comparison is shown; the sales line in scene 3 is labeled ILLUSTRATION; the press release layout is generic, only sender, dateline and headline text are real.",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: calendar, crown, sticker, stamp, generic press-release sheet (verbatim headline text only), generic CRT monitor and desk, boxes, rank chart; no logos, brand marks, real web pages or photos; Inter (OFL); narration Kokoro am_puck (rotation voice for 2026-11-30 slot A, Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "BB-20261127-013 Why is it called Black Friday? (also a shopping-day name origin, but a myth about the word's meaning told as a daylight miniature street; this one is about a marketing label that preceded the record, told as a rank-chart data story with a press-release exhibit)",
+   "BB-20261129-017 Why aren't credit card numbers random? (DATA_STORY worked calculation on slate; this is a time-series rank chart in a new cubicle office)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "November 2005 wall calendar; a crown floats down onto Monday Nov 28; CYBER MONDAY sticker; the crown falls off and a NOT #1 IN 2005 stamp lands",
+   "changes": [
+    "crown descends from frame 0",
+    "sticker on 'got its name'",
+    "crown falls + stamp on 'wasn't'"
+   ],
+   "explain": {
+    "understand": "the contradiction: today's biggest online day was not the biggest when it was named",
+    "objects": "calendar, crown, sticker, stamp",
+    "change": "crown falls off",
+    "cause": "2005 rankings",
+    "text": "#1 online shopping day? / NOVEMBER 2005 / CYBER MONDAY / NOT #1 IN 2005"
+   },
+   "sfx": [
+    {
+     "at": "got its name",
+     "sound": "pop"
+    },
+    {
+     "at": "wasn't",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "You've probably heard Cyber Monday is the biggest online shopping day. When it got its name... it wasn't.",
+   "caption": "You've probably heard|Cyber Monday|is the biggest|online shopping day.|When it got its name...|it wasn't.",
+   "params": {
+    "fn": "cm_hook",
+    "crown_at": "biggest",
+    "name_at": "got its name",
+    "no_at": "wasn't"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.08,
+   "subject": "press release sheet slides up: sender Shop.org (part of the NRF), Washington DC, Nov. 21, 2005 highlighted; headline still hidden",
+   "changes": [
+    "sheet slides in",
+    "date highlighted on 'November 2005'"
+   ],
+   "explain": {
+    "understand": "the name came from a trade group's press release",
+    "objects": "press release sheet",
+    "change": "sheet arrives, date highlighted",
+    "cause": "Shop.org announced the day",
+    "text": "EXHIBIT A / PRESS RELEASE / Shop.org · part of the National Retail Federation / Washington, DC · Nov. 21, 2005"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "sound": "paper"
+    },
+    {
+     "at": "press release",
+     "sound": "pop"
+    }
+   ],
+   "tts": "In November 2005, Shop.org, part of the National Retail Federation, put out a press release.",
+   "caption": "In November 2005,|Shop.org,|part of the|National Retail Federation,|put out|a press release.",
+   "params": {
+    "fn": "cm_release",
+    "date_at": "press release"
+   },
+   "environment": "case_file"
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.06,
+   "subject": "illustrative line creeping up; THE 2005 THEORY badge; office desk with a CRT monitor, cart filling; fast connection lines from a wall jack",
+   "changes": [
+    "line rises on 'creeping up'",
+    "badge on 'theory'",
+    "desk + monitor on 'back at work'",
+    "connection lines on 'faster internet'"
+   ],
+   "explain": {
+    "understand": "why retailers thought that Monday was special",
+    "objects": "sales line, office monitor, wall jack",
+    "change": "line rises, cart fills, connection lights",
+    "cause": "faster or more secure connections at work (release)",
+    "text": "Monday-after-Thanksgiving online sales / ILLUSTRATION / THE 2005 THEORY / faster connection at work"
+   },
+   "sfx": [
+    {
+     "at": "The theory",
+     "sound": "tick"
+    },
+    {
+     "at": "faster internet",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "Online stores saw sales creeping up on the Monday after Thanksgiving. The theory? People were back at work, with faster internet.",
+   "caption": "Online stores saw sales|creeping up|on the Monday|after Thanksgiving.|The theory?|People were|back at work,|with faster internet.",
+   "params": {
+    "fn": "cm_theory",
+    "up_at": "creeping up",
+    "theory_at": "The theory",
+    "work_at": "back at work",
+    "net_at": "faster internet"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "the press release headline is revealed; 'Cyber Monday' highlighted, then 'One of the Biggest'",
+   "changes": [
+    "headline reveals",
+    "name highlighted on 'Cyber Monday'",
+    "highlight moves on 'one of the biggest'"
+   ],
+   "explain": {
+    "understand": "the release never claimed it was the biggest day",
+    "objects": "press release headline",
+    "change": "highlight moves from the name to 'One of the Biggest'",
+    "cause": "the release's own wording",
+    "text": "headline (verbatim) / source line"
+   },
+   "sfx": [
+    {
+     "at": "named it",
+     "sound": "paper"
+    },
+    {
+     "at": "one of the biggest",
+     "sound": "pop"
+    }
+   ],
+   "tts": "So they named it. Cyber Monday. Even the release only said one of the biggest days.",
+   "caption": "So they named it.|Cyber Monday.|Even the release|only said|one of the biggest|days.",
+   "params": {
+    "fn": "cm_name",
+    "name_at": "Cyber Monday",
+    "big_at": "one of the biggest"
+   },
+   "environment": "case_file"
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "rank chart 2005-2010 (#1 at top): a CYBER MON calendar tile climbs 8, 12, 9, 3, 2, 1 leaving a trail; crown lands on 2010",
+   "changes": [
+    "tile at 2005 on 'Eighth'",
+    "tile at 2008 on 'Third'",
+    "tile at 2010 + crown on 'number one'"
+   ],
+   "explain": {
+    "understand": "the day became the biggest only five years after it was named",
+    "objects": "rank axis, year axis, tile, trail, crown",
+    "change": "tile climbs year by year",
+    "cause": "comScore's yearly ranking",
+    "text": "Cyber Monday's rank among holiday online spending days / #1-#12 / 2005-2010 / 8th / 3rd / #1 / Source: comScore (2011)"
+   },
+   "sfx": [
+    {
+     "at": "Eighth",
+     "sound": "tick"
+    },
+    {
+     "at": "Third",
+     "sound": "tick"
+    },
+    {
+     "at": "number one",
+     "sound": "chime"
+    }
+   ],
+   "tts": "comScore's rankings show the climb. Eighth in 2005. Third by 2008. And in 2010... number one.",
+   "caption": "comScore's rankings|show the climb.|Eighth in 2005.|Third by 2008.|And in 2010...|number one.",
+   "params": {
+    "fn": "cm_climb",
+    "e8_at": "Eighth",
+    "e3_at": "Third",
+    "e1_at": "number one"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.06,
+   "subject": "counter rises to $14.25 billion; boxes stack; RECORD chip",
+   "changes": [
+    "counter runs",
+    "RECORD on 'record'"
+   ],
+   "explain": {
+    "understand": "how big the named day is now",
+    "objects": "counter, boxes, chip",
+    "change": "counter rises, chip lands",
+    "cause": "Adobe Analytics count for Cyber Monday 2025",
+    "text": "$14.25 billion / U.S. online spending · Cyber Monday 2025 / RECORD / Source: Adobe Analytics, Dec. 2, 2025"
+   },
+   "sfx": [
+    {
+     "at": "A record",
+     "sound": "register"
+    }
+   ],
+   "tts": "Last year, Adobe counted 14.25 billion dollars spent online that Monday. A record.",
+   "caption": "Last year,|Adobe counted|14.25 billion dollars|spent online|that Monday.|A record.",
+   "params": {
+    "fn": "cm_record",
+    "rec_at": "A record"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "timeline arrow: CYBER MONDAY sticker over 2005 'the name' -> crown over 2010 '#1 online day'",
+   "changes": [
+    "sticker lit on 'name'",
+    "crown lit on 'crown'"
+   ],
+   "explain": {
+    "understand": "the label preceded the record",
+    "objects": "sticker, arrow, crown",
+    "change": "left then right lights",
+    "cause": "naming 2005, #1 in 2010",
+    "text": "2005 the name / 2010 #1 online day / source line"
+   },
+   "sfx": [
+    {
+     "at": "crown",
+     "sound": "chime"
+    }
+   ],
+   "tts": "The name came first. The crown came later. Follow for one bonus braincell per scroll.",
+   "caption": "The name|came first.|The crown|came later.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "cm_payoff",
+    "first_at": "name",
+    "crown_at": "crown"
+   }
+  }
+ ]
+}

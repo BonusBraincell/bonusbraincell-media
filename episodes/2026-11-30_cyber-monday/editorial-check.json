@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why does Cyber Monday exist?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "114 narrated words"
+ ]
+}

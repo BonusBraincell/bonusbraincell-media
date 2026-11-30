@@ -1,0 +1,10 @@
+{
+ "v4": true,
+ "series": "Follow the Money",
+ "environment": "cubicle",
+ "art": {"fn": "cm_cover", "t": 0, "params": {}},
+ "layout": "top",
+ "headline": "Cyber Monday began|as *a press release*",
+ "size": 120,
+ "scrim": true
+}

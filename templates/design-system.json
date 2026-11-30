@@ -397,6 +397,22 @@
    ],
    "light": false,
    "_use": "night streets, arcades, shops and signage; a dark oxblood night with neon accents (added 2026-11-29 for the pachinko three-shop episode)"
+  },
+  "cubicle": {
+   "top": "#D3E3E0",
+   "bottom": "#B4CAC6",
+   "texture": "none",
+   "surface": "#F5F8F7",
+   "line": "#86A39F",
+   "ink": "#0A1E3E",
+   "muted": "#3F5855",
+   "support": [
+    "#2F6FD6",
+    "#C4966A",
+    "#D9483B"
+   ],
+   "light": true,
+   "_use": "offices, desks, computers, 2000s workplaces; a pale teal-grey office (added 2026-11-30 for the Cyber Monday episode)"
   }
  },
  "sfx": {

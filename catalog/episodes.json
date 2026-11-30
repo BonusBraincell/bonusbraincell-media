@@ -436,6 +436,29 @@
    "opener_pattern": "myth/contradiction (rule vs what you see)",
    "ending_pattern": "image to remember (cash paid outside)",
    "environment": "neon_street"
+  },
+  {
+   "id": "BB-20261130-019",
+   "date": "2026-11-30",
+   "title": "Why does Cyber Monday exist?",
+   "series": "Follow the Money",
+   "premise": [
+    "cyber monday",
+    "shop.org",
+    "nrf",
+    "press release 2005",
+    "naming",
+    "comscore ranking",
+    "online shopping day",
+    "adobe record"
+   ],
+   "narrative_structure": "countdown_or_timeline",
+   "animation_approach": "DATA_STORY",
+   "secondary_approach": "VISUAL_CASE_FILE",
+   "cover_composition": "document_still_life",
+   "opener_pattern": "myth_contradiction (You've probably heard... it wasn't.)",
+   "ending_pattern": "consequence reveal (the name came first, the crown later)",
+   "environment": "cubicle"
   }
  ]
 }
