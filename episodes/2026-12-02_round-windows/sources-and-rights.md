@@ -10,6 +10,7 @@ Checked 2026-11-26. Re-open every source on the day (fact-check pass 2, fresh ag
 | 3 | Whole fuselage (G-ALYU) tested in a water tank at Farnborough, repeatedly pressurized (s3) | FAA Lessons Learned; Time (1954): steel tank built around Yoke Uncle at Farnborough | |
 | 4 | Failed at about 3,060 cycles counting real flights: 1,230 flights + 1,830 tank cycles (s3 VO "about three thousand"; counter; label) | FAA Lessons Learned | "1,230 pressurized flights before testing and 1,830 tank 'flights'… about 3,060" |
 | 4b | second source | Aerossurance (quoting FAA, 3,060 pressure cycles); other accounts give 3,057 (1,221 + 1,836); we say "about three thousand" and show FAA's split |
+| 4c | weekly pre-verify 2026-11-29 | FAA Lessons Learned re-read: tank alone = 1,830 cycles; 3,060 includes 1,230 real flights | short-cut VO changed to "about three thousand cycles, real flights included" so it can't be heard as 3,000 tank cycles |
 | 5 | Failure started at the corner of an escape-hatch window (s3) | FAA Lessons Learned: "at a corner of the squarish forward escape hatch window"; British Pathé/Ministry of Supply commentary (1954): failure at the corner of an escape hatch | |
 | 6 | Elba wreckage: failure in the region of the roof ADF window, by fatigue (s4) | FAA Lessons Learned quoting the Elba report: "in the region of the A.D.F. window, brought about by fatigue" | |
 | 6b | second source | Migflug (2025): crack began near the rear ADF aerial window | |

@@ -110,8 +110,8 @@
      "sound": "crack"
     }
    ],
-   "tts": "Investigators sank a whole Comet in a water tank and pumped it up and down. At about three thousand cycles, it split... at a window corner.",
-   "caption": "Investigators sank a whole Comet in a water tank|and pumped it up and down.|At about three thousand cycles,|it split...|at a window corner.",
+   "tts": "Investigators sank a whole Comet in a water tank and pumped it up and down. At about three thousand cycles, real flights included, it split... at a window corner.",
+   "caption": "Investigators sank a whole Comet in a water tank|and pumped it up and down.|At about three thousand cycles,|real flights included,|it split...|at a window corner.",
    "params": {
     "fn": "c_tank",
     "split_at": "split"
