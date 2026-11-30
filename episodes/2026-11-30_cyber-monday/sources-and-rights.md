@@ -21,7 +21,7 @@
 Not used / cut: "12th-biggest day historically" (BusinessWeek via hoaxes; conflicts with comScore's 8th, different measure), 2005 dollar figure ($485M comScore via CNN; not needed), the 77% retailer stat and 37% survey (not needed), Ellen Davis as sole coiner (sources differ: Davis vs. Davis + Ray Greenly), Adobe's "biggest online shopping day of all time" (Adobe's own claim; we say "a record").
 
 ## Fact-check
-(see post.json qa.fact_check)
+Verdict PASS · 2 passes · 15 claims · 0 swaps. Pass 1 (self): core claim + script against 9 sources opened this run via fetch agents. Pass 2 (fresh general-purpose agent, WebFetch only): re-opened all 9 ledger URLs, PASS in round 1; optional wording applied ("may have had" in the YouTube description). TL;DR shortened afterwards to "five years before comScore ranked it No. 1" (same claim, ledger rows 1 and 7).
 
 ## Asset provenance
 - Visuals: all code-drawn (Pillow) for this episode (calendar, crown, sticker, stamp, generic press-release sheet with verbatim headline/dateline only, CRT monitor, desk, boxes, rank chart). No logos, photos, web pages or people.
