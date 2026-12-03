@@ -1,24 +1,24 @@
-# Sources and rights · Why are clocks dropping the leap second? (v4 demo, slot 2026-12-03)
-Checked 2026-11-26. Re-open every source on the day before posting.
+# Sources and rights · BB-20261203-021 · Why are clocks dropping the leap second? (2026-12-03, slot A)
+All sources opened on 2026-12-03 (America/New_York). Fact-check verdict: **PASS** (pass 1 self on core claim; pass 2 independent fresh agent, WebFetch only, round 1 PASS, 16 claims, 0 required fixes; optional "spin wobbles" -> "spin speeds up and slows down" applied).
 
 ## Claim ledger
-| # | Claim (where) | Source | Support |
+| # | Claim (where) | Source (publisher, date, URL) | Support |
 |---|---|---|---|
-| 1 | Atomic seconds are constant; Earth's rotation varies: tides slow it, changes inside Earth (core) speed it up or slow it (s2) | National Geographic (Jul 24, 2025, quoting Agnew, Scripps): Moon's tidal influence slows rotation; core slowed and the rest of Earth sped up; Discover (2025) | |
-| 2 | 2.7 ms/day × ~370 days ≈ 1 s (s3) | Our calculation; labeled ILLUSTRATIVE NUMBERS on screen; not a measured average | 0.0027 × 370 = 0.999 |
-| 3 | A leap second was applied when UT1−UTC approached 0.9 s; 23:59:60 (s4) | BIPM, Resolution 4 of the 27th CGPM (2022) https://www.bipm.org/en/cgpm-2022/resolution-4 | "predicted to approach 0.9 seconds, a leap second is applied" |
-| 4 | 27 leap seconds since 1972; 9 in the 1970s; last on Dec 31, 2016 (s5, chart) | IERS Bulletin C leap-second table as distributed in IANA tzdata leap-seconds.list (file "updated through IERS Bulletin C", expires 28 June 2027) | 28 entries: TAI−UTC 10 s (1 Jan 1972) → 37 s (1 Jan 2017); insertions effective 1 Jul 1972 … 1 Jan 1980 = 9 in the 1970s |
-| 4b | second source | Euronews (Oct 16, 2026): 27 leap seconds since 1972, most recent end of 2016; CTV News (2025): nine in the 1970s, none since 2016 | |
-| 5 | Recent years had the shortest days measured since atomic timekeeping began (s6) | National Geographic (Jul 2025): "the shortest days since atomic timekeeping began in 1955"; Discover: July 5, 2024 shortest day on record | |
-| 6 | A negative leap second (deleting a second) has never been applied; seen as high risk (s6) | BIPM, CGPM 2026 Resolution 5 https://www.bipm.org/en/cgpm-2026/resolution-5 | "has never been applied… high risk of causing anomalies and disruption to critical infrastructures" |
-| 7 | Odds of a negative leap second ~30% by 2035 (s6 VO "timekeepers put the odds at thirty percent by 2035"; chip "CCTF/IERS") | Resolution 5 noting clause: March 2025 CCTF/IERS workshop estimate "reaching a 30 % probability by 2035" | |
-| 8 | In October (15 Oct 2026, 28th CGPM) timekeepers voted for continuous UTC from 20 May 2027 with |UT1−UTC| up to 3,600 s (s7, cover) | BIPM Resolution 5 (2026): "continuous UTC will become effective on 20 May 2027"; "maximum value… 3 600 seconds (1 hour)" | |
-| 8b | second source | Euronews (Oct 16, 2026); xenospectrum (adopted Oct 15, 2026) | |
-| 9 | Cover: "Why minutes will stop getting 61 seconds" | follows from 3 and 8 (a leap second makes a 61-second minute; continuous UTC has none) | |
+| 1 | Earth's spin speeds up and slows down; recently it sped up (shortest days since atomic timekeeping began) (S2, S4) | National Geographic, Jul 21, 2025 (re-opened by the checker); Euronews, Oct 16, 2026 https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027 | Euronews: "in recent years it has at times been spinning slightly faster" |
+| 2 | A leap second was added when the gap neared 0.9 s; clock reads 23:59:60 (S2, gauge) | BIPM CGPM 2022 Resolution 4 (re-opened by checker); lilting.ch https://lilting.ch/en/articles/leap-second-abolition-adopted-cgpm | "to keep it within 0.9 seconds of UT1"; Res. 4: "predicted to approach 0.9 seconds, a leap second is applied" |
+| 3 | 27 leap seconds since 1972; last one Dec 31, 2016 (S3, chart) | IERS Bulletin C table via IANA tzdata https://raw.githubusercontent.com/eggert/tz/main/leap-seconds.list (28 rows, TAI-UTC 10 s 1 Jan 1972 -> 37 s 1 Jan 2017; file expires 28 June 2027); Euronews (above) | "27 leap seconds have been added since 1972"; most recent at the end of 2016 |
+| 4 | 9 in the 1970s (chart band) | leap-seconds.list: insertions effective 1 Jul 1972 ... 1 Jan 1980 = offsets 11-19 = 9 (the 1 Jan 1980 one inserted Dec 31, 1979) | counted twice (self + checker) |
+| 5 | A negative leap second has never been applied (S4 "first-ever", "never done before") | BIPM CGPM 2026 draft resolutions https://www.bipm.org/documents/d/guest/cgpm-2026-draft-resolutions ; xenospectrum https://xenospectrum.com/en/leap-seconds-end-continuous-utc/ ; Nature World News Oct 16, 2026 https://www.natureworldnews.com/articles/73572/20261016/earths-faster-spin-raised-risk-first-negative-leap-second-so-timekeepers-voted-retire-leap.htm | "a negative leap second has not previously been applied"; "has never once been applied" |
+| 6 | 30% chance by 2035 (CCTF/IERS) (S4 chip) | BIPM draft (above): March 2025 CCTF/IERS workshop "reaching a 30 % probability by 2035"; xenospectrum: "Resolution 5 likewise puts the probability ... by 2035 at 30%" | probability, not a forecast |
+| 7 | Voted in October (Oct 15, 2026, 28th CGPM, Resolution 5); continuous UTC from 20 May 2027; no more leap seconds (S5, cover, captions) | Euronews (above): "decided to end the practice on Thursday 15 October 2026", "from 20 May 2027 ... UTC will run continuously"; lilting.ch: "Continuous UTC takes effect on May 20, 2027"; BIPM draft: "continuous UTC will become effective on 20 May 2027" | |
+| 8 | Gap can grow to one hour (S5, TL;DR) | BIPM draft: "maximum value for the difference \|UT1-UTC\| will be 3 600 seconds (1 hour)"; Euronews: "potentially reaching 3,600 seconds, or one hour" | |
+| 9 | Pearl: TAI 37 s ahead of UTC = 10 s (1972) + 27 leap seconds; stays fixed without leap seconds | leap-seconds.list (rows 10 -> 37) + arithmetic 10 + 27 = 37; continuous UTC (claim 7) | |
+| 10 | Cover "Why minutes will stop getting 61 seconds" | follows from 2 (23:59:60 = a 61-second minute) and 7 | |
+| 11 | Pinned comment "Part 2 of our time-zones episode" | in-house: BB-20261118-004 Why does the U.S. have time zones? (published) | |
 
 ## Assumptions and simplifications
-- Earth panels are schematic (view from above the pole; continents are blobs). The log axis is labeled. The staircase is drawn from the exact table dates.
-- "Your phone keeps atom time" is a simplification: phones sync to UTC, which is atomic time with leap seconds; phrased as "counts atoms" in the payoff.
+- "Your phone keeps time with atoms": phones sync to UTC, which is atomic time (with leap seconds until 2027).
+- Earth panels are schematic (continents are blobs). The staircase is drawn from the exact table dates. The log axis is labeled.
 
-## Asset rights
-All visuals drawn in code; leap-second dates from IANA tzdata (public domain data from IERS Bulletin C). Inter (OFL); DejaVu Sans Mono. Narration Kokoro rotation voice for 2026-12-03 (Apache-2.0), disclosed as synthetic. Sound effects synthesized.
+## Asset provenance
+All visuals drawn in code (templates/world.py + episode scenes.py); leap-second dates from IANA tzdata (public-domain IERS data). Fonts: Inter (OFL), DejaVu Sans Mono. Narration: Kokoro af_kore, Apache-2.0 (synthetic voice, disclosed). Sound effects: synthesized (templates/sfx.py). Music bed: synthesized by the renderer.

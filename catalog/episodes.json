@@ -271,26 +271,6 @@
    "status": "v4 demo"
   },
   {
-   "id": "PLAN-20261203-leapsecond",
-   "date": "2026-12-03",
-   "title": "Why are clocks dropping the leap second?",
-   "series": "The Fine Print",
-   "premise": [
-    "time",
-    "leap second",
-    "earth rotation",
-    "atomic clocks",
-    "utc"
-   ],
-   "narrative_structure": "comparison_two_worlds",
-   "animation_approach": "TWO_WORLDS",
-   "cover_composition": "split_two_worlds",
-   "opener_pattern": "two_things_disagree",
-   "ending_pattern": "permission_reveal",
-   "environment": "two_skies",
-   "status": "v4 demo"
-  },
-  {
    "id": "PLAN-20261204-nickel",
    "date": "2026-12-04",
    "title": "Why does a nickel cost 13 cents to make?",
@@ -481,6 +461,26 @@
    "opener_pattern": "stat + open question (About two hundred times a year... So why doesn't your video freeze?)",
    "ending_pattern": "image/consequence (your video just takes another road)",
    "environment": "seabed"
+  },
+  {
+   "id": "BB-20261203-021",
+   "date": "2026-12-03",
+   "title": "Why are clocks dropping the leap second?",
+   "series": "The Fine Print",
+   "premise": [
+    "time",
+    "leap second",
+    "earth rotation",
+    "atomic clocks",
+    "utc"
+   ],
+   "narrative_structure": "comparison_two_worlds",
+   "animation_approach": "TWO_WORLDS",
+   "secondary_approach": "DATA_STORY + SCALE_REVEAL",
+   "cover_composition": "split_two_worlds",
+   "opener_pattern": "tension/paradox (Your phone keeps time with atoms. The sun keeps time with a spinning planet. They don't agree.)",
+   "ending_pattern": "image to remember (your phone and the sun are now allowed to disagree)",
+   "environment": "two_skies"
   }
  ]
 }
