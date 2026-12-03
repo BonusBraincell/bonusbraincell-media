@@ -33,6 +33,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-21 | Why do ships fly Liberia's or Panama's flag? | https://www.instagram.com/reel/DgBYbkBJI-b/ | https://www.tiktok.com/@bonusbraincell/video/7710766370878770462 | https://www.youtube.com/watch?v=GMRZd9-KDrU |
 | 2026-11-26 | Why is Thanksgiving on the fourth Thursday? | https://www.instagram.com/reel/DgNRKf4u1si/ | https://www.tiktok.com/@bonusbraincell/video/7712479284287245582 | https://www.youtube.com/watch?v=bWFxnpiY5r4 |
 | 2026-11-29 | Why is pachinko legal in Japan? | https://www.instagram.com/reel/DgWgLjEhrNh/ | https://www.tiktok.com/@bonusbraincell/video/7713810440387693838 | https://www.youtube.com/watch?v=h2B8T-JtnnY |
+| 2026-12-03 | Why are clocks dropping the leap second? | https://www.instagram.com/reel/Dgf0SqEIe3S/ | https://www.tiktok.com/@bonusbraincell/video/7715152443562020110 | https://www.youtube.com/watch?v=Uc-uj2OCT9o |
 
 ## You Asked
 (no episodes yet)
