@@ -26,6 +26,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-28 | What happens if an elevator cable snaps? | https://www.instagram.com/reel/DgTZmI-s2QN/ | https://www.tiktok.com/@bonusbraincell/video/7713362964513950990 | https://www.youtube.com/watch?v=8Xwv_JmUnXc |
 | 2026-11-29 | Why aren't credit card numbers random? | https://www.instagram.com/reel/DgVO8fmqnVQ/ | https://www.tiktok.com/@bonusbraincell/video/7713627219091819790 | https://www.youtube.com/watch?v=XJjJfxhcMi4 |
 | 2026-11-30 | Why don't undersea cable breaks freeze your video? | https://www.instagram.com/reel/DgYjs9yBb6f/ | https://www.tiktok.com/@bonusbraincell/video/7714106511655472398 | https://www.youtube.com/watch?v=JZxPSQs2Fog |
+| 2026-12-04 | How did fish get into a pond no river reaches? | https://www.instagram.com/reel/Dgi2YYxR29L/ | https://www.tiktok.com/@bonusbraincell/video/7715589705877802254 | https://www.youtube.com/watch?v=iZnJzt-Sdk8 |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
