@@ -13,6 +13,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-27 | Why is it called Black Friday? | https://www.instagram.com/reel/DgQFBImTiCt/ | https://www.tiktok.com/@bonusbraincell/video/7712884260146859277 | https://www.youtube.com/watch?v=B40lAO8FDEQ |
 | 2026-11-28 | Why can one narrow strait move your gas price? | https://www.instagram.com/reel/DgSpcNZzmOv/ | https://www.tiktok.com/@bonusbraincell/video/7713254487783116046 | https://www.youtube.com/watch?v=3uhP0b8E5co |
 | 2026-11-30 | Why does Cyber Monday exist? | https://www.instagram.com/reel/DgXyrHOPn9z/ | https://www.tiktok.com/@bonusbraincell/video/7713996173694012685 | https://www.youtube.com/watch?v=9IGdOCf8KIE |
+| 2026-12-04 | Why does a nickel cost 13 cents to make? | https://www.instagram.com/reel/DgiTNUxuRYX/ | https://www.tiktok.com/@bonusbraincell/video/7715511469877546254 | https://www.youtube.com/watch?v=QZxIRoDhBu0 |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |
