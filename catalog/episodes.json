@@ -481,6 +481,26 @@
    "opener_pattern": "tension/paradox (Your phone keeps time with atoms. The sun keeps time with a spinning planet. They don't agree.)",
    "ending_pattern": "image to remember (your phone and the sun are now allowed to disagree)",
    "environment": "two_skies"
+  },
+  {
+   "id": "BB-20261204-023",
+   "date": "2026-12-04",
+   "title": "How did fish get into a pond no river reaches?",
+   "series": "How Does That Even Work?",
+   "premise": [
+    "fish dispersal",
+    "ducks",
+    "fish eggs",
+    "isolated ponds",
+    "gut passage"
+   ],
+   "narrative_structure": "myth_then_mechanism",
+   "animation_approach": "VISUAL_CASE_FILE",
+   "secondary_approach": "SYSTEM_CUTAWAY",
+   "cover_composition": "diagram_hero",
+   "opener_pattern": "payoff-first, EXP-10 B (Ducks can poop out living fish eggs.)",
+   "ending_pattern": "image to remember (a duck may have flown over)",
+   "environment": "marsh_dusk"
   }
  ]
 }

@@ -1,0 +1,258 @@
+{
+ "workflow": "v4",
+ "title": "How did fish get into a pond no river reaches?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261204-023",
+ "slot_date": "2026-12-04",
+ "slot": "B",
+ "environment": "marsh_dusk",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "How do fish end up in a pond that no river or stream reaches?",
+  "audience_reason": "A childhood-style puzzle most adults never got answered; trend bank #6 (IG 105K views from a 175-follower account, measured Nov 26, not re-measured) shows the question travels; myths & surprising science lane, slot B trend pick.",
+  "editorial_contribution": {
+   "type": "resolved contradiction/misconception + real dataset",
+   "statement": "We set the long-held feet-and-feathers guess (which the PNAS paper says has almost no evidence) against the 2020 Hungarian experiment, drawn exactly: ~8,000 carp eggs as a 400-dot grid, then the narrowing count 18 whole -> 12 alive -> 3 hatched, the one-hour passage time and the authors' ~60 km estimate, ending on the caveat that it is a lab result."
+  },
+  "narrative_structure": "myth_then_mechanism",
+  "animation_approach": "VISUAL_CASE_FILE",
+  "secondary_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "Payoff-first cold open: a mallard crosses a dusk meadow and a glowing yellow egg drops into a lonely pond. The old guess shows eggs stuck to a standing duck's feet and feathers until a red 'almost no evidence' chip lands. The experiment fills an exact 20x20 dot grid (1 dot = 20 eggs) to ~8,000. Central sequence: a stream of eggs rides through a simplified duck-gut cutaway, nearly all fade mid-gut, and 18 large egg tokens appear; 6 turn grey (12 alive, embryo dots) and 3 turn into baby fish. Then a top-down countryside: the duck carries an egg between two unconnected ponds while a clock sweeps to one hour (authors' estimate up to ~60 km). Payoff: tiny fish in the lonely pond, 'lab study, not yet shown in the wild'.",
+  "cover_composition": {
+   "type": "diagram_hero",
+   "layout": "top",
+   "environment": "marsh_dusk",
+   "text_amount": "two short lines",
+   "main_object": "big mallard flying low over a dusk pond, a glowing yellow egg dropping, a tiny fish in the water"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: generic duck, pond and landscape; the duck-gut path is simplified; which 6 of 18 tokens go grey and which 3 hatch is arbitrary (counts exact); ~8,000 = 8 mallards x ~500 eggs x 2 carp species (Science News, Science News Explores: 'some 8,000'); 60 km is the authors' rough estimate, labeled. Lab result with force-fed captive birds; establishment in the wild not shown (stated).",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic mallards, ponds, landscape, eggs, fish; no photos, maps, logos or people; Inter (OFL); narration Kokoro am_fenrir (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "None on fish, birds or dispersal in catalog/episodes.json. Closest structure: BB-20261201 pearls (planned myth then mechanism, not published); BB-20261127-013 Black Friday (myth then mechanism on a word origin). This one is biology evidence drawn from a dataset."
+  ],
+  "render_review_status": "qa_passed (render 44.13 s, qa-report pass_ true, fact-check PASS, editorial gate PASS)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "dusk meadow with a lonely pond; a mallard flies across and drops a glowing yellow egg into the pond",
+   "changes": [
+    "duck flies across",
+    "egg drops on 'living fish eggs', ripple",
+    "chip 'no river in or out' on 'no river'"
+   ],
+   "explain": {
+    "understand": "payoff first: fish eggs can survive a trip through a duck, which could explain how fish reach isolated ponds",
+    "objects": "meadow, pond with reeds, flying mallard, yellow egg, ripple",
+    "change": "the duck passes and an egg falls into the pond",
+    "cause": "a duck excreting an egg it swallowed elsewhere (illustration)",
+    "text": [
+     "ILLUSTRATION",
+     "no river in or out"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "living fish eggs",
+     "sound": "pop"
+    }
+   ],
+   "tts": "Ducks can poop out living fish eggs. That might solve an old puzzle: how do fish get into a pond no river reaches?",
+   "caption": "Ducks can poop out|living fish eggs.|That might solve|an old puzzle:|how do fish|get into a pond|no river reaches?",
+   "params": {
+    "fn": "df_hook",
+    "drop_at": "living fish eggs",
+    "q_at": "no river"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "standing mallard with yellow eggs stuck on its feet and breast feathers; red 'almost no evidence' chip",
+   "changes": [
+    "eggs appear on feet and feathers",
+    "labels 'eggs on feet?' and 'on feathers?'",
+    "red chip on 'almost no evidence'"
+   ],
+   "explain": {
+    "understand": "the long-standing idea was external transport on feet/feathers, but it has almost no evidence",
+    "objects": "mallard standing at the shore, small eggs on feet and feathers",
+    "change": "eggs appear, then the evidence verdict",
+    "cause": "the old hypothesis vs lack of evidence (PNAS 2020 introduction)",
+    "text": [
+     "THE OLD GUESS",
+     "eggs on feet?",
+     "on feathers?",
+     "almost no evidence",
+     "Source: Lovas-Kiss et al., PNAS 2020"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "almost no evidence",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "The usual guess? Eggs stuck to birds' feet or feathers. But there's almost no evidence for that.",
+   "caption": "The usual guess?|Eggs stuck|to birds' feet|or feathers.|But there's almost|no evidence|for that.",
+   "params": {
+    "fn": "df_guess",
+    "no_at": "almost no evidence"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "experiment case file: eight duck icons; an exact 20x20 dot grid (1 dot = 20 eggs) fills while a counter climbs to ~8,000",
+   "changes": [
+    "ducks appear",
+    "grid fills to 400 dots, counter to ~8,000"
+   ],
+   "explain": {
+    "understand": "the test: about 8,000 carp eggs were fed to mallards and the droppings were searched",
+    "objects": "8 duck icons, 400-dot grid, counter",
+    "change": "the grid fills to ~8,000 eggs",
+    "cause": "the researchers' feeding experiment",
+    "text": [
+     "EXPERIMENT · HUNGARY · PUBLISHED 2020",
+     "~8,000 carp eggs fed",
+     "1 dot = 20 eggs · Lovas-Kiss et al., PNAS 2020"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "eight thousand",
+     "sound": "tick"
+    }
+   ],
+   "tts": "So scientists in Hungary fed about eight thousand carp eggs to mallard ducks... and checked the droppings.",
+   "caption": "So scientists|in Hungary|fed about|eight thousand|carp eggs|to mallard ducks...|and checked|the droppings.",
+   "params": {
+    "fn": "df_lab",
+    "fed_at": "mallard ducks"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.04,
+   "subject": "central sequence: eggs stream through a simplified duck gut cutaway, nearly all fade; 18 large eggs appear, 6 go grey (12 alive), 3 become baby fish",
+   "changes": [
+    "eggs stream through the gut, most fade",
+    "18 eggs on 'Eighteen'",
+    "6 grey on 'Twelve'",
+    "3 fish on 'three hatched'"
+   ],
+   "explain": {
+    "understand": "gut passage destroys nearly all eggs, but 18 came out whole, 12 alive, 3 hatched",
+    "objects": "duck cutaway, gut path, egg stream, 18 egg tokens, 3 fish",
+    "change": "the count narrows 18 -> 12 -> 3",
+    "cause": "digestion destroys most eggs; a few pass intact and viable",
+    "text": [
+     "DUCK GUT · SIMPLIFIED",
+     "nearly all digested",
+     "18 whole",
+     "12 alive",
+     "3 hatched"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Eighteen",
+     "sound": "pop"
+    },
+    {
+     "at": "three hatched",
+     "sound": "chime"
+    }
+   ],
+   "tts": "Almost all of them were digested. Eighteen came out whole. Twelve were still alive. And three hatched into baby fish.",
+   "caption": "Almost all of them|were digested.|Eighteen|came out whole.|Twelve|were still alive.|And three hatched|into baby fish.",
+   "params": {
+    "fn": "df_gut",
+    "whole_at": "Eighteen",
+    "alive_at": "Twelve",
+    "hatch_at": "three hatched"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.05,
+   "subject": "top-down countryside: two unconnected ponds; a duck carrying an egg flies the dashed route while a clock sweeps to 1 hour",
+   "changes": [
+    "chip 'most eggs passed within 1 hour'",
+    "duck flies, clock sweeps",
+    "'up to ~60 km' on 'sixty'"
+   ],
+   "explain": {
+    "understand": "most surviving eggs came out within an hour, which the authors estimate could mean tens of kilometers of flight",
+    "objects": "two ponds, dashed route, duck with egg, clock",
+    "change": "the duck flies pond to pond as the clock reaches one hour",
+    "cause": "flight speed x gut-passage time (authors' estimate)",
+    "text": [
+     "ILLUSTRATION · NOT TO SCALE",
+     "most eggs passed within 1 hour",
+     "authors' estimate:",
+     "up to ~60 km",
+     "1 h"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Rare, yes",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "Rare, yes. But most passed within an hour, and the researchers estimate that's up to about sixty kilometers of flight.",
+   "caption": "Rare, yes.|But most passed|within an hour,|and the researchers|estimate that's|up to about|sixty kilometers|of flight.",
+   "params": {
+    "fn": "df_hour",
+    "km_at": "sixty"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "back at the pond: three tiny yellow fish swim; the duck flies off; chip 'lab study · not yet shown in the wild'; slow push in",
+   "changes": [
+    "fish swim",
+    "duck leaves",
+    "chip"
+   ],
+   "explain": {
+    "understand": "the caveat and the image to remember: one possible route for fish to reach isolated ponds",
+    "objects": "pond, three small fish, duck flying away",
+    "change": "duck leaves, fish keep swimming",
+    "cause": "possible egg dispersal by ducks",
+    "text": [
+     "lab study · not yet shown in the wild"
+    ]
+   },
+   "sfx": [],
+   "tts": "It's a lab result, not yet shown in the wild. But the next lonely pond with fish? A duck may have flown over. Follow for one bonus braincell per scroll.",
+   "caption": "It's a lab result,|not yet shown|in the wild.|But the next|lonely pond|with fish?|A duck may have|flown over.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "df_payoff"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "curious",
+  "bpm": 88,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

@@ -429,6 +429,22 @@
    ],
    "light": false,
    "_use": "oceans, seafloor, underwater infrastructure; a deep teal water column fading to near-black (added 2026-11-30 for the undersea cables episode)"
+  },
+  "marsh_dusk": {
+   "top": "#2E2A4F",
+   "bottom": "#0F241C",
+   "texture": "none",
+   "surface": "#24443A",
+   "line": "#4E6E62",
+   "ink": "#F4F6FB",
+   "muted": "#B9C9C0",
+   "support": [
+    "#6FA58A",
+    "#E9A86B",
+    "#8FB8E8"
+   ],
+   "light": false,
+   "_use": "wetlands, ponds, birds, nature at dusk; a violet dusk sky fading into dark marsh green (added 2026-12-04 for the duck-and-fish-eggs episode)"
   }
  },
  "sfx": {
