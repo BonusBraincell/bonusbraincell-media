@@ -260,7 +260,7 @@ def n_scale(img, d, t, p, ctx):
     return img
 
 def n_law(img, d, t, p, ctx):
-    """Why not switch metals? Today's solid alloy vs the bill's zinc core with a nickel outer layer (cross-sections)."""
+    """Why not switch metals? Today's solid alloy vs the new law's zinc core with a nickel outer layer (cross-sections)."""
     dur = p["_dur"]; bill = p.get("bill_at", dur * 0.5)
     # penny row: production ended
     pa = 1 - WD.ease_out(WD.seg(t, bill - 0.2, bill + 0.3))
@@ -284,11 +284,11 @@ def n_law(img, d, t, p, ctx):
     WD.T(d, (300, 1140), "75% copper · 25% nickel", "small", WD.lerp((14, 24, 38), INK, a1), "mm", size=30)
     a2 = WD.ease_out(WD.seg(t, bill, bill + 0.5))
     if a2 > 0:
-        section(740, 900, 300, [("ni", 0.14, SILVER_L), ("zn", 0.72, (150, 158, 170)), ("ni", 0.14, SILVER_L)], "BILL: ZINC CORE", a2)
+        section(740, 900, 300, [("ni", 0.14, SILVER_L), ("zn", 0.72, (150, 158, 170)), ("ni", 0.14, SILVER_L)], "NEW LAW: ZINC CORE TEST", a2)
         WD.T(d, (740, 1000), "zinc", "label", NAVY, "mm")
         d.line([(740, 1086), (740, 1122)], fill=Y, width=4)
         WD.T(d, (740, 1150), "nickel outer layer", "small", Y, "mm")
-        WD.T(d, (540, 1270), "Common Cents Act, passed by Congress Sept. 2026: lets Treasury test it", "source", MUTED, "mm")
+        WD.T(d, (540, 1270), "Common Cents Act, signed Nov. 20, 2026", "source", MUTED, "mm")
     return img
 
 def n_receipt(img, d, t, p, ctx):

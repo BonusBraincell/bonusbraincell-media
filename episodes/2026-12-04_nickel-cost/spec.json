@@ -2,7 +2,7 @@
  "workflow": "v4",
  "title": "Why does a nickel cost 13 cents to make?",
  "series": "Follow the Money",
- "post_id": "DEMO-20261204-nickel",
+ "post_id": "BB-20261204-022",
  "slot_date": "2026-12-04",
  "environment": "mint_floor",
  "scene_module": "scenes.py",
@@ -10,7 +10,7 @@
  "speed": 1.06,
  "record": {
   "question": "Why does a nickel cost 13 cents to make, and why does the Mint keep making it?",
-  "audience_reason": "Everyone handles nickels; the penny just ended and Congress is now changing the nickel. Recognizable in the news and at the register.",
+  "audience_reason": "Everyone handles nickels; the penny just ended and a new law (Nov. 20, 2026) opens the door to a cheaper nickel. Recognizable in the news and at the register.",
   "editorial_contribution": {
    "type": "calculation + resolved contradiction",
    "statement": "We follow one coin through the Mint's own FY2025 cost lines (10.97 + 2.24 + 0.10 = 13.31 cents), show it sold to the Fed at face value, scale the gap to the year's 615 million coins, and resolve why the Mint can't simply switch metals (the alloy is in the statute)."
@@ -18,7 +18,7 @@
   "narrative_structure": "journey",
   "animation_approach": "FOLLOW_THE_JOURNEY",
   "secondary_approach": "DATA_STORY",
-  "custom_scene": "A single nickel rides a production line under a running cost meter; a to-scale receipt bar with a face-value line; a coin-and-5¢ exchange with the Fed; a growing coin pile with a shortfall counter; cross-sections of today's alloy vs the bill's zinc core.",
+  "custom_scene": "A single nickel rides a production line under a running cost meter; a to-scale receipt bar with a face-value line; a coin-and-5¢ exchange with the Fed; a growing coin pile with a shortfall counter; cross-sections of today's alloy vs the new law's zinc core.",
   "cover_composition": {
    "type": "object_hero",
    "layout": "top",
@@ -26,13 +26,13 @@
    "text_amount": "two short lines",
    "main_object": "a single nickel, huge, with a 13.31¢ tag"
   },
-  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: the Mint's unit cost includes cost of goods sold, SG&A and distribution to the Fed; the report does not split metal from fabrication, so the script says 'metal plus making'. Bill status: passed by Congress Sept 2026; the script says 'would let Treasury test', which holds whether or not it has been signed.",
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: the Mint's unit cost includes cost of goods sold, SG&A and distribution to the Fed; the report does not split metal from fabrication, so the script says 'metal plus making'. Law status re-checked 2026-12-04: Common Cents Act (H.R. 10167) signed Nov 20, 2026 (P.L. 119-143); it lets Treasury test a zinc-core nickel, no new alloy chosen.",
   "asset_provenance": "All visuals drawn in code (Pillow) for this episode; no portrait or real coin artwork; Inter (OFL); DejaVu Sans Mono (Bitstream Vera license); narration Kokoro (Apache-2.0); sound effects synthesized (templates/sfx.py).",
   "similar_recent_episodes": [
    "BB-20261125-011 Who actually pays a tariff? (same series, money mechanics; different subject)",
    "BB-20261117-003 What happens when you tap your card? (money through institutions; different structure)"
   ],
-  "render_review_status": "draft"
+  "render_review_status": "fact_checked"
  },
  "scenes": [
   {
@@ -64,8 +64,8 @@
      "sound": "clink"
     }
    ],
-   "tts": "This coin is worth five cents. Making it and shipping it cost the U.S. Mint more than thirteen.",
-   "caption": "This coin is worth five cents.|Making it and shipping it|cost the U.S. Mint more than thirteen.",
+   "tts": "This coin is worth five cents. Making and shipping it cost more than thirteen.",
+   "caption": "This coin is worth five cents.|Making and shipping it|cost more than thirteen.",
    "params": {
     "fn": "n_hook",
     "cost_at": "more than thirteen"
@@ -102,16 +102,16 @@
    },
    "sfx": [
     {
-     "at": "punches",
+     "at": "Pressed",
      "sound": "stamp"
     }
    ],
-   "tts": "Follow one nickel. It starts as a strip of metal: three parts copper, one part nickel, a recipe set by federal law. A press punches out a blank and stamps it. Metal plus making: about eleven cents.",
-   "caption": "Follow one nickel.|It starts as a strip of metal:|three parts copper, one part nickel,|a recipe set by federal law.|A press punches out a blank and stamps it.|Metal plus making: about eleven cents.",
+   "tts": "Follow one nickel. Its metal mix is set by federal law. Pressed and stamped: about eleven cents.",
+   "caption": "Follow one nickel.|Its metal mix is set by federal law.|Pressed and stamped:|about eleven cents.",
    "params": {
     "fn": "n_strip",
     "law_at": "federal law",
-    "punch_at": "punches"
+    "punch_at": "Pressed"
    }
   },
   {
@@ -137,12 +137,13 @@
      "+ 2.24¢ overhead"
     ]
    },
-   "tts": "Then its share of the Mint's admin costs. Another two and a quarter cents.",
-   "caption": "Then its share of the Mint's admin costs.|Another two and a quarter cents.",
+   "tts": "Overhead adds about two cents more.",
+   "caption": "Overhead adds about two cents more.",
    "params": {
     "fn": "n_overhead",
-    "add_at": "two and a quarter"
-   }
+    "add_at": "two cents"
+   },
+   "sfx": []
   },
   {
    "visual": "custom",
@@ -177,8 +178,8 @@
      "sound": "register"
     }
    ],
-   "tts": "Shipping to the Fed adds a tenth of a cent. Total: thirteen point three one cents, the Mint's own figure for fiscal 2025.",
-   "caption": "Shipping to the Fed adds a tenth of a cent.|Total: 13.31 cents,|the Mint's own figure for fiscal 2025.",
+   "tts": "Shipping adds a tenth. Total: thirteen point three one cents.",
+   "caption": "Shipping adds a tenth.|Total: 13.31 cents.",
    "params": {
     "fn": "n_ship",
     "total_at": "Total"
@@ -210,13 +211,14 @@
      "−8.31¢"
     ]
    },
-   "tts": "Here's the catch. The Mint sells new coins to the Fed at face value. It gets five cents back... and swallows the rest.",
-   "caption": "Here's the catch.|The Mint sells new coins to the Fed at face value.|It gets five cents back...|and swallows the rest.",
+   "tts": "But the Fed pays face value: five cents back... the rest is a loss.",
+   "caption": "But the Fed pays face value:|five cents back...|the rest is a loss.",
    "params": {
     "fn": "n_sale",
     "back_at": "five cents back",
     "gap_at": "the rest"
-   }
+   },
+   "sfx": []
   },
   {
    "visual": "custom",
@@ -249,50 +251,50 @@
      "sound": "coins"
     }
    ],
-   "tts": "Last fiscal year, it shipped about 615 million nickels and came out almost 51 million dollars behind.",
-   "caption": "Last fiscal year, it shipped about 615 million nickels|and came out almost 51 million dollars behind.",
+   "tts": "In fiscal 2025: about 615 million nickels, almost 51 million dollars behind.",
+   "caption": "In fiscal 2025: about 615 million nickels,|almost 51 million dollars behind.",
    "params": {
     "fn": "n_scale",
-    "per_at": 4.2
+    "per_at": 3.0
    }
   },
   {
    "visual": "custom",
    "transition": "push_up",
    "speed": 1.07,
-   "subject": "penny struck out; cross-section of today's solid alloy vs the bill's zinc core with nickel outer layer",
+   "subject": "penny struck out; cross-section of today's solid alloy vs the new law's zinc core with nickel outer layer",
    "changes": [
     "penny row on 'penny'",
     "today's alloy section",
-    "zinc-core section and labels on 'zinc core'"
+    "zinc-core section and labels on 'A new one'"
    ],
    "explain": {
-    "understand": "the Mint can't change the metal by itself; the law is changing",
+    "understand": "the Mint can't change the metal by itself; a new law lets Treasury test a cheaper zinc-core nickel",
     "objects": [
      "penny",
      "two coin cross-sections"
     ],
     "change": "the proposed layered coin appears",
-    "cause": "a bill passed by Congress",
+    "cause": "the Common Cents Act, signed Nov. 20, 2026",
     "text": [
      "TODAY: SOLID ALLOY",
      "75% copper · 25% nickel",
-     "BILL: ZINC CORE",
+     "NEW LAW: ZINC CORE TEST",
      "nickel outer layer"
     ]
    },
-   "tts": "So why not stop, like the penny? Cash still needs a five-cent coin. And the Mint can't just switch metals: the recipe is in the law. In September, Congress passed a bill that would let Treasury test a zinc core with a nickel outer layer.",
-   "caption": "So why not stop, like the penny?|Cash still needs a five-cent coin.|And the Mint can't just switch metals:|the recipe is in the law.|In September, Congress passed a bill|that would let Treasury test a zinc core|with a nickel outer layer.",
+   "tts": "Why not cheaper metal? The recipe is in the law. A new one, signed last month, lets Treasury test a zinc core.",
+   "caption": "Why not cheaper metal?|The recipe is in the law.|A new one, signed last month,|lets Treasury test a zinc core.",
    "params": {
     "fn": "n_law",
-    "bill_at": "zinc core"
-   }
+    "bill_at": "A new one"
+   },
+   "sfx": []
   },
   {
    "visual": "custom",
    "transition": "dissolve",
    "speed": 1.0,
-   "pause_after": 0.5,
    "subject": "a paper receipt prints: face value 5¢, cost to make 13.31¢",
    "changes": [
     "receipt prints line by line",
@@ -316,11 +318,12 @@
      "sound": "paper"
     }
    ],
-   "tts": "So every new nickel comes with an invisible receipt. Five cents of money. Thirteen cents of making. Follow for one bonus braincell per scroll.",
-   "caption": "So every new nickel comes with an invisible receipt.|Five cents of money.|Thirteen cents of making.|Follow for one bonus braincell per scroll.",
+   "tts": "Five cents of money. Thirteen cents of making. Follow for one bonus braincell per scroll.",
+   "caption": "Five cents of money.|Thirteen cents of making.|Follow for one bonus braincell per scroll.",
    "params": {
     "fn": "n_receipt"
-   }
+   },
+   "pause_after": 0.4
   }
  ],
  "caption_style": "kinetic",
@@ -328,5 +331,10 @@
   "mood": "curious",
   "bpm": 96,
   "peak_db": -30
- }
+ },
+ "duration_range": [
+  30,
+  55
+ ],
+ "slot": "A"
 }

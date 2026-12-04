@@ -271,7 +271,7 @@
    "status": "v4 demo"
   },
   {
-   "id": "PLAN-20261204-nickel",
+   "id": "BB-20261204-022",
    "date": "2026-12-04",
    "title": "Why does a nickel cost 13 cents to make?",
    "series": "Follow the Money",
@@ -285,10 +285,10 @@
    "narrative_structure": "journey",
    "animation_approach": "FOLLOW_THE_JOURNEY",
    "cover_composition": "object_hero",
-   "opener_pattern": "object_with_price",
-   "ending_pattern": "image_to_remember",
+   "opener_pattern": "object_with_price (This coin is worth five cents. Making and shipping it cost more than thirteen.)",
+   "ending_pattern": "number to repeat (Five cents of money. Thirteen cents of making.)",
    "environment": "mint_floor",
-   "status": "v4 demo"
+   "secondary_approach": "DATA_STORY"
   },
   {
    "id": "BB-20261127-013",
