@@ -445,6 +445,22 @@
    ],
    "light": false,
    "_use": "wetlands, ponds, birds, nature at dusk; a violet dusk sky fading into dark marsh green (added 2026-12-04 for the duck-and-fish-eggs episode)"
+  },
+  "sea_chart": {
+   "top": "#0F3B5E",
+   "bottom": "#082640",
+   "texture": "none",
+   "surface": "#15496F",
+   "line": "#3C6E95",
+   "ink": "#F4F6FB",
+   "muted": "#A9C4DA",
+   "support": [
+    "#D9CFB6",
+    "#6FA3C7",
+    "#E2603F"
+   ],
+   "light": false,
+   "_use": "world maps, projections, navigation charts, oceans; deep chart blue with sand-coloured land (added 2026-12-05 for the Greenland/Mercator episode)"
   }
  },
  "sfx": {

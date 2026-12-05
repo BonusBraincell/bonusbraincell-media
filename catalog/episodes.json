@@ -501,6 +501,28 @@
    "opener_pattern": "payoff-first, EXP-10 B (Ducks can poop out living fish eggs.)",
    "ending_pattern": "image to remember (a duck may have flown over)",
    "environment": "marsh_dusk"
+  },
+  {
+   "id": "BB-20261205-024",
+   "date": "2026-12-05",
+   "title": "Why does Greenland look as big as Africa?",
+   "series": "The Fine Print",
+   "premise": [
+    "Mercator projection",
+    "map distortion",
+    "Greenland",
+    "Africa",
+    "true size",
+    "scale factor",
+    "map projections"
+   ],
+   "narrative_structure": "calculation_reveal",
+   "animation_approach": "SCALE_REVEAL",
+   "secondary_approach": "DATA_STORY",
+   "cover_composition": "map_route",
+   "opener_pattern": "myth/contradiction on the object (\"On this map, X looks... It isn't even close.\")",
+   "ending_pattern": "number to repeat (\"Africa equals fourteen Greenlands.\")",
+   "environment": "sea_chart"
   }
  ]
 }

@@ -1,0 +1,296 @@
+{
+ "workflow": "v4",
+ "title": "Why does Greenland look as big as Africa?",
+ "series": "The Fine Print",
+ "post_id": "BB-20261205-024",
+ "slot_date": "2026-12-05",
+ "slot": "A",
+ "environment": "sea_chart",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "Why does Greenland look as big as Africa on world maps?",
+  "audience_reason": "Almost everyone grew up with the classroom Mercator map and has noticed the giant Greenland; the size gap (Africa ~14x) settles a common argument, and Greenland has been in the news all year. Calendar slot CAL-20261205 (competitor-adjacent outlier: map-projection explainers draw millions of views); Fine Print lane last posted Dec 3.",
+  "editorial_contribution": {
+   "type": "visual model",
+   "statement": "We project real Natural Earth coastlines ourselves: the Mercator map where Greenland is drawn slightly larger than Africa; the same two shapes at one equal-area scale with 14 Greenland tiles; a window of the globe unrolling into the Mercator rectangle with three equal circles growing to 1x, 1.15x and 2x across (exact sec of latitude); the 60 deg square holding four equator squares (x4 area, then x8.5 at 70 and x33 at 80 deg); and Greenland slid to the equator, re-projected every frame, so viewers watch the map shrink it."
+  },
+  "narrative_structure": "calculation_reveal",
+  "animation_approach": "SCALE_REVEAL",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "Central sequence (gm_unroll + gm_four + gm_slide): a window of the globe (orthographic, lon -90..30, lat -35..84, real coastlines) carries three equal yellow circles (8 deg radius, exact small circles) at 0, 30 and 60 deg N. On 'flat rectangle' every point of the window is interpolated from its globe position to its Mercator position, so meridians straighten into parallel lines and the circles stay round but grow: 1x, 1.15x, 2x across. A cut keeps the same world: the 60 deg circle's square fills with four copies of the equator square (x4 area), then chips show 70 deg x8.5 and 80 deg x33 while a yellow bracket marks Greenland's band (60-84 N). Then on the opening map Greenland leaves a ghost outline and slides to the equator over Africa, re-projected every frame, shrinking as it goes.",
+  "cover_composition": {
+   "type": "map_route",
+   "layout": "top",
+   "environment": "sea_chart",
+   "text_amount": "two lines",
+   "main_object": "big Mercator world map: glowing yellow Greenland and white-outlined Africa, the same drawn size"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: coastlines are Natural Earth 1:110m (generalised), so drawn areas are approximate (our outline areas give 13.7x; the narrated 14x uses Britannica's areas); the ship route is an illustration (labeled); circles are Tissot-style small circles of 8 deg radius at lon 15 E; 1x/1.15x/2x and x4/x8.5/x33 are sec and sec^2 of latitude (exact formula); the slide rotates Greenland's outline on the sphere (shape and true size kept) along the great circle from its centre to 2 N, 20 E and re-projects it in the same Mercator view every frame.",
+  "asset_provenance": "Map outlines: Natural Earth 1:110m Admin 0 Countries (public domain), projected and drawn in code (Pillow) for this episode; ship, compass and chips code-drawn; Inter (OFL); narration Kokoro af_sarah (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py). No photos, logos or third-party map tiles.",
+  "similar_recent_episodes": [
+   "No map-projection or geography-size premise in catalog/episodes.json. Closest: BB-20261118-004 time zones and BB-20261203-021 leap second (Fine Print, Earth geometry, but about time, not area); BB-20261128-015 Hormuz (dusk_map route map). This one is a projection calculation drawn on real outlines in a new sea_chart environment."
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "Mercator world map: yellow Greenland pulsing next to white-outlined Africa, both labeled; red 'not even close' chip",
+   "changes": [
+    "slow pull-out from Greenland",
+    "labels GREENLAND and AFRICA",
+    "red chip on 'even close'"
+   ],
+   "explain": {
+    "understand": "on the familiar Mercator map Greenland looks about as big as Africa, and that is badly wrong",
+    "objects": "Mercator map with real coastlines, yellow Greenland, Africa outlined",
+    "change": "camera pulls out; the verdict chip lands",
+    "cause": "the projection (explained next)",
+    "text": [
+     "MERCATOR MAP",
+     "GREENLAND",
+     "AFRICA",
+     "not even close"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "even close",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "On this map, Greenland looks about as big as Africa. It isn't even close.",
+   "caption": "On this map,|Greenland looks|about as big|as Africa.|It isn't|even close.",
+   "params": {
+    "fn": "gm_hook",
+    "no_at": "even close"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "equal-area view at one scale: Africa, and 14 yellow Greenland tiles popping in under it with a counter to x14",
+   "changes": [
+    "Africa drawn true to scale",
+    "Greenland tiles pop in 1..14",
+    "counter reaches x14 on 'fourteen'"
+   ],
+   "explain": {
+    "understand": "in real life Africa's area is about 14 Greenlands",
+    "objects": "Africa outline, 14 Greenland silhouettes at the same scale, counter, source line",
+    "change": "tiles accumulate to 14",
+    "cause": "real areas: 30.37M km2 vs 2.17M km2 (Britannica)",
+    "text": [
+     "REAL SIZES · SAME SCALE",
+     "AFRICA",
+     "×14",
+     "Areas: Britannica · 30.37M vs 2.17M km²"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "fourteen",
+     "sound": "pop"
+    }
+   ],
+   "tts": "In real life, Africa has the area of about fourteen Greenlands.",
+   "caption": "In real life,|Africa has|the area of|about fourteen|Greenlands.",
+   "params": {
+    "fn": "gm_true",
+    "n_at": "fourteen"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.06,
+   "subject": "the Mercator map: a yellow ship sails a straight dashed line across the Atlantic; a compass needle stays fixed",
+   "changes": [
+    "ship moves along the straight line",
+    "'one compass heading' on 'straight line'"
+   ],
+   "explain": {
+    "understand": "Mercator (1569) made the map for navigation: a straight line on it is a constant compass bearing",
+    "objects": "map, dashed straight route, ship, compass rose with fixed needle",
+    "change": "the ship advances; the needle never turns",
+    "cause": "the projection is built so straight lines are lines of constant bearing",
+    "text": [
+     "MERCATOR · 1569",
+     "one compass heading",
+     "route: illustration"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "1569",
+     "sound": "paper"
+    }
+   ],
+   "tts": "The map is from 1569. Gerardus Mercator made it for navigators: a straight line on it is one steady compass heading.",
+   "caption": "The map|is from 1569.|Gerardus Mercator|made it|for navigators:|a straight line|on it|is one steady|compass heading.",
+   "params": {
+    "fn": "gm_ship",
+    "line_at": "straight line"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "central sequence: a window of the globe with three equal yellow circles unrolls into the Mercator rectangle; circles grow to 1x, 1.15x, 2x across",
+   "changes": [
+    "globe window with 'same size on the globe'",
+    "unrolls on 'flat rectangle'",
+    "1x / 1.15x / 2x on 'up and down'"
+   ],
+   "explain": {
+    "understand": "meridians meet at the poles on a globe but stay parallel on Mercator, so the north is stretched sideways and, to keep shapes, vertically by the same factor",
+    "objects": "globe window with real coastlines and graticule, three equal circles at 0/30/60 deg N",
+    "change": "the globe window morphs into a rectangle; the circles grow but stay round",
+    "cause": "east-west stretch of 1/cos(latitude), matched north-south",
+    "text": [
+     "GLOBE → FLAT MAP · REAL COASTLINES",
+     "same size on the globe",
+     "1×",
+     "1.15×",
+     "2×",
+     "width on the map · scale = 1/cos(latitude)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "flat rectangle",
+     "sound": "swoosh_up"
+    }
+   ],
+   "tts": "But a globe is round: its longitude lines meet at the poles. On a flat rectangle, they never meet. So the north gets stretched sideways... and up and down just as much.",
+   "caption": "But a globe|is round:|its longitude lines|meet at the poles.|On a flat|rectangle,|they never meet.|So the north|gets stretched|sideways...|and up and down|just as much.",
+   "params": {
+    "fn": "gm_unroll",
+    "flat_at": "flat rectangle",
+    "ud_at": "up and down"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.05,
+   "subject": "same Mercator rectangle: four equator squares fly into the 60 deg square (x4 area); chips 70 deg x8.5 and 80 deg x33; Greenland's band bracketed",
+   "changes": [
+    "four squares fill the big square",
+    "'x4 area' chip on 'Four times'",
+    "ladder chips + Greenland bracket on 'nearly all'"
+   ],
+   "explain": {
+    "understand": "at 60 deg N lengths double, so areas grow 4x, and the stretch keeps rising; Greenland lies almost entirely north of 60",
+    "objects": "Mercator rectangle, circles, small and big squares, ladder chips, Greenland bracket",
+    "change": "four small squares fill the big one; the ladder appears",
+    "cause": "area scale = 1/cos^2(latitude)",
+    "text": [
+     "MERCATOR · HOW MUCH STRETCH",
+     "2× wide · 2× tall = ×4 area",
+     "70°N · ×8.5 area",
+     "80°N · ×33 area",
+     "Greenland",
+     "area on the map = 1/cos²(latitude)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Four times",
+     "sound": "register"
+    }
+   ],
+   "tts": "How much? At sixty degrees north, twice as wide and twice as tall. Four times the area. And nearly all of Greenland sits farther north.",
+   "caption": "How much?|At sixty degrees|north,|twice as wide|and twice as tall.|Four times|the area.|And nearly all|of Greenland|sits farther north.",
+   "params": {
+    "fn": "gm_four",
+    "four_at": "Four times",
+    "north_at": "nearly all"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.04,
+   "subject": "Greenland leaves a ghost outline and slides down the Mercator map to the equator over Africa, re-projected every frame, shrinking",
+   "changes": [
+    "ghost outline stays up north",
+    "Greenland slides south on 'slide' and shrinks"
+   ],
+   "explain": {
+    "understand": "the same Greenland drawn near the equator is far smaller: the map, not the island, made it big",
+    "objects": "Mercator map, ghost outline, yellow Greenland moving, Africa outline",
+    "change": "Greenland moves south and shrinks continuously",
+    "cause": "less stretch at lower latitudes (re-projection)",
+    "text": [
+     "SAME ISLAND, MOVED",
+     "drawn up here",
+     "Outlines: Natural Earth (public domain)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "slide",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "Now slide Greenland down to the equator... and watch the map shrink it.",
+   "caption": "Now slide|Greenland down|to the equator...|and watch|the map|shrink it.",
+   "params": {
+    "fn": "gm_slide",
+    "go_at": "slide"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.0,
+   "subject": "small Greenland on Africa at the equator with the big ghost up north; chips 'keeps shapes · breaks sizes' and 'Africa = 14 Greenlands'",
+   "changes": [
+    "chip 'keeps shapes · breaks sizes'",
+    "'Africa = 14 Greenlands' on 'Africa equals'",
+    "slow push in"
+   ],
+   "explain": {
+    "understand": "no flat map can keep both shapes and areas; Mercator keeps shapes; the number to repeat is 14",
+    "objects": "map, small yellow Greenland on Africa, ghost outline, two chips, source line",
+    "change": "chips appear, camera pushes in",
+    "cause": "a flat map cannot be both conformal and equal-area",
+    "text": [
+     "keeps shapes · breaks sizes",
+     "Africa = 14 Greenlands",
+     "Areas: Britannica · 30.37M vs 2.17M km²"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Africa equals",
+     "sound": "chime"
+    }
+   ],
+   "tts": "No flat map can keep both shapes and sizes right. Mercator kept the shapes. Africa equals fourteen Greenlands. Follow for one bonus braincell per scroll.",
+   "caption": "No flat map|can keep both|shapes and sizes|right.|Mercator kept|the shapes.|Africa equals|fourteen|Greenlands.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "gm_payoff",
+    "eq_at": "Africa equals"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "curious",
+  "bpm": 92,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

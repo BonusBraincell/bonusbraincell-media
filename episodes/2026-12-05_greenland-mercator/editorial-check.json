@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why does Greenland look as big as Africa?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "141 narrated words"
+ ]
+}
