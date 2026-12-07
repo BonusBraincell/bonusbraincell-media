@@ -1,5 +1,7 @@
 # Folder edits still needed (Mac unreachable during the 2026-12-06 slot B run)
 
+**Status: APPLIED 2026-12-07 by the slot A run (Mac reachable).**
+
 The Mac bridge went offline at the start of this run (after the preflight reads), so the OneDrive folder was not touched. The episode was made in the cloud, posted from the repo, and everything below should be applied to the BonusBraincell folder by the next run that can reach it (or by Rob).
 
 1. **Package:** copy this whole folder to `Published/2026-12-06_BB-20261206-025_why-dont-you-see-cashew-fruit-in-stores/` (all three platforms are published, so it skips Ready to Upload).
