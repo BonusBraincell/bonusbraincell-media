@@ -38,7 +38,8 @@ All sources opened on 2026-12-06 (this run) with WebSearch/WebFetch (no browser)
 
 ## Fact-check
 Pass 1 (desk, before scripting): PASS on the core claim (S1, S2, S3 false fruit; S1/S2/S6 spoilage; S4/S5 waste; S1/S2 shell oil; S2/S7/S8 poison ivy family; S2 roasting; S9 raw exports).
-Pass 2: see run log / post.json qa.fact_check.
+Pass 2 (independent fresh agent, WebFetch/WebSearch only, re-opened all 11 URLs): round 1 FAIL, 41 claims, 1 required fix: scene 7 "shell bits in one batch" (no single-batch claim in CDC) -> "poorly processed cashews were linked to a rash in dozens of people". Optional applied: hook chip "never in stores?" -> "why not in stores?" (Morton: apples sold by vendors in Brazil), YouTube title -> "Why stores don't sell cashew fruit", ledger rows 1/11/13 tidied. Kept: cover "The cashew fruit you never see" (viewer's perspective). Round 2 PASS.
+Verdict PASS · rounds 2 · claims 41 · swaps none · checker: fresh general-purpose agent.
 
 ## Asset provenance
 - Visuals: all code-drawn in Pillow for this episode (episodes/2026-12-06_cashew-apple/scenes.py); generic cashews, leaves, juice glass, roasting drum, ship, case card; no photos, logos or people.
