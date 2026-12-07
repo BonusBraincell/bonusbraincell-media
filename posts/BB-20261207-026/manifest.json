@@ -1,0 +1,27 @@
+{
+ "post_id": "BB-20261207-026",
+ "slot_date": "2026-12-07",
+ "slot": "A",
+ "series": "How Does That Even Work?",
+ "narrator": "af_alloy",
+ "caption": "TL;DR: Cold thickens the battery's electrolyte, slowing lithium ions. Voltage sags under load, so the phone shuts off with charge left.\n\nOne-liner: \"Most of that charge was there the whole time... stuck in traffic.\"\n\nKnowledge pearl: Apple notes that in very cold conditions an iPhone may also fail to charge or stop charging, not just run down sooner.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #phonebattery #winter #science #explained",
+ "tiktok_caption": "TL;DR: Cold thickens the battery's electrolyte, slowing lithium ions. Voltage sags under load, so the phone shuts off with charge left.\n\nOne-liner: \"Most of that charge was there the whole time... stuck in traffic.\"\n\nKnowledge pearl: Apple notes that in very cold conditions an iPhone may also fail to charge or stop charging, not just run down sooner.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #phonebattery #winter #science #explained",
+ "youtube_title": "Why your phone dies in the cold",
+ "youtube_description": "Your phone can shut off in the cold while it still shows charge. Inside a lithium-ion battery, lithium ions move through a liquid electrolyte from the anode to the cathode, and that flow powers the phone. When it gets cold, the electrolyte thickens, the ions slow down and the battery's internal resistance rises. Every burst of demand then makes the voltage sag, and if it dips below the minimum the phone needs, the phone switches off even though the charge is still stored. Warm it back up and the ions speed up again; Apple says battery life returns to normal at higher temperatures. Apple designs iPhone for ambient temperatures of 0 to 35 °C (32 to 95 °F).\n\nKey moments\n0:00 It said 30%, then it died\n0:14 Inside a lithium-ion battery\n0:29 Why the voltage sags in the cold\n\nSources: Apple Support, \"If your iPhone or iPad gets too hot or too cold\"; He et al., \"Environment-Aware Estimation of Battery State-of-Charge for Mobile Devices,\" ICCPS 2019; Sun et al., Energies 16:7142 (2023); LG Energy Solution, Battery Inside (Aug 2026); U.S. Department of Energy, \"How Lithium-ion Batteries Work\"; Argonne National Laboratory, Science 101: Batteries.\nSimplified illustration; the battery cell, ion speeds and voltage chart are not to scale.\nMore in this series: How Does That Even Work? playlist on our channel.\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #science #battery",
+ "youtube_tags": [
+  "why does my phone die in the cold",
+  "phone battery cold weather",
+  "phone dies at 30 percent",
+  "lithium ion battery cold",
+  "battery internal resistance",
+  "why batteries die in winter",
+  "iphone cold battery",
+  "how batteries work",
+  "How Does That Even Work",
+  "explained"
+ ],
+ "pinned_comment": "Has your phone ever died in the cold with battery left? What did it say? ❄️",
+ "is_ai_generated": true,
+ "package_folder": "Ready to Upload/2026-12-07_BB-20261207-026_why-does-your-phone-battery-die-in-the-cold",
+ "published": null
+}

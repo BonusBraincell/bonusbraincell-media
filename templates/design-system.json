@@ -477,6 +477,22 @@
    ],
    "light": false,
    "_use": "tropical orchards, fruit, food processing; a warm roasted-brown grove (added 2026-12-06 for the cashew-apple episode)"
+  },
+  "cold_snap": {
+   "top": "#173A52",
+   "bottom": "#07131F",
+   "texture": "stars",
+   "surface": "#21506E",
+   "line": "#5C8FB0",
+   "ink": "#F4F6FB",
+   "muted": "#B9D3E4",
+   "support": [
+    "#9FD8F2",
+    "#E2543A",
+    "#7FD1A8"
+   ],
+   "light": false,
+   "_use": "winter cold, ice, batteries in the cold; an icy night-blue world with snow specks (added 2026-12-07 for the cold-phone-battery episode)"
   }
  },
  "sfx": {

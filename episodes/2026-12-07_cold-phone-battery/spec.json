@@ -1,0 +1,316 @@
+{
+ "workflow": "v4",
+ "title": "Why does your phone battery die in the cold?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261207-026",
+ "slot_date": "2026-12-07",
+ "slot": "A",
+ "environment": "cold_snap",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "Why does my phone die in the cold when it still says it has battery left?",
+  "audience_reason": "December cold is here for most of our audience and nearly everyone has watched a phone shut off outdoors with charge showing; competitor-adjacent outlier topic on the calendar (CAL-20261207), core pre-verified Nov 23; slot A.",
+  "editorial_contribution": {
+   "type": "visual model + resolved misconception + labeled hypothetical",
+   "statement": "We resolve the 'the cold drained my battery' misconception with a working model: a simplified lithium-ion cell where one condition changes (temperature dial dropping below Apple's 0-35 °C design range), the electrolyte thickens (frost drawn as a cold cue), the yellow ions slow, an internal-resistance gauge climbs, and a labeled illustrative voltage trace sags below the phone's minimum on a power spike, so the phone switches off with charge still stored; then warmth restores the flow (Apple: battery life returns to normal)."
+  },
+  "narrative_structure": "consequence_unfolding",
+  "animation_approach": "COUNTERFACTUAL_MODEL",
+  "secondary_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "A phone shows 30% in falling snow while a thermometer slides to −15 °C and the screen goes black (the example matches a phone in He et al. 2019 that shut off at −15 °C showing 30%). X-ray: the battery pack inside still glows at 30% while ice gathers at its terminal. Central sequence: a cutaway cell (layered anode, liquid electrolyte with dashed separator, cathode) with yellow lithium ions streaming across and electrons running the outside wire to a small phone; then one condition changes: the thermometer drops through the green 0-35 °C band, frost appears and the liquid thickens, the ions slow to a crawl and an INTERNAL RESISTANCE gauge climbs. An ILLUSTRATIVE voltage trace shows each power spike dipping the cold trace below the phone's minimum line → OFF. Warm glow: ions speed up again. Payoff: the ions as a traffic jam of little Li+ cars that starts moving.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "top",
+   "environment": "cold_snap",
+   "text_amount": "two short lines",
+   "main_object": "a big frosted phone showing a yellow 30% battery in falling snow, ice in the corners"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: the cell is a simplified model (layers, ion count, speeds and colors not to scale; real cells are wound/stacked); the −15 °C / 30% hook is an example (matches He et al. 2019 Fig. 1 case); thermometer scale −20..40 °C exact, green band = Apple's published 0-35 °C range; resistance gauge qualitative (no values); the voltage chart is ILLUSTRATIVE (shape only, no numbers; the minimum-voltage line stands for the phone's regulator threshold described in He et al.); 'battery life returns to normal' is Apple's wording.",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic phone (no brand, logo or UI copied), battery cell cutaway, thermometer, gauge, chart, snow, ion cars; Inter (OFL); narration Kokoro af_alloy (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "No battery, temperature or phone-hardware premise in catalog/episodes.json. Closest: BB-20261203-021 leap second (mentions 'your phone' but is about timekeeping, TWO_WORLDS); BB-20261128-016 elevator cable (SYSTEM_CUTAWAY of a machine). This one is a counterfactual cell model with a labeled voltage chart, first COUNTERFACTUAL_MODEL lead since the v4 switch."
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "a phone showing 30% in falling snow; a thermometer drops from 18 °C to −15 °C; the screen goes black",
+   "changes": [
+    "snow falls, frost creeps in",
+    "thermometer drops to −15 °C",
+    "screen goes black + OFF on 'dies'"
+   ],
+   "explain": {
+    "understand": "the situation: a phone with charge left shuts off in the cold",
+    "objects": "phone, battery icon 30%, thermometer, snow",
+    "change": "temperature drops, the screen goes black",
+    "cause": "cold (example)",
+    "text": [
+     "EXAMPLE",
+     "30%",
+     "−15 °C",
+     "35°",
+     "0°",
+     "OFF"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "dies",
+     "sound": "thump"
+    }
+   ],
+   "tts": "Your phone says thirty percent. You step out into the cold... and it dies.",
+   "caption": "Your phone says|thirty percent.|You step out|into the cold...|and it dies.",
+   "params": {
+    "fn": "cb_hook",
+    "die_at": "dies"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.05,
+   "subject": "x-ray of the dark phone: the battery pack inside still glows at 30%; ice crystals gather around the terminal",
+   "changes": [
+    "phone turns translucent",
+    "label 'charge still stored'",
+    "ice crystals + label 'slow to come out' on 'hard to get out'"
+   ],
+   "explain": {
+    "understand": "the charge has not disappeared; the cold makes it hard to deliver",
+    "objects": "translucent phone, battery pack with 30% yellow fill, ice crystals",
+    "change": "the pack is revealed, then ice gathers at the terminal",
+    "cause": "cold slows the battery (He et al. 2019; Apple)",
+    "text": [
+     "SIMPLIFIED",
+     "charge still stored",
+     "slow to come out",
+     "Charge recovers when warm · He et al. 2019 · Apple"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "hard to get out",
+     "sound": "crack"
+    }
+   ],
+   "tts": "Most of that charge is still in there. The cold just makes it hard to get out.",
+   "caption": "Most of that charge|is still in there.|The cold just|makes it hard|to get out.",
+   "params": {
+    "fn": "cb_xray",
+    "lock_at": "hard to get out"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.05,
+   "subject": "central cutaway of a lithium-ion cell: layered anode, liquid electrolyte with a dashed separator, cathode; yellow lithium ions cross the liquid; electrons run through the outside wire and light a small phone",
+   "changes": [
+    "cell appears with ANODE/CATHODE labels",
+    "label 'lithium ions' on 'lithium ions'",
+    "LIQUID ELECTROLYTE on 'liquid'",
+    "electrons + chip 'ion flow = power' on 'powers'"
+   ],
+   "explain": {
+    "understand": "how the battery delivers power: lithium ions move through a liquid from anode to cathode while electrons flow through the phone",
+    "objects": "anode, separator, electrolyte, cathode, ions, wire, phone",
+    "change": "ions stream across, electrons circle the wire",
+    "cause": "discharge chemistry (DOE, Argonne)",
+    "text": [
+     "SIMPLIFIED MODEL",
+     "ANODE",
+     "CATHODE",
+     "lithium ions",
+     "LIQUID ELECTROLYTE",
+     "electrons →",
+     "ion flow = power"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "powers",
+     "sound": "pop"
+    }
+   ],
+   "tts": "Inside, lithium ions swim through a liquid from one side to the other. That flow powers your phone.",
+   "caption": "Inside,|lithium ions|swim through|a liquid|from one side|to the other.|That flow|powers your phone.",
+   "params": {
+    "fn": "cb_cell",
+    "ion_at": "lithium ions",
+    "liq_at": "a liquid",
+    "flow_at": "powers"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.05,
+   "subject": "same cell, one condition changes: the thermometer drops from 22 °C below Apple's 0-35 °C range to −15 °C; frost appears, the liquid thickens, ions slow, the internal-resistance gauge climbs",
+   "changes": [
+    "thermometer drops on 'drop the temperature'",
+    "liquid turns icy, chip 'liquid thickens'",
+    "ions slow on 'slow down'",
+    "resistance gauge climbs on 'resistance climbs'"
+   ],
+   "explain": {
+    "understand": "cold thickens the electrolyte, ions move slower, internal resistance rises",
+    "objects": "thermometer with Apple's range band, cell, ions, resistance gauge",
+    "change": "temperature falls, frost appears and the liquid thickens, ions slow, gauge rises",
+    "cause": "lower electrolyte conductivity / higher viscosity at low temperature (LG Energy Solution; Sun et al. 2023)",
+    "text": [
+     "SIMPLIFIED MODEL",
+     "Apple's range",
+     "−15 °C",
+     "liquid thickens",
+     "ions slow down",
+     "INTERNAL RESISTANCE",
+     "Apple: designed for 0–35 °C (32–95 °F) · Sun et al. 2023"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "thickens",
+     "sound": "crack"
+    },
+    {
+     "at": "resistance climbs",
+     "sound": "riser"
+    }
+   ],
+   "tts": "Now drop the temperature. The liquid thickens, the ions slow down, and resistance climbs.",
+   "caption": "Now drop|the temperature.|The liquid thickens,|the ions|slow down,|and resistance|climbs.",
+   "params": {
+    "fn": "cb_cold",
+    "drop_at": "drop the",
+    "slow_at": "slow down",
+    "res_at": "resistance climbs"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.05,
+   "subject": "illustrative voltage-over-time chart: power spikes make the voltage dip; warm trace stays above the dashed 'phone's minimum' line, the cold trace dips below it -> OFF",
+   "changes": [
+    "traces draw left to right with power-spike bolts",
+    "cold trace dips deeper",
+    "OFF chip + circle on 'shuts off'"
+   ],
+   "explain": {
+    "understand": "with high resistance, each burst of demand makes the voltage sag; below the phone's minimum voltage, the phone shuts off even with charge left",
+    "objects": "voltage axis, warm and cold traces, minimum-voltage line, power bolts",
+    "change": "the cold trace crosses below the line",
+    "cause": "higher internal resistance -> larger voltage drop under load (He et al. 2019)",
+    "text": [
+     "ILLUSTRATIVE",
+     "VOLTAGE",
+     "time →",
+     "phone's minimum",
+     "warm",
+     "cold",
+     "bolt = phone asks for power",
+     "OFF",
+     "Source: He et al., ICCPS 2019"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "shuts off",
+     "sound": "beep"
+    }
+   ],
+   "tts": "Every time the phone asks for power, the voltage sags. Dip below the phone's minimum, and it shuts off.",
+   "caption": "Every time|the phone|asks for power,|the voltage sags.|Dip below|the phone's minimum,|and it shuts off.",
+   "params": {
+    "fn": "cb_volt",
+    "off_at": "shuts off"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "warm indoor glow: frost melts, the phone screen comes back on, an inset shows the ions flowing fast again",
+   "changes": [
+    "warm glow, snow stops",
+    "screen back on",
+    "inset ions speed up",
+    "chip 'battery life back to normal' on 'Apple'"
+   ],
+   "explain": {
+    "understand": "the effect is temporary: warmed up, the ions move again and battery life returns to normal",
+    "objects": "phone, inset of ions, warm light",
+    "change": "frost melts, ions speed up, screen returns",
+    "cause": "ions regain mobility as temperature rises (Apple; LG Energy Solution)",
+    "text": [
+     "ions speed up",
+     "battery life back to normal",
+     "Source: Apple Support (iPhone and iPad in the cold)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "warm it",
+     "sound": "swoosh_up"
+    }
+   ],
+   "tts": "Warm it up, and the ions speed up. Apple says battery life returns to normal.",
+   "caption": "Warm it up,|and the ions|speed up.|Apple says|battery life|returns to normal.",
+   "params": {
+    "fn": "cb_warm",
+    "on_at": "speed up",
+    "apple_at": "Apple says"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "the lithium ions as a traffic jam of little yellow 'Li+' cars in an icy channel under a 30% battery; the ice melts and the jam moves",
+   "changes": [
+    "jammed ions in ice",
+    "ice melts, cars move on 'stuck in traffic'"
+   ],
+   "explain": {
+    "understand": "the image to remember: the charge was inside the whole time, just stuck",
+    "objects": "channel, ion cars, battery bar 30%",
+    "change": "the jam starts flowing as the ice melts",
+    "cause": "warming restores ion flow",
+    "text": [
+     "30%",
+     "lithium ions"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "traffic",
+     "sound": "chime"
+    }
+   ],
+   "tts": "Most of that charge was there the whole time... stuck in traffic. Follow for one bonus braincell per scroll.",
+   "caption": "Most of that charge|was there|the whole time...|stuck in traffic.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "cb_payoff",
+    "move_at": "traffic"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "curious",
+  "bpm": 90,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

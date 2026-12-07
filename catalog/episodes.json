@@ -546,6 +546,28 @@
    "opener_pattern": "concrete scenario on the object (This is a cashew on the tree... So why don't stores sell the fruit?)",
    "ending_pattern": "image to remember (the nut crosses oceans, the fruit stays where it fell)",
    "environment": "roast_grove"
+  },
+  {
+   "id": "BB-20261207-026",
+   "date": "2026-12-07",
+   "title": "Why does your phone battery die in the cold?",
+   "series": "How Does That Even Work?",
+   "premise": [
+    "phone battery",
+    "cold weather",
+    "lithium-ion",
+    "electrolyte viscosity",
+    "internal resistance",
+    "voltage sag",
+    "shutdown with charge left"
+   ],
+   "narrative_structure": "consequence_unfolding",
+   "animation_approach": "COUNTERFACTUAL_MODEL",
+   "secondary_approach": "SYSTEM_CUTAWAY",
+   "cover_composition": "object_hero",
+   "opener_pattern": "concrete scenario on the object (Your phone says thirty percent. You step out into the cold... and it dies.)",
+   "ending_pattern": "image to remember (most of that charge was there the whole time... stuck in traffic)",
+   "environment": "cold_snap"
   }
  ]
 }

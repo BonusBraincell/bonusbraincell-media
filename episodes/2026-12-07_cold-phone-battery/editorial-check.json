@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why does your phone battery die in the cold?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "116 narrated words"
+ ]
+}
