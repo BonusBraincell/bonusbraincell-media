@@ -493,6 +493,22 @@
    ],
    "light": false,
    "_use": "winter cold, ice, batteries in the cold; an icy night-blue world with snow specks (added 2026-12-07 for the cold-phone-battery episode)"
+  },
+  "armor_night": {
+   "top": "#1A2F2B",
+   "bottom": "#08110F",
+   "texture": "none",
+   "surface": "#24423C",
+   "line": "#4F7A70",
+   "ink": "#F4F6FB",
+   "muted": "#B8D0C8",
+   "support": [
+    "#7FD1A8",
+    "#E2543A",
+    "#9FD8F2"
+   ],
+   "light": false,
+   "_use": "night streets, depots, vaults, armored trucks and cash logistics; a dark gunmetal-green night (added 2026-12-07 for the armored-truck episode)"
   }
  },
  "sfx": {

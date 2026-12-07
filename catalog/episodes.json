@@ -568,6 +568,27 @@
    "opener_pattern": "concrete scenario on the object (Your phone says thirty percent. You step out into the cold... and it dies.)",
    "ending_pattern": "image to remember (most of that charge was there the whole time... stuck in traffic)",
    "environment": "cold_snap"
+  },
+  {
+   "id": "BB-20261207-027",
+   "date": "2026-12-07",
+   "title": "How do armored-truck companies make money?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "armored truck",
+    "cash in transit",
+    "Brink's",
+    "business model",
+    "per-service billing",
+    "revenue mix",
+    "ATM"
+   ],
+   "narrative_structure": "mystery_resolved_through_evidence",
+   "animation_approach": "MINIATURE_WORLD",
+   "cover_composition": "miniature_world",
+   "opener_pattern": "payoff-first, EXP-10 B (This truck is full of cash. That's not how it gets paid.)",
+   "ending_pattern": "action for the viewer (count the stops, not the bags)",
+   "environment": "armor_night"
   }
  ]
 }

@@ -1,0 +1,366 @@
+{
+ "workflow": "v4",
+ "title": "How do armored-truck companies make money?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261207-027",
+ "slot_date": "2026-12-07",
+ "slot": "B",
+ "environment": "armor_night",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.06,
+ "record": {
+  "question": "If an armored truck is full of other people's cash, how does the company actually make money?",
+  "audience_reason": "Everyone has seen an armored truck at a store or ATM and wondered about the job; measured TikTok breakout on this premise (trend bank: 46K views, 27x, measured Nov 26, not re-measured); slot B trend pick (TREND-ARMORED, core pre-verified Nov 29).",
+  "editorial_contribution": {
+   "type": "connection everyday ↔ system + real dataset",
+   "statement": "We turn the truck you see at the store into the company's bill: a miniature street where each thing the truck does (pick up, count/sort/wrap, refill an ATM) drops a line on a monthly invoice, straight from Brink's 10-K billing language (per service, or by value carried; invoiced monthly per action), the customer's cash going back to the customer's account, then an exact to-scale bar of Brink's 2025 revenue ($3,799M cash & valuables management, 72%, vs $1,462M devices + ATM management, 28%)."
+  },
+  "narrative_structure": "mystery_resolved_through_evidence",
+  "animation_approach": "MINIATURE_WORLD",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "A generic armored truck (no brand) is already rolling at frame 0 on a night street, brakes, and a cutaway shows yellow cash bags; 'How does it get paid?'. A 10-K page gets highlighted ('charges per service performed or based on the value of goods transported'). Central sequence: a miniature street (STORE · CASH VAULT · BANK ATM): the truck takes a bag aboard, drives to the vault where bills fan out (count, sort, wrap), drives on to refill the ATM; each job drops a checked line onto a MONTHLY INVOICE card, which glows 'billed per job'. A yellow bag then arcs from the vault into the store's bank account ('credited next day'). Data: an exact to-scale stacked bar of Brink's 2025 revenue (3,799 | 1,462 of 5,261 $M) with the yellow moving from 72% to 28% (smart safe + ATM icons, 'usually multi-year contracts'). Payoff: the truck's bags turn into plain CARGO while yellow job tickets fly into a PAY slot.",
+  "cover_composition": {
+   "type": "miniature_world",
+   "layout": "top",
+   "environment": "armor_night",
+   "text_amount": "two short lines",
+   "main_object": "a big armored truck on a night street with a cutaway full of glowing yellow cash bags"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: the route (store → vault → bank ATM) and the invoice lines are ILLUSTRATIVE (labelled on screen; no prices shown); billing language is quoted/paraphrased from Brink's FY2025 10-K; 'the next day' is the 10-K's 'generally credited ... the following day' for its cash management operations; revenue bar is exact to scale ($M from the 10-K/annual report); 'Brink's' is one large company, not the whole industry; truck, buildings, safe and ATM are generic code drawings.",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic armored truck (no brand, livery or logo), buildings, ATM, smart safe, invoice, annual-report page (filler bars, only the quoted 10-K sentence is real text); Inter (OFL); narration Kokoro (rotation voice, Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "BB-20261204-022 nickel cost (Follow the Money, FOLLOW_THE_JOURNEY on a production line with a cost meter): this one is a business-model episode on a miniature street with an invoice and a real revenue bar, not a unit-cost journey. BB-20261129-017 card digits (payments, DATA_STORY) is about checksum math, not cash logistics. No armored-truck, cash-logistics or company-revenue premise in catalog/episodes.json."
+  ],
+  "render_review_status": "qa_passed (51.27 s, qa-report pass_, fact-check PASS 2 rounds, editorial gate PASS)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "a generic armored truck rolls in on a night street; a cutaway on its cargo box shows yellow cash bags; a chip asks 'How does it get paid?'",
+   "changes": [
+    "truck already moving at frame 0, brakes at centre",
+    "cutaway opens on cash bags, label 'cash bags'",
+    "chip 'How does it get paid?' on 'not how'"
+   ],
+   "explain": {
+    "understand": "the paradox: the truck is full of money, yet that money is not what pays the company",
+    "objects": "armored truck (no brand), cash bags, street, streetlights",
+    "change": "truck stops, cargo revealed, question appears",
+    "cause": "payoff-first cold open (EXP-10 arm B)",
+    "text": [
+     "cash bags",
+     "How does it get paid?"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "full of cash",
+     "sound": "clink"
+    },
+    {
+     "at": "not how",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "This truck is full of cash. That's not how it gets paid.",
+   "caption": "This truck|is full of cash.|That's not how|it gets paid.",
+   "params": {
+    "fn": "ab_hook",
+    "cut_at": "full of cash",
+    "q_at": "not how"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.06,
+   "subject": "a generic annual-report page (Form 10-K, The Brink's Company); a highlighter sweeps the quoted sentence 'charges per service performed or based on the value of goods transported'",
+   "changes": [
+    "page slides in",
+    "yellow highlight on 'charges per service performed' on 'per service'",
+    "pale highlight on 'value of goods transported' on 'value it carries'"
+   ],
+   "explain": {
+    "understand": "the company says how it bills: per service, or by the value moved",
+    "objects": "annual report page, quoted sentence, highlighter",
+    "change": "highlighter sweeps the two pricing bases",
+    "cause": "Brink's 2025 10-K revenue description",
+    "text": [
+     "ANNUAL REPORT 2025",
+     "Form 10-K · The Brink's Company",
+     "“...charges per service performed or based on the value of goods transported”",
+     "Source: Brink's 2025 annual report (Form 10-K)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "per service",
+     "sound": "paper"
+    }
+   ],
+   "tts": "Brink's annual report spells it out. It charges per service... or by the value it carries.",
+   "caption": "Brink's|annual report|spells it out.|It charges|per service...|or by the value|it carries.",
+   "params": {
+    "fn": "ab_report",
+    "hl_at": "per service",
+    "val_at": "value it"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.08,
+   "subject": "miniature night street: STORE, CASH VAULT, BANK ATM; a small armored truck picks up a bag at the store, drives to the vault, bills fan out; each job drops a checked line on a MONTHLY INVOICE card",
+   "changes": [
+    "truck pulls up at the store, bag goes aboard",
+    "invoice line 'Pick up cash' on 'a job'",
+    "truck drives to the vault, bills fan out on 'Count it'",
+    "line 'Count · sort · wrap' on 'Another job'"
+   ],
+   "explain": {
+    "understand": "each thing the truck does is a separate billable service",
+    "objects": "store, cash vault, bank ATM, small truck, cash bag, bills, invoice card",
+    "change": "truck moves stop to stop; invoice lines accumulate",
+    "cause": "per-service billing (10-K: invoiced per action, monthly)",
+    "text": [
+     "STORE",
+     "CASH VAULT",
+     "BANK ATM",
+     "MONTHLY INVOICE",
+     "Pick up cash",
+     "Count · sort · wrap",
+     "ILLUSTRATIVE ROUTE"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "a job",
+     "sound": "register"
+    },
+    {
+     "at": "Another job",
+     "sound": "register"
+    }
+   ],
+   "tts": "Pick up a store's cash. That's a job. Count it, sort it, wrap it. Another job.",
+   "caption": "Pick up|a store's cash.|That's a job.|Count it,|sort it,|wrap it.|Another job.",
+   "params": {
+    "fn": "ab_town",
+    "job1_at": "a job",
+    "count_at": "Count it",
+    "job2_at": "Another job"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.08,
+   "subject": "same street continues: the truck drives on to the bank ATM, the ATM screen lights; line 'Refill ATM' drops; the invoice header glows and a chip says 'billed per job'",
+   "changes": [
+    "truck drives to the bank",
+    "ATM lights + line 'Refill ATM' on 'Another one'",
+    "invoice header glows + chip 'billed per job' on 'monthly invoice'"
+   ],
+   "explain": {
+    "understand": "ATM refills are another service; all of them are billed together each month",
+    "objects": "truck, bank, ATM, invoice card with three lines",
+    "change": "third line added, header highlighted",
+    "cause": "monthly invoicing for services performed (10-K Note 2)",
+    "text": [
+     "Refill ATM",
+     "MONTHLY INVOICE",
+     "billed per job",
+     "Billing: monthly, per service · Brink's 2025 10-K"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Another one",
+     "sound": "register"
+    },
+    {
+     "at": "monthly invoice",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "Refill a bank's ATM. Another one. They all land on a monthly invoice.",
+   "caption": "Refill|a bank's ATM.|Another one.|They all land|on a monthly invoice.",
+   "params": {
+    "fn": "ab_atm",
+    "job3_at": "Another one",
+    "month_at": "monthly invoice"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.05,
+   "subject": "a yellow cash bag leaves the cash vault in an arc and becomes a 'credited next day' line on the STORE'S BANK ACCOUNT card",
+   "changes": [
+    "account card appears",
+    "bag arcs from vault to card, label 'the store's money'",
+    "check + 'credited next day' on 'next day'"
+   ],
+   "explain": {
+    "understand": "the cash is not revenue: in certain operations it is credited back to the customer's account, generally the next day",
+    "objects": "cash vault, cash bag, store's bank account card",
+    "change": "bag travels and turns into a credit",
+    "cause": "10-K: in certain cash-management operations title passes to Brink's briefly; cash generally credited to customers' accounts the following day",
+    "text": [
+     "CASH VAULT",
+     "STORE'S BANK ACCOUNT",
+     "customer's cash",
+     "credited next day",
+     "in certain operations",
+     "“generally credited to customers' accounts the following day” · Brink's 10-K"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "next day",
+     "sound": "chime"
+    }
+   ],
+   "tts": "The cash isn't theirs to keep. In some operations, it's generally credited to the customer's account the next day.",
+   "caption": "The cash|isn't theirs|to keep.|In some operations,|it's generally credited|to the customer's account|the next day.",
+   "params": {
+    "fn": "ab_back",
+    "cred_at": "next day"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.04,
+   "subject": "exact to-scale stacked bar of Brink's 2025 revenue ($5.26B): left segment cash & valuables management $3.8B turns yellow with a counter; 72% chip",
+   "changes": [
+    "bar grows to scale",
+    "left segment yellow + counter to $3.8B on 'three point eight'",
+    "72% chip on 'Seventy-two'"
+   ],
+   "explain": {
+    "understand": "most of the revenue comes from this cash-handling work",
+    "objects": "stacked bar 3,799 | 1,462 of 5,261 ($M), counter, labels",
+    "change": "segment highlights, value counts up, share appears",
+    "cause": "Brink's 2025 10-K / annual report revenue mix",
+    "text": [
+     "BRINK'S REVENUE, 2025",
+     "total $5.26 billion",
+     "$3.8B",
+     "Cash & valuables management",
+     "trucks, counting, vaults, basic ATM service",
+     "72%",
+     "28%",
+     "Exact scale · Source: Brink's 2025 annual report (10-K)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "three point eight",
+     "sound": "coins"
+    },
+    {
+     "at": "Seventy-two",
+     "sound": "pop"
+    }
+   ],
+   "tts": "In 2025, that cash work brought Brink's about three point eight billion dollars. Seventy-two percent of revenue.",
+   "caption": "In 2025,|that cash work|brought Brink's|about three point eight|billion dollars.|Seventy-two percent|of revenue.",
+   "params": {
+    "fn": "ab_bar",
+    "val_at": "three point eight",
+    "pct_at": "Seventy-two"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "cut",
+   "speed": 1.05,
+   "subject": "same bar: the right segment ($1.5B, 28%) turns yellow; a smart safe and an ATM appear under it; chip 'usually multi-year contracts'",
+   "changes": [
+    "yellow moves to the right segment, $1.5B chip",
+    "smart safe on 'Smart devices'",
+    "ATM on 'running ATMs'",
+    "chip on 'multi-year'"
+   ],
+   "explain": {
+    "understand": "the other 28% is newer, recurring work: devices in stores and managing ATMs for banks",
+    "objects": "bar, smart safe, ATM, contract chip",
+    "change": "highlight moves; two objects and a chip appear",
+    "cause": "Brink's 2025 10-K (DRS and AMS, contractually recurring with multi-year terms)",
+    "text": [
+     "$3.8B · 72%",
+     "28%",
+     "$1.5B",
+     "smart devices in stores",
+     "ATMs run for banks",
+     "usually multi-year contracts",
+     "DRS + ATM Managed Services · Brink's 2025 10-K"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "multi-year",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "The rest? Smart devices in stores, and running ATMs for banks, usually on multi-year contracts.",
+   "caption": "The rest?|Smart devices|in stores,|and running ATMs|for banks,|usually on|multi-year contracts.",
+   "params": {
+    "fn": "ab_rest",
+    "smart_at": "Smart devices",
+    "atm_at": "running ATMs",
+    "multi_at": "multi-year"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "the truck again: its bags are plain cargo (labelled CARGO) while three yellow job tickets fly out of it into a PAY slot",
+   "changes": [
+    "truck with plain bags, label CARGO",
+    "job tickets arc into PAY, slot fills yellow on 'count the stops'"
+   ],
+   "explain": {
+    "understand": "action for the viewer: the bags ride along; the stops (jobs) are what the company bills",
+    "objects": "truck, plain bags, tickets, PAY slot",
+    "change": "tickets fly into the pay slot",
+    "cause": "per-service billing",
+    "text": [
+     "CARGO",
+     "PAY",
+     "Pick up",
+     "Count",
+     "Refill ATM"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "count the stops",
+     "sound": "chime"
+    }
+   ],
+   "tts": "Next time one is parked outside a store... count the stops, not the bags. Follow for one bonus braincell per scroll.",
+   "caption": "Next time one|is parked|outside a store...|count the stops,|not the bags.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "ab_payoff",
+    "pay_at": "count the stops"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "tense",
+  "bpm": 92,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}
