@@ -1,0 +1,343 @@
+{
+ "workflow": "v4",
+ "title": "Why don't you see cashew fruit in stores?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261206-025",
+ "slot_date": "2026-12-06",
+ "slot": "B",
+ "environment": "roast_grove",
+ "scene_module": "scenes.py",
+ "opening": "motion",
+ "speed": 1.05,
+ "record": {
+  "question": "Why don't you see cashew fruit in grocery stores?",
+  "audience_reason": "Everyone has eaten cashews, almost no one has seen the fruit they grow on; trend bank #9 (TikTok 203K, 47x, measured Nov 26, not re-measured) shows the question travels; myths & surprising science lane, slot B trend pick.",
+  "editorial_contribution": {
+   "type": "build-up visual model + resolved misconception + real dataset",
+   "statement": "We build the cashew part by part: the 'apple' shown as a swollen stalk with the nut as the true fruit, a 24-hour spoilage clock, an exact 8-of-10 row for the ~80% of apples discarded, a cutaway of the double shell with caustic oil in honeycomb cells around the kernel, roasting before shelling, the 1982 CDC case, and the two-worlds ending: the nut ships raw in its shell while the fruit stays where it fell."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "SYSTEM_CUTAWAY",
+  "secondary_approach": "TWO_WORLDS",
+  "custom_scene": "A cashew swings on a leafy branch, red-orange apple above, glowing yellow nut hooked below. The anatomy close-up draws the original stalk dashed inside the apple with arrows pushing outward (the stalk swelled), then lights the nut as the true fruit. A fallen apple browns under a 24-hour clock; juice and a row of 10 apples, 8 going dark. Central sequence: a large nut cross-section revealed layer by layer, two-walled shell, honeycomb cells of caustic oil pulsing, the yellow C-shaped kernel, with a poison-ivy sprig. A roasting drum drives oil off, a shell cracks and the kernel lifts out. A 1982 case card. Payoff split: a ship carries the in-shell nut across the ocean; the apple darkens where it fell.",
+  "cover_composition": {
+   "type": "macro_closeup",
+   "layout": "top",
+   "environment": "roast_grove",
+   "text_amount": "two short lines",
+   "main_object": "one huge cashew hanging from a leafy branch: glossy red-orange apple, glowing yellow nut hooked under it"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md. Assumptions: generic cashew drawing (apple shape, nut size and attachment simplified); spoilage shown as a 24 h clock = 'within about a day' at room temperature (Morton: spoilage after the first day; UF/IFAS: within a day or two; Al Jazeera/CSIR: within 24 hours); 8 of 10 apples = the review's ~80% discarded (Osei 2025 citing Biasoto 2015; Ghana survey 2022 reports >90% wasted); nut cross-section layers simplified; roasting drum generic (other heat methods exist); ship = raw-nut exports (UNCTAD 2021).",
+  "asset_provenance": "All visuals drawn in code (Pillow) for this episode: generic cashews, leaves, branch, juice glass, drum, ship, case card; no photos, logos or people; Inter (OFL); narration Kokoro am_michael (Apache-2.0); sound effects and music bed synthesized (templates/sfx.py).",
+  "similar_recent_episodes": [
+   "None on fruit, nuts or food crops in catalog/episodes.json. Closest: BB-20261204-023 duck/fish eggs (biology, myth then mechanism, VISUAL_CASE_FILE); BB-20261128-016 elevator (build_up_from_parts, SYSTEM_CUTAWAY) on a machine. This one is botany + food processing, with a two-worlds ending."
+  ],
+  "render_review_status": "qa_passed (2026-12-06 ~23:00 ET; 52.4 s, qa-report pass_, fact-check PASS r2)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.1,
+   "subject": "a leafy branch with a big cashew swinging: red-orange apple, yellow nut hooked under it; two smaller cashews behind",
+   "changes": [
+    "leaves sway, cashew swings",
+    "label 'the nut' on 'little hook'",
+    "chip 'the fruit: why not in stores?' on 'stores'"
+   ],
+   "explain": {
+    "understand": "what a cashew looks like on the tree: a big fruit with the nut hanging under it, and the question",
+    "objects": "branch, leaves, cashew apple, nut",
+    "change": "the nut gets labeled, then the question appears",
+    "cause": "how the plant grows (illustration)",
+    "text": [
+     "ILLUSTRATION",
+     "the nut",
+     "the fruit: why not in stores?"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "little hook",
+     "sound": "pop"
+    }
+   ],
+   "tts": "This is a cashew on the tree. The nut is the little hook at the bottom. So why don't stores sell the fruit?",
+   "caption": "This is a cashew|on the tree.|The nut is|the little hook|at the bottom.|So why don't|stores sell|the fruit?",
+   "params": {
+    "fn": "cg_hook",
+    "nut_at": "little hook",
+    "q_at": "stores"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.05,
+   "subject": "close-up cashew: label CASHEW APPLE; dashed original stalk inside the apple with outward arrows; the nut glows, label TRUE FRUIT: the nut; size note 8-10x",
+   "changes": [
+    "label CASHEW APPLE",
+    "dashed stalk + swelling arrows on 'swollen stalk'",
+    "nut glows + label on 'true fruit'",
+    "size note + ICAR source"
+   ],
+   "explain": {
+    "understand": "the 'apple' is a swollen stalk (a false fruit); the nut is the true fruit",
+    "objects": "cashew apple, dashed stalk outline, arrows, nut",
+    "change": "the stalk outline appears and arrows push outward, then the nut lights up",
+    "cause": "the stalk (receptacle) swells after the nut forms",
+    "text": [
+     "ILLUSTRATION",
+     "CASHEW APPLE",
+     "a swollen stalk",
+     "TRUE FRUIT: the nut",
+     "apple: about 8-10x the nut's size",
+     "Source: ICAR-Directorate of Cashew Research, 2020"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "true fruit",
+     "sound": "pop"
+    }
+   ],
+   "tts": "That's the cashew apple. Botanically, it's a swollen stalk. The nut is the true fruit.",
+   "caption": "That's the|cashew apple.|Botanically,|it's a swollen stalk.|The nut is|the true fruit.",
+   "params": {
+    "fn": "cg_anatomy",
+    "swell_at": "swollen stalk",
+    "true_at": "true fruit"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.05,
+   "subject": "a fallen cashew apple on the ground browns and spots spread while a 24-hour clock sweeps",
+   "changes": [
+    "clock sweeps to 24 h",
+    "apple browns",
+    "red chip on 'spoil'"
+   ],
+   "explain": {
+    "understand": "the apple starts spoiling within about a day at room temperature",
+    "objects": "fallen apple, ground, 24 h clock",
+    "change": "apple goes from red to brown with spots as the clock fills",
+    "cause": "yeasts and fungi spoil the soft, juicy apple (Morton)",
+    "text": [
+     "ILLUSTRATION",
+     "24 h",
+     "room temperature",
+     "starts spoiling within ~1 day",
+     "Sources: Morton, Fruits of Warm Climates · UF/IFAS"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "room temperature",
+     "sound": "tick"
+    }
+   ],
+   "tts": "The apple is fragile. At room temperature, it starts to spoil within about a day...",
+   "caption": "The apple|is fragile.|At room temperature,|it starts to spoil|within about a day...",
+   "params": {
+    "fn": "cg_spoil",
+    "spoil_at": "spoil"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.05,
+   "subject": "a glass of cashew-apple juice and a cashew ('eaten or juiced where it grows'); a row of 10 apples, 8 turn dark (~80 % discarded)",
+   "changes": [
+    "juice + cashew appear",
+    "10 apples appear",
+    "8 of 10 go dark on 'Most go'",
+    "chip ~80% discarded + source"
+   ],
+   "explain": {
+    "understand": "the apple is used locally, but most are discarded",
+    "objects": "juice glass, cashew, row of 10 apples",
+    "change": "8 of the 10 apples darken",
+    "cause": "perishable fruit, the nut is the cash crop",
+    "text": [
+     "WHERE CASHEWS GROW",
+     "eaten or juiced where it grows",
+     "~80% discarded each year",
+     "8 of 10 · Source: Osei et al., Food Sci & Nutr 2025 (review)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "waste",
+     "sound": "thump"
+    }
+   ],
+   "tts": "So it's eaten or juiced where it grows. Most go to waste.",
+   "caption": "So it's eaten|or juiced|where it grows.|Most go|to waste.",
+   "params": {
+    "fn": "cg_waste",
+    "waste_at": "Most go"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "zoom_through",
+   "speed": 1.05,
+   "subject": "central cutaway: big nut cross-section revealed: two-walled shell, honeycomb oil cells, C-shaped yellow kernel; poison-ivy sprig + chip",
+   "changes": [
+    "cross-section reveals",
+    "oil cells pulse on 'caustic oil'",
+    "kernel label",
+    "poison-ivy sprig + chip on 'poison ivy'"
+   ],
+   "explain": {
+    "understand": "the nut sits inside a double shell whose honeycomb layer holds a caustic oil; cashew is related to poison ivy",
+    "objects": "nut cross-section, shell walls, oil cells, kernel, poison-ivy sprig",
+    "change": "the layers are revealed, the oil cells pulse",
+    "cause": "the shell's caustic phenolic oil protects the seed",
+    "text": [
+     "CASHEW NUT · CUTAWAY · SIMPLIFIED",
+     "two-walled shell",
+     "caustic oil in honeycomb cells",
+     "kernel",
+     "same plant family as poison ivy",
+     "Sources: UF/IFAS Extension · CDC MMWR 1983"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "Its shell",
+     "sound": "crack"
+    },
+    {
+     "at": "poison ivy",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "The nut has the opposite problem. Its shell hides a caustic oil. Cashews are related to poison ivy.",
+   "caption": "The nut has|the opposite problem.|Its shell hides|a caustic oil.|Cashews are related|to poison ivy.",
+   "params": {
+    "fn": "cg_shell",
+    "oil_at": "caustic oil",
+    "ivy_at": "poison ivy"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_left",
+   "speed": 1.05,
+   "subject": "in-shell nuts tumble in a roasting drum over flames, oil droplets fly off; then a nut cracks open and the yellow kernel lifts out",
+   "changes": [
+    "drum turns, flames, droplets",
+    "label 'most oil driven off'",
+    "shell cracks, kernel rises on 'before shelling'"
+   ],
+   "explain": {
+    "understand": "heat drives most of the shell oil off before the nut is shelled",
+    "objects": "drum, in-shell nuts, flames, oil droplets, cracked shell, kernel",
+    "change": "oil leaves, then the shell opens and the clean kernel comes out",
+    "cause": "roasting removes most shell oils (UF/IFAS)",
+    "text": [
+     "PROCESSING · SIMPLIFIED",
+     "most oil driven off",
+     "then shelled",
+     "Source: UF/IFAS Extension (roasting removes most shell oils)"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "before shelling",
+     "sound": "crack"
+    }
+   ],
+   "tts": "So processors roast the nuts to drive off most of that oil before shelling.",
+   "caption": "So processors|roast the nuts|to drive off|most of that oil|before shelling.",
+   "params": {
+    "fn": "cg_roast",
+    "shell_at": "before shelling"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "push_up",
+   "speed": 1.05,
+   "subject": "case-file card slides in: PENNSYLVANIA 1982, a bag of cashew pieces with shell bits, red chip poison-ivy-like rash",
+   "changes": [
+    "card slides in",
+    "label 'shell bits'",
+    "red chip on 'poison-ivy-like'"
+   ],
+   "explain": {
+    "understand": "why the oil matters: poorly processed cashews (shell bits found) were linked to a rash outbreak",
+    "objects": "case card, bag of pieces with dark shell bits",
+    "change": "the rash chip lands",
+    "cause": "incompletely processed cashews (CDC MMWR 1983)",
+    "text": [
+     "CASE FILE · PENNSYLVANIA · 1982",
+     "shell bits",
+     "poison-ivy-like rash",
+     "54 of 274 who ate them",
+     "Source: CDC MMWR, Mar 11, 1983"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "a rash",
+     "sound": "stamp"
+    }
+   ],
+   "tts": "In 1982, poorly processed cashews were linked to a rash in dozens of people.",
+   "caption": "In 1982,|poorly processed|cashews|were linked|to a rash|in dozens|of people.",
+   "params": {
+    "fn": "cg_case",
+    "rash_at": "a rash"
+   }
+  },
+  {
+   "visual": "custom",
+   "transition": "dissolve",
+   "speed": 1.0,
+   "subject": "two worlds: top, a container ship carries the yellow in-shell nut across the ocean; bottom, the apple lies on the ground and darkens",
+   "changes": [
+    "ship moves",
+    "apple darkens",
+    "UNCTAD source"
+   ],
+   "explain": {
+    "understand": "the image to remember: the shell lets the nut travel, the fruit can't",
+    "objects": "ocean, ship, nut, ground, fallen apple",
+    "change": "the ship sails on while the apple darkens",
+    "cause": "durable shelled nut vs perishable fruit",
+    "text": [
+     "the nut: travels in its shell",
+     "the fruit: stays where it fell",
+     "Most African cashews ship raw, in the shell · UNCTAD 2021"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "cross oceans",
+     "sound": "whoosh"
+    }
+   ],
+   "tts": "Sealed in its shell, the nut can cross oceans. The fruit stays where it fell. Follow for one bonus braincell per scroll.",
+   "caption": "Sealed in its shell,|the nut can|cross oceans.|The fruit stays|where it fell.|Follow for one|bonus braincell|per scroll.",
+   "params": {
+    "fn": "cg_payoff"
+   },
+   "pause_after": 0.4
+  }
+ ],
+ "caption_style": "kinetic",
+ "music": {
+  "mood": "bright",
+  "bpm": 92,
+  "peak_db": -30
+ },
+ "duration_range": [
+  30,
+  55
+ ]
+}

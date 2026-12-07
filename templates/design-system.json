@@ -461,6 +461,22 @@
    ],
    "light": false,
    "_use": "world maps, projections, navigation charts, oceans; deep chart blue with sand-coloured land (added 2026-12-05 for the Greenland/Mercator episode)"
+  },
+  "roast_grove": {
+   "top": "#3B2416",
+   "bottom": "#140C08",
+   "texture": "none",
+   "surface": "#4E3322",
+   "line": "#7A5A40",
+   "ink": "#F4F6FB",
+   "muted": "#D6C3AE",
+   "support": [
+    "#5FA36E",
+    "#E2543A",
+    "#E9A86B"
+   ],
+   "light": false,
+   "_use": "tropical orchards, fruit, food processing; a warm roasted-brown grove (added 2026-12-06 for the cashew-apple episode)"
   }
  },
  "sfx": {

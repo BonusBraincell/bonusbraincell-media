@@ -523,6 +523,29 @@
    "opener_pattern": "myth/contradiction on the object (\"On this map, X looks... It isn't even close.\")",
    "ending_pattern": "number to repeat (\"Africa equals fourteen Greenlands.\")",
    "environment": "sea_chart"
+  },
+  {
+   "id": "BB-20261206-025",
+   "date": "2026-12-06",
+   "title": "Why don't you see cashew fruit in stores?",
+   "series": "How Does That Even Work?",
+   "premise": [
+    "cashew apple",
+    "false fruit",
+    "accessory fruit",
+    "perishable fruit",
+    "cashew shell oil",
+    "poison ivy family",
+    "roasting",
+    "raw cashew exports"
+   ],
+   "narrative_structure": "build_up_from_parts",
+   "animation_approach": "SYSTEM_CUTAWAY",
+   "secondary_approach": "TWO_WORLDS",
+   "cover_composition": "macro_closeup",
+   "opener_pattern": "concrete scenario on the object (This is a cashew on the tree... So why don't stores sell the fruit?)",
+   "ending_pattern": "image to remember (the nut crosses oceans, the fruit stays where it fell)",
+   "environment": "roast_grove"
   }
  ]
 }

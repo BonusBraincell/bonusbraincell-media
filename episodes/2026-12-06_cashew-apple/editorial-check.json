@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why don't you see cashew fruit in stores?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "133 narrated words"
+ ]
+}
