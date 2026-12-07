@@ -574,7 +574,13 @@
    "date": "2026-12-07",
    "title": "How do armored-truck companies make money?",
    "series": "Follow the Money",
-   "premise_keywords": [
+   "narrative_structure": "mystery_resolved_through_evidence",
+   "animation_approach": "MINIATURE_WORLD",
+   "cover_composition": "miniature_world",
+   "opener_pattern": "payoff-first, EXP-10 B (This truck is full of cash. That's not how it gets paid.)",
+   "ending_pattern": "action for the viewer (count the stops, not the bags)",
+   "environment": "armor_night",
+   "premise": [
     "armored truck",
     "cash in transit",
     "Brink's",
@@ -583,12 +589,7 @@
     "revenue mix",
     "ATM"
    ],
-   "narrative_structure": "mystery_resolved_through_evidence",
-   "animation_approach": "MINIATURE_WORLD",
-   "cover_composition": "miniature_world",
-   "opener_pattern": "payoff-first, EXP-10 B (This truck is full of cash. That's not how it gets paid.)",
-   "ending_pattern": "action for the viewer (count the stops, not the bags)",
-   "environment": "armor_night"
+   "secondary_approach": "DATA_STORY"
   }
  ]
 }
