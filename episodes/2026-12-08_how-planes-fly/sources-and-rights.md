@@ -1,0 +1,30 @@
+# Sources and rights · BB-20261208-029 · How do planes actually fly?
+
+All sources opened in this run (2026-12-08, WebFetch, no browser). Streamlines, particle speeds, pressure zones and arrow lengths are qualitative and labelled ILLUSTRATIVE / ARROW: ILLUSTRATIVE on screen; the airliner is a code-built toy model, not to scale.
+
+## Claim ledger
+| # | Claim (as used) | Where used | Source (publisher, date) | Supporting figure / passage (≤15 words) |
+|---|---|---|---|---|
+| 1 | The popular "equal transit" explanation (air over the longer top must race to meet the air below at the back) is wrong | S1 narration, "The myth", "WRONG", description | NASA Glenn Research Center, Beginner's Guide to Aeronautics, "Incorrect Lift Theory #1" (Tom Benson; undated) https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html ; Univ. of Cambridge, "How wings really work", 25 Jan 2012 https://www.cam.ac.uk/research/news/how-wings-really-work | NASA: "Two molecules near each other at the leading edge will not end up next to each other"; Cambridge (Babinsky): textbook explanation is "wrong" |
+| 2 | The air over the top actually reaches the back of the wing first | S1 narration/caption, labels TOP: ARRIVES FIRST / BOTTOM: LATER | NASA Glenn wrong1 (above); Cambridge 2012 (above); H. Babinsky, "How do wings work?", Physics Education 38(6):497-503 (2003) https://www3.eng.cam.ac.uk/outreach/Project-resources/Wind-turbine/howwingswork.pdf | NASA: "particles moving over the top arrive at the trailing edge before particles moving under"; Babinsky 2003: upper-surface particles "reach the trailing edge before those travelling along the lower surface" |
+| 3 | The wing's tilt and curve make it bend (turn) the passing air downward | S2 narration, "It bends the air down", streamlines | NASA Glenn, "Newton's Third Law - Action & Reaction" https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/ ; NASA Glenn, "Lift from Flow Turning" (updated May 13 2021) https://www.grc.nasa.gov/www/K-12/airplane/right2.html ; Babinsky 2003 (curvature, angle of attack) | NASA: air "is deflected downward by the shape and the motion of the wing"; right2: lift when a body is "shaped, moved, or inclined" to turn the flow; Babinsky: "any shape that introduces curvature into the flowfield can generate lift" |
+| 4 | Push air down and the air pushes the wing up: that's lift (Newton; "every push gets a push back") | S3 narration, LIFT arrow, NEWTON card | NASA Glenn Newton's Third Law page (above); NASA Glenn "Lift" https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3 ; HyperPhysics (Georgia State Univ.) "Bernoulli or Newton's Laws for Lift?" https://hyperphysics.gsu.edu/hbase/Fluids/airfoil.html | NASA: "in re-action the wing is pushed upward by the air"; lift-3: "The flow is turned in one direction, and the lift is generated in the opposite direction" |
+| 5 | The same lift can be described as pressure: lower on top, higher underneath, across the wing's area | S4 narration, LOWER/HIGHER PRESSURE labels | Cambridge 2012 (above); HyperPhysics (above); NASA Glenn lift equation (area term) https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation | Cambridge: "lower pressure on the upper surface and higher pressure on the lower surface"; HyperPhysics: Bernoulli vs Newton, "both are correct"; NASA: L = Cl × ρV²/2 × A |
+| 6 | Lift grows with the square of speed; double the speed, four times the lift (same wing, same angle, same air) | S5 narration, "2x SPEED", "4x LIFT", sub "same wing, same angle", description | NASA Glenn lift equation (above); NASA Glenn "Velocity Effects on Aerodynamic Forces" https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/velocity | lift-equation: "Lift depends on the density of the air, the square of the velocity"; velocity: "doubling the velocity will quadruple the lift and drag" |
+| 7 | That's why planes race down a runway first (they accelerate until the wings make enough lift) | S5 narration, takeoff roll | FAA, Airplane Flying Handbook FAA-H-8083-3C, Ch. 6 "Takeoffs and Departure Climbs" https://www.faasafety.gov/files/events/SO/SO15/2022/SO15112841/Chapter6TakeoffsAndDepartureClimbs.pdf | Takeoff roll: "accelerated from a standstill to an airspeed that provides sufficient lift for it to become airborne" |
+| 8 | A wing is a machine for throwing air downward (payoff image restating #3-#4) | S6 | Same as #3-#4 | Restatement; no new fact |
+| 9 | A jetliner is a giant tube full of people and fuel | S0 | Descriptive framing (no figure); airliner model is generic | No number or name used |
+| 10 | Knowledge pearl: a flat paper airplane flies too, one reason NASA says the "longer top surface" explanation doesn't hold up | Captions (pearl) | NASA Glenn wrong1 (above) | NASA notes a flat-plate paper airplane flies, so equal top/bottom lengths aren't the cause |
+
+**Cut / not used:** "metal tube" (modern airliners use composites, so "giant tube"); any takeoff speed, wing size or weight figures; Bernoulli "faster air = lower pressure" causal chain (kept to "you can see it as pressure", which every source supports); "throwing air at the ground" (sharpened to "downward").
+
+## Fact-check
+- Pass 1 (desk): core claim (equal transit wrong; flow turning + pressure; V² rule) PASS on NASA Glenn, Cambridge/Babinsky, HyperPhysics, FAA AFH. Finished script PASS.
+- Pass 2 (fresh agent): see post.json qa.fact_check and the run log.
+
+## Asset provenance and rights
+- Look: 3D studio (templates/studio3d v1). Models built from code primitives (s3d.py), NACA 2412 section generated from the standard formula. Rendered with Blender/bpy Workbench (GPL tool; output is ours). Scenes adapted from templates/studio3d/examples/planes.py (our own reference build).
+- Type: Inter (SIL Open Font License 1.1).
+- Narration: Kokoro af_nova, Apache-2.0 (synthetic AI voice).
+- Sound effects and music: synthesized (templates/sfx.py).
+- No photos, stock footage, image models or third-party artwork.

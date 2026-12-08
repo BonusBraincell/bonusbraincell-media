@@ -615,6 +615,33 @@
     "survive being eaten",
     "part 2 duck fish"
    ]
+  },
+  {
+   "id": "BB-20261208-029",
+   "date": "2026-12-08",
+   "title": "How do planes actually fly?",
+   "series": "How Does That Even Work?",
+   "mix_lane": "machines and vehicles",
+   "look": "studio3d",
+   "narrative_structure": "myth_then_mechanism",
+   "animation_approach": "SYSTEM_CUTAWAY",
+   "secondary_approach": "COUNTERFACTUAL_MODEL",
+   "cover_composition": "object_hero",
+   "opener_pattern": "concrete scenario then question (A jetliner is a giant tube full of people and fuel. So what's holding it up?)",
+   "ending_pattern": "image to remember (a wing is a machine for throwing air downward)",
+   "environment": "studio3d",
+   "narrator": "af_nova",
+   "premise": [
+    "how planes fly",
+    "lift",
+    "wing",
+    "airfoil",
+    "equal transit myth",
+    "Newton third law",
+    "pressure difference",
+    "speed squared",
+    "takeoff runway"
+   ]
   }
  ]
 }

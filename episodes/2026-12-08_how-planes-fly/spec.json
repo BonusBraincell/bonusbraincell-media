@@ -1,0 +1,179 @@
+{
+ "workflow": "studio3d",
+ "title": "How do planes actually fly?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261208-029",
+ "slot_date": "2026-12-08",
+ "slot": "B",
+ "scene_module": "scenes3d.py",
+ "design_system": "studio3d",
+ "environment": "studio3d",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "curious",
+  "bpm": 92,
+  "peak_db": -30
+ },
+ "cover_title": "How do planes *actually* fly?",
+ "record": {
+  "question": "How do planes actually fly?",
+  "audience_reason": "Rob's seed list #1 and the classic flight question nearly every adult has wondered about (mass test); millions fly every day and most were taught the equal-transit myth in school, so the correction is shareable.",
+  "editorial_contribution": {
+   "type": "resolved contradiction/misconception + visual model",
+   "statement": "We race two air particles over a 3D wing section to show the school 'equal transit' story is wrong (the top air arrives first), then show the same wing turning the airflow down so the air pushes it up, restate it as a pressure difference, and tie lift's speed-squared rule to a takeoff roll where the lift arrow grows exactly 4x as speed doubles (labelled illustrative)."
+  },
+  "narrative_structure": "myth_then_mechanism",
+  "animation_approach": "SYSTEM_CUTAWAY",
+  "secondary_approach": "COUNTERFACTUAL_MODEL",
+  "custom_scene": "3D studio (Blender Workbench, code-built models): hero airliner with yellow wings over a runway; hard cut to a NACA 2412 wing section at 5 degrees where a yellow top particle and blue bottom particle are released together and the top one passes the trailing edge first (WRONG stamp); white streamlines draw on and bend down behind the wing (ILLUSTRATIVE), downwash arrows pop and a big yellow LIFT arrow rises (NEWTON); blue low / orange high pressure zones; cut back to the runway where the airliner accelerates and the lift arrow grows from 1x to 4x as speed doubles, then rotation and climb-out with downwash arrows.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "title top, airliner fills middle",
+   "environment": "studio3d",
+   "text_amount": "question (one starred word)",
+   "main_object": "3D airliner with yellow wings over a runway"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: streamlines, particle speeds, pressure zones and arrow lengths are qualitative (labelled ILLUSTRATIVE); 4x lift holds for the same wing, angle and air (NASA lift equation); airliner proportions are a toy model, not to scale.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro af_nova (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261127-014 airport security swab (aviation lane, but about screening, not flight)",
+   "BB-20261128-016 elevator cable (machine safety, different mechanism)",
+   "templates/studio3d/examples/planes.py reference build (unposted; scenes reused per Rob's seed note, script re-verified and edited)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "A jetliner is a giant tube full of people and fuel. So what's holding it up?",
+   "caption": "A jetliner is a giant tube|full of people and fuel.|So what's|holding it up?",
+   "speed": 1.05,
+   "subject": "3D airliner in flight over a runway, yellow wings",
+   "explain": {
+    "understand": "the question: what holds a heavy airliner up",
+    "objects": "airliner model, yellow wings, runway below",
+    "change": "camera orbits in as the plane climbs slightly",
+    "cause": "the wings (highlighted) are where the answer is",
+    "text": [
+     "What's holding it up?"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "You've probably heard the top air races to meet the air below. It doesn't. The top air gets there first.",
+   "caption": "You've probably heard|the top air races|to meet the air below.|It doesn't.|The top air|gets there first.",
+   "speed": 1.05,
+   "subject": "wing cross-section with two air particles released together",
+   "explain": {
+    "understand": "the equal-transit myth is wrong: air over the top reaches the back edge first",
+    "objects": "wing section, yellow top particle, blue bottom particle",
+    "change": "particles race; the top one passes the trailing edge first; WRONG stamp",
+    "cause": "the flow over the top speeds up more than equal transit predicts",
+    "text": [
+     "The myth",
+     "ILLUSTRATIVE",
+     "BACK OF THE WING",
+     "WRONG",
+     "TOP: ARRIVES FIRST",
+     "BOTTOM: LATER"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Here's the real trick. The tilted, curved wing bends the passing air downward.",
+   "caption": "Here's the real trick.|The tilted, curved wing|bends the passing air|downward.",
+   "speed": 1.05,
+   "subject": "streamlines drawing on around the tilted wing section, bending down behind it",
+   "explain": {
+    "understand": "the tilted, curved wing turns the passing air downward",
+    "objects": "wing section, white streamlines, blue downwash arrows",
+    "change": "streamlines draw on and curve down behind the wing",
+    "cause": "angle of attack and camber turn the flow",
+    "text": [
+     "It bends the air down",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Push air down, and the air pushes the wing up. That's lift.",
+   "caption": "Push air down,|and the air pushes the wing up.|That's lift.",
+   "speed": 1.0,
+   "subject": "big yellow lift arrow pops up from the wing as downwash arrows point down",
+   "explain": {
+    "understand": "Newton's third law: air pushed down pushes the wing up = lift",
+    "objects": "wing section, downwash arrows, yellow lift arrow",
+    "change": "lift arrow grows upward",
+    "cause": "reaction to the air the wing deflects downward",
+    "text": [
+     "Air down, wing up",
+     "LIFT",
+     "NEWTON",
+     "every push gets a push back"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Or see it as pressure. Lower on top, higher underneath, across a huge wing.",
+   "caption": "Or see it as pressure.|Lower on top,|higher underneath,|across a huge wing.",
+   "speed": 1.05,
+   "subject": "blue low-pressure zone above, orange high-pressure zone below the wing",
+   "explain": {
+    "understand": "the same lift described as a pressure difference over the wing area",
+    "objects": "wing section, blue zone on top, orange zone below, small push arrows",
+    "change": "low zone appears, then high zone with arrows pushing up",
+    "cause": "the curved flow lowers pressure above and raises it below",
+    "text": [
+     "Same story, as pressure",
+     "ILLUSTRATIVE",
+     "LOWER PRESSURE",
+     "HIGHER PRESSURE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Lift grows with the square of speed. Double the speed, and you get four times the lift. That's why planes race down a runway first.",
+   "caption": "Lift grows|with the square of speed.|Double the speed,|and you get four times the lift.|That's why planes race|down a runway first.",
+   "speed": 1.05,
+   "subject": "airliner accelerating down the runway, lift arrow growing 4x, lift-off",
+   "explain": {
+    "understand": "lift depends on speed squared, so a plane must reach speed before it lifts off",
+    "objects": "airliner, runway, yellow lift arrow",
+    "change": "plane accelerates; arrow goes from 1x to 4x length as speed doubles; rotation and lift-off",
+    "cause": "L = Cl x rho V^2/2 x A",
+    "text": [
+     "Speed matters a lot",
+     "ARROW: ILLUSTRATIVE",
+     "2x SPEED",
+     "4x LIFT",
+     "same wing, same angle"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "So a wing is a machine for throwing air downward. Follow for one bonus braincell per scroll.",
+   "caption": "So a wing is a machine|for throwing air downward.|Follow for one|bonus braincell per scroll.",
+   "speed": 1.05,
+   "subject": "airliner climbing away with blue downwash arrows under the wings",
+   "explain": {
+    "understand": "payoff image: the wing throws air down to stay up",
+    "objects": "climbing airliner, downwash arrows",
+    "change": "wide shot, plane climbs away",
+    "cause": "continuous downward turning of air",
+    "text": [
+     "A machine for throwing air down"
+    ]
+   }
+  }
+ ]
+}
