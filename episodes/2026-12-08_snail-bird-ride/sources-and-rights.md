@@ -22,7 +22,7 @@ All sources opened in this run (2026-12-08). Lab feeding study with captive bird
 
 ## Fact-check
 - Pass 1 (desk, before scripting and on the finished script): PASS. See run log.
-- Pass 2 (fresh agent, WebFetch only): see qa.fact_check in post.json.
+- Pass 2 (fresh agent, WebFetch only, all 6 URLs re-opened): round 1 PASS, 26 claims, 0 required fixes. Optional applied: YouTube title "Can Survive", ILLUSTRATION tag on the exhibit card, description source dates. Swaps: none.
 
 ## Asset provenance
 - All visuals drawn in code for this episode with the Vox motion kit (templates/vox v1): engraved map from Natural Earth 1:50m land and countries (public domain); generic snail, songbird, shell cross-section, exhibit card and dot boards drawn in code (vox_scenes.py). No photos, stock, logos, image models or real people.
