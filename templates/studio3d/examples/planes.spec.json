@@ -1,0 +1,28 @@
+{
+  "_note": "3D studio kit v1 REFERENCE spec (not posted). The daily run re-fact-checks before any use.",
+  "workflow": "studio3d",
+  "scene_module": "scenes3d.py",
+  "post_id": "BB-EXAMPLE-3D-PLANES",
+  "slot_date": "2026-12-08",
+  "slot": "A",
+  "series": "How Does That Even Work?",
+  "duration_range": [30, 55],
+  "music": {"mood": "curious", "bpm": 92, "peak_db": -30},
+  "cover_title": "How do planes *actually* fly?",
+  "scenes": [
+    {"tts": "A jetliner is a metal tube full of people and fuel. So what's actually holding it up?",
+     "caption": "A jetliner is a metal tube|full of people and fuel.|So what's actually|holding it up?", "speed": 1.05},
+    {"tts": "You've probably heard the air over the top has to race to meet the air below. It doesn't. The top air actually gets there first.",
+     "caption": "You've probably heard|the air over the top|races to meet the air below.|It doesn't.|The top air|actually gets there first.", "speed": 1.05},
+    {"tts": "Here's the real trick. The wing is tilted and curved, so it bends the air flowing past it downward.",
+     "caption": "Here's the real trick.|The wing is tilted and curved,|so it bends the air|flowing past it downward.", "speed": 1.05},
+    {"tts": "Push air down, and the air pushes the wing up. That's lift.",
+     "caption": "Push air down,|and the air pushes the wing up.|That's lift.", "speed": 1.0},
+    {"tts": "You can see it as pressure too. Lower pressure on top, higher pressure underneath, spread across a huge wing.",
+     "caption": "You can see it as pressure too.|Lower pressure on top,|higher pressure underneath,|spread across a huge wing.", "speed": 1.05},
+    {"tts": "And lift grows with the square of speed. Double the speed, and you get four times the lift. That's why planes need a runway.",
+     "caption": "And lift grows|with the square of speed.|Double the speed,|and you get four times the lift.|That's why planes|need a runway.", "speed": 1.05},
+    {"tts": "So a wing is really a machine for throwing air at the ground. Follow for one bonus braincell per scroll.",
+     "caption": "So a wing is really a machine|for throwing air at the ground.|Follow for one|bonus braincell per scroll.", "speed": 1.05}
+  ]
+}

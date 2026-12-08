@@ -5,7 +5,7 @@ Rob approved this look on 2026-12-07 ("fold it into our workflow moving forward"
 ## What it replaces and what stays
 - **Replaces** the v4 look (`world.py` environments, Inter-on-navy chrome, v4 covers from `make_cover.py`, kinetic captions) for every episode.
 - **Stays:** workflow v4's editorial rules (episode record, narrative structures, animation approaches, `explain` fields, fact-check, editorial gate), the house length (35-50 s, `duration_range` [30, 55]), the approved narrator roster (`voices.json`), Kokoro audio (`render_episode.tts_scene`, room tone), `sfx.py` sound effects and music bed, caption copy rules and posting.
-- **Routing (Rob, 2026-12-07):** stories that move across geography → Vox **map** episode. Topics with no map → for now, still Vox: the same paper desk, FIG cards, cutouts and ransom numbers, with an inset locator map or a document/diagram cutout as the stage. A 3D Blender track (Finn Ardley's Claude + Blender approach, `bpy` 5.3 headless in the cloud workspace) is planned for non-map topics and is **not live yet**: don't use it until it lands in `templates/`.
+- **Routing (Rob, 2026-12-08, replaces 2026-12-07):** Vox only when maps or movement across places carry the story (routes, borders, territory, spread, map distortions). Machines, mechanisms, objects, and business/law topics without a map go to the **3D studio kit** (`templates/studio3d/S3D.md`, live from 2026-12-08). One look per episode, chosen by the central sequence; record the choice and why in the run log.
 
 ## The look (rules)
 1. **Paper:** off-white `#ECE9E1`, fibre grain that changes every 3 frames (stop-motion boil), soft vignette. Never pure white or flat color.
