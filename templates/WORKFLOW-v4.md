@@ -1,3 +1,5 @@
+> **2026-12-08: the visual look is now the Vox motion kit (`vox/VOX.md`).** Everything below about records, structures, approaches, fact-checks and QA still applies; where this file describes `world.py` environments, v4 covers or kinetic captions, follow `vox/VOX.md` instead.
+
 # Bonus Braincell · Production workflow v4 (default from the 2026-11-30 slot; Nov 27–29 stay on v3 so EXP-02/06 finish clean)
 
 v3 made every episode correct and safe to post. v4 makes each one **ours and different**: an editorial contribution we created, a narrative structure chosen for the subject, and at least one custom animated sequence that shows the mechanism. Brand stays recognizable through type, the mark lockup, yellow-as-focus and the caption style, not through one repeated layout.
