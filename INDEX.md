@@ -31,6 +31,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-06 | Why don't you see cashew fruit in stores? | https://www.instagram.com/reel/DgoelqPB1z4/ | https://www.tiktok.com/@bonusbraincell/video/7716400787089280270 | https://www.youtube.com/watch?v=WJUhpqfQ5b0 |
 | 2026-12-07 | Why does your phone battery die in the cold? | https://www.instagram.com/reel/Dgp1GDjIBkd/ | https://www.tiktok.com/@bonusbraincell/video/7716595519685954830 | https://www.youtube.com/watch?v=82szrrf9kwE |
 | 2026-12-08 | How does a tiny snail spread across an island? | https://www.instagram.com/reel/DgsaGEus2rH/ | https://www.tiktok.com/@bonusbraincell/video/7716967114707422478 | https://www.youtube.com/watch?v=FdHPG7iQ47Q |
+| 2026-12-08 | How do planes actually fly? | https://www.instagram.com/reel/DgtOoK3Al_I/ | https://www.tiktok.com/@bonusbraincell/video/7717085428104416542 | https://www.youtube.com/watch?v=7nDIbJ24CLY |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
