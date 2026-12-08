@@ -590,6 +590,31 @@
     "ATM"
    ],
    "secondary_approach": "DATA_STORY"
+  },
+  {
+   "id": "BB-20261208-028",
+   "date": "2026-12-08",
+   "title": "How does a tiny snail spread across an island?",
+   "series": "How Does That Even Work?",
+   "narrative_structure": "mystery_resolved_through_evidence",
+   "animation_approach": "DATA_STORY",
+   "secondary_approach": "FOLLOW_THE_JOURNEY",
+   "cover_composition": "map_route",
+   "opener_pattern": "question then answer by ~4 s, slot A control (How does a tiny snail spread across a whole island? ... It gets eaten.)",
+   "ending_pattern": "image to remember + caveat (getting eaten can be a ride... not the end)",
+   "environment": "vox_map",
+   "narrator": "am_fenrir",
+   "premise": [
+    "snail",
+    "bird gut",
+    "dispersal",
+    "white-eye",
+    "bulbul",
+    "Hahajima",
+    "Ogasawara",
+    "survive being eaten",
+    "part 2 duck fish"
+   ]
   }
  ]
 }

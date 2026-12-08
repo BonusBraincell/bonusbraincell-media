@@ -1,0 +1,12 @@
+{
+ "spec": "spec.json",
+ "title": "How does a tiny snail spread across an island?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "narrative_structure 'mystery_resolved_through_evidence' repeats one of the last two episodes; keep it only if it clearly serves this story"
+ ],
+ "notes": [
+  "125 narrated words"
+ ]
+}

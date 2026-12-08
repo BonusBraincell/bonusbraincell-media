@@ -1,0 +1,207 @@
+{
+ "workflow": "vox",
+ "title": "How does a tiny snail spread across an island?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261208-028",
+ "slot_date": "2026-12-08",
+ "slot": "A",
+ "scene_module": "vox_scenes.py",
+ "design_system": "vox",
+ "opening": "motion",
+ "environment": "vox_map",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "curious",
+  "bpm": 90,
+  "peak_db": -30
+ },
+ "record": {
+  "question": "How does a land snail about 2.5 mm long spread across a whole island?",
+  "audience_reason": "Part 2 of our best post (duck-fish eggs: TikTok 1,011 views, 12.9 s avg watch): same 'animal rides through a bird' surprise with a new animal and a physical thing you can picture; surprising-nature lane, which leads our TikTok watch time.",
+  "editorial_contribution": {
+   "type": "real dataset + resolved contradiction (being eaten as transport)",
+   "statement": "We draw the 2011/2012 Journal of Biogeography feeding test exactly: 119 snails fed to Japanese white-eyes and 55 to brown-eared bulbuls as two dot boards, with 17 and 9 survivors lighting up (14.3% and 16.4%, about one in seven), place it on the real map of Hahajima in the Ogasawara Islands, and connect it to the genetic clue (snails from opposite corners about as related as neighbours), ending on the lab-test caveat."
+  },
+  "narrative_structure": "mystery_resolved_through_evidence",
+  "animation_approach": "DATA_STORY",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "Vox map sequence: the camera flies from Tokyo down the Pacific to a circled Hahajima while a paper snail cutout sits beside a 2.5 MM tag; an exhibit card shows an unbroken shell in a bird dropping. Central sequence: two exact dot boards (119 for the white-eye cutout, 55 for the bulbul cutout) fill in, then 17 and 9 dots turn mustard as counters tick and a ransom '1 IN 7' lands. A simplified shell cross-section shows a mucus seal across the opening with juice drops bouncing off (HYPOTHESIS tag). Then the island close-up: snail dots at opposite corners joined by a dashed bird flight, tag AS RELATED AS NEIGHBOURS, and a pull-back with the bird carrying a mustard snail.",
+  "cover_composition": {
+   "type": "map_route",
+   "layout": "top card, map middle, cutouts bottom",
+   "environment": "vox_map",
+   "text_amount": "question (two lines) + one ransom phrase",
+   "main_object": "paper snail cutout and songbird cutout over the engraved Pacific map with Hahajima circled"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: which dots on each board survive is arbitrary (counts exact); bird and snail cutouts are generic drawings, not exact species art; the shell cross-section and mucus seal are a simplified drawing of the researchers' hypothesis; the newborn snails are an illustration (number not reported); Hahajima's outline is Natural Earth 1:50m (coarse, labeled SIMPLIFIED OUTLINE). Lab feeding test with captive birds; survival odds in the wild are unknown (stated).",
+  "asset_provenance": "All visuals drawn in code for this episode with the Vox kit (templates/vox): Natural Earth 1:50m land/countries (public domain); Source Serif 4, Courier Prime, Anton (SIL OFL 1.1); Special Elite (Apache 2.0); generic snail and bird cutouts drawn in code; narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261204-023 How did fish get into a pond no river reaches? (parent: fish eggs through ducks; this is Part 2 with a different animal, an island setting, live birth and genetic evidence; different structure/approach: mystery_resolved_through_evidence + DATA_STORY vs myth_then_mechanism + VISUAL_CASE_FILE)",
+   "BB-20261207-027 armored trucks (same structure label, different lane and series)"
+  ],
+  "render_review_status": "qa_passed (49.84 s, qa-report pass_, frames checked 2026-12-08)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "engraved Pacific map, camera flies from Tokyo south to a circled Hahajima; paper snail cutout with a 2.5 MM tag",
+   "explain": {
+    "understand": "the question: how does a tiny snail spread across a whole island; first answer: it gets eaten",
+    "objects": "map of Japan and the Pacific, Tokyo tag, ink circle on Hahajima, snail cutout",
+    "change": "camera moves south to the island; ransom EATEN pops on the answer",
+    "cause": "the snail is too small to crawl far",
+    "text": [
+     "FIG. 01 One tiny snail",
+     "TOKYO",
+     "HAHAJIMA",
+     "2.5 MM LONG",
+     "EATEN."
+    ]
+   },
+   "tts": "How does a tiny snail spread across a whole island? ... It gets eaten.",
+   "caption": "How does a tiny snail|spread across|a whole island?|It gets eaten."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "map zooms into the Ogasawara Islands; PART 1 duck tag flips to snail; exhibit card with an unbroken shell in a dropping",
+   "explain": {
+    "understand": "this is the snail version of the duck-fish story; the clue was unbroken shells in bird droppings",
+    "objects": "map with HAHAJIMA tag, PART 1 duck tag, exhibit card with dropping and intact shell",
+    "change": "camera zooms to Hahajima; exhibit card slides in; UNBROKEN tag",
+    "cause": "a researcher found intact shells in droppings",
+    "text": [
+     "FIG. 02 Part 2: the snail",
+     "HAHAJIMA",
+     "PART 1: DUCKS + FISH EGGS",
+     "PART 2: SNAILS",
+     "TOKYO THIS WAY",
+     "EXHIBIT A",
+     "UNBROKEN",
+     "ILLUSTRATION"
+    ]
+   },
+   "tts": "Part two of our duck story. On Hahajima, south of Tokyo, a scientist found snail shells in bird droppings. Unbroken.",
+   "caption": "Part two|of our duck story.|On Hahajima,|south of Tokyo,|a scientist found|snail shells|in bird droppings.|Unbroken."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "paper desk: two generic bird cutouts (white-eye, bulbul), dot boards of 119 and 55 snails fill in",
+   "explain": {
+    "understand": "the test: 174 live snails fed to two kinds of captive birds (119 + 55)",
+    "objects": "white-eye cutout, bulbul cutout, two dot boards",
+    "change": "dots fill to 119 and 55; ransom 174",
+    "cause": "feeding experiment in captivity",
+    "text": [
+     "FIG. 03 The feeding test",
+     "WHITE-EYE 119",
+     "BULBUL 55",
+     "174"
+    ]
+   },
+   "tts": "So his team fed one hundred seventy-four live snails to two kinds of captive birds.",
+   "caption": "So his team fed|174 live snails|to two kinds|of captive birds."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.0,
+   "subject": "central sequence: 17 of 119 and 9 of 55 dots turn mustard; counters; ransom 1 IN 7",
+   "explain": {
+    "understand": "about one in seven snails came out alive (14.3% white-eye, 16.4% bulbul)",
+    "objects": "the two dot boards, survivor dots in mustard, counters",
+    "change": "survivor dots light up one by one; counters tick to 17/119 and 9/55",
+    "cause": "measured survival after passing through the gut",
+    "text": [
+     "FIG. 04 Out alive",
+     "17 OF 119 ALIVE",
+     "9 OF 55 ALIVE",
+     "1 IN 7",
+     "LAB FEEDING TEST"
+    ]
+   },
+   "tts": "About one in seven came out the other end... alive.",
+   "caption": "About one in seven|came out the other end...|alive."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "big mustard survivor snail; small newborn snails appear beside it (ILLUSTRATION)",
+   "explain": {
+    "understand": "one survivor gave birth right after",
+    "objects": "survivor snail cutout, tiny newborn snails",
+    "change": "newborns pop in; ransom BIRTH",
+    "cause": "reported in the study",
+    "text": [
+     "FIG. 05 Then this",
+     "BIRTH",
+     "ILLUSTRATION"
+    ]
+   },
+   "tts": "One even gave birth right after.",
+   "caption": "One even gave birth|right after."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "simplified shell cross-section with a mucus seal across the opening; juice drops bounce off",
+   "explain": {
+    "understand": "how it may survive: researchers suspect it seals its shell so digestive juices can't get in",
+    "objects": "shell cross-section, snail body, mustard seal, juice drops",
+    "change": "seal closes, drops bounce off",
+    "cause": "researchers' hypothesis, not proven",
+    "text": [
+     "FIG. 06 Sealed in?",
+     "SIMPLIFIED",
+     "MUCUS SEAL",
+     "DIGESTIVE JUICE",
+     "HYPOTHESIS"
+    ]
+   },
+   "tts": "How? The team suspects the snail seals its shell with mucus, keeping digestive juices out.",
+   "caption": "How? The team suspects|the snail seals its shell|with mucus,|keeping digestive|juices out."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "Hahajima close-up: snail dots at opposite corners, dashed bird flight between them",
+   "explain": {
+    "understand": "genetic clue: snails at opposite corners are about as related as neighbours; the study points to birds as the mixer",
+    "objects": "island outline, two snail groups, bird cutout, dashed flight",
+    "change": "dashed line links the corners as the bird flies",
+    "cause": "birds eating and dropping snails (the authors' conclusion)",
+    "text": [
+     "FIG. 07 The genes fit",
+     "AS RELATED AS NEIGHBORS",
+     "SIMPLIFIED OUTLINE",
+     "BIRDS"
+    ]
+   },
+   "tts": "The genes fit. Snails from opposite corners are as related as neighbors. The study points to birds.",
+   "caption": "The genes fit.|Snails from|opposite corners|are as related|as neighbors.|The study points|to birds."
+  },
+  {
+   "visual": "custom",
+   "speed": 1.05,
+   "subject": "pull back to the Pacific; bird cutout flies with a mustard snail; caveat tag",
+   "explain": {
+    "understand": "caveat: it is a lab result; image to remember: for this snail, being eaten can be a ride",
+    "objects": "map, bird cutout, mustard snail, caveat tag",
+    "change": "camera pulls back as the bird flies",
+    "cause": "summary of the evidence",
+    "text": [
+     "FIG. 08 A ride, not the end",
+     "LAB RESULT",
+     "WILD ODDS UNKNOWN",
+     "A RIDE"
+    ]
+   },
+   "tts": "It's a lab result; wild odds are unknown. But for this snail, getting eaten can be a ride... not the end. Follow for one bonus braincell per scroll.",
+   "caption": "It's a lab result;|wild odds are unknown.|But for this snail,|getting eaten|can be a ride...|not the end.|Follow for one|bonus braincell|per scroll."
+  }
+ ]
+}
