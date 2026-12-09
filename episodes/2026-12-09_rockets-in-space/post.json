@@ -1,0 +1,79 @@
+{
+ "post_id": "BB-20261209-030",
+ "slot_date": "2026-12-09",
+ "slot": "B",
+ "title": "How do rockets work in space?",
+ "series": "How Does That Even Work?",
+ "narrator": "am_michael",
+ "look": "studio3d",
+ "look_reason": "machine/forces story with no geography: the central sequence is gas pressure inside an engine chamber pushing the front wall while gas leaves the open end; 3D shows the inner workings best (Rob 2026-12-08 routing)",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "duration_s": 48.68,
+ "status": "ready_to_upload",
+ "mix_lane": "machines and vehicles",
+ "captions": {
+  "instagram": "TL;DR: Rockets don't push on air. Gas pressure inside the engine shoves the rocket forward as gas blasts out the back.\n\nOne-liner: \"A rocket isn't pushing on space. It's pushing on its own gas.\"\n\nKnowledge pearl: Fuel can't burn without an oxidizer, so rockets carry one, such as liquid oxygen, up to space alongside their fuel.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #rockets #space #physics #explained",
+  "tiktok": "TL;DR: Rockets don't push on air. Gas pressure inside the engine shoves the rocket forward as gas blasts out the back.\n\nOne-liner: \"A rocket isn't pushing on space. It's pushing on its own gas.\"\n\nKnowledge pearl: Fuel can't burn without an oxidizer, so rockets carry one, such as liquid oxygen, up to space alongside their fuel.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #rockets #space #physics #explained",
+  "pinned_comment": "Which machine should we open up next: a submarine or a jet engine?"
+ },
+ "youtube": {
+  "title": "How Do Rockets Work in Space With No Air?",
+  "description": "Rockets work in space because they push on their own exhaust gas, not on air.\nInside the engine, burning propellant makes hot gas at high pressure. The gas blasts out the open nozzle while the same pressure pushes the front of the chamber forward: Newton's third law, like a balloon you let go of. Rockets also carry their own oxidizer, and NASA says they actually work better in space, where the exhaust escapes freely. NASA's rocket thrust equation even includes a pressure term: nozzle exit pressure minus outside pressure.\n\nKey moments\n0:00 No air in space, so what does a rocket push on?\n0:05 Inside the engine: gas pressure on every wall\n0:26 It pushes on its own gas\n\nSources: NASA Glenn Research Center (Rocket Principles; Rocket Thrust; Rocket Thrust Equation), Science Learning Hub, University of Waikato (Rockets and thrust), Smithsonian National Air and Space Museum (How Things Fly), Live Science.\nMore in this series: the How Does That Even Work? playlist on our channel.\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #rockets #space",
+  "tags": [
+   "how do rockets work in space",
+   "how rockets work",
+   "rocket propulsion",
+   "how do rockets work without air",
+   "newton's third law rocket",
+   "why do rockets carry oxygen",
+   "space",
+   "physics",
+   "How Does That Even Work",
+   "explained"
+  ],
+  "categoryId": 27,
+  "privacyStatus": "public",
+  "playlist": "How Does That Even Work? (PLU-eG_SEs3ZY)"
+ },
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "editorial_gate": "PASS (1 warning justified: object_hero cover after planes; different silhouette/backdrop, 116 words)",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 1,
+   "claims_checked": 12,
+   "swaps": [],
+   "checker": "fresh general-purpose agent, WebFetch only (all 7 ledger URLs re-opened, ~25 statements); desk pass 1 PASS; optional fixes applied (pearl wording, ledger scene numbering)"
+  },
+  "qa_report_pass": true
+ },
+ "platforms": {},
+ "record": {
+  "question": "How do rockets work in space, where there's no air to push against?",
+  "audience_reason": "Rob's seed list ('how do rockets work'); launches are in the news every week and 'what does it push against?' is the classic question almost every adult has wondered about (mass test). One repeatable insight: the rocket pushes on its own gas, not on air.",
+  "editorial_contribution": {
+   "type": "visual model + resolved contradiction/misconception",
+   "statement": "A 3D cutaway of a rocket engine chamber where hot gas presses on every wall; we open the back end so gas blasts out while the same pressure shoves the front wall forward, then pull the chamber forward on Newton's third law. We answer 'what does it push against?' with 'its own gas', open the rocket to show it carries oxidizer beside the fuel, and finish with a two-worlds comparison (in air vs in space) for NASA's point that rockets work better in space (arrows labelled illustrative)."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "COUNTERFACTUAL_MODEL",
+  "secondary_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models): a white rocket with an orange/yellow plume climbing through a star field; hard cut to a section of a combustion chamber and nozzle where orange gas particles bounce and orange pressure arrows press on every wall; the back opens, particles stream out the nozzle and three big yellow arrows push the front wall; the chamber slides forward with a yellow net arrow (NEWTON) while gas goes back; NOT AIR stamp; cut to the rocket whose outer shell pops away to reveal an oxidizer tank and a fuel tank; cut to two rockets side by side, one surrounded by air molecules (IN AIR) and one in empty space (IN SPACE) with a slightly longer thrust arrow (ILLUSTRATIVE); back to the hero rocket climbing away.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question top, rocket and plume fill middle and bottom",
+   "environment": "studio3d (star field)",
+   "text_amount": "question (one starred phrase)",
+   "main_object": "3D rocket with orange/yellow plume among stars"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: gas particles, pressure arrows, thrust arrow lengths and air molecules are qualitative (labelled ILLUSTRATIVE); 'works better in space' is NASA's wording, no number is shown; rocket and engine proportions are a toy model, not to scale.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261208-029 How do planes actually fly? (same 3D kit and machines lane; different machine and mechanism: wing turns air down vs rocket pushes on its own gas; structure build_up_from_parts instead of myth_then_mechanism; approach COUNTERFACTUAL_MODEL instead of SYSTEM_CUTAWAY)",
+   "BB-20261128-016 elevator cable (machine safety, unrelated mechanism)"
+  ],
+  "render_review_status": "qa_passed (rendered 2026-12-09 ~17:20 ET; 48.68 s)"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "spec": "spec.json",
+ "title": "How do rockets work in space?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "cover_composition 'object_hero' repeats one of the last two episodes; keep it only if it clearly serves this story"
+ ],
+ "notes": [
+  "116 narrated words",
+  "cover environment differs from the episode environment (fine if intentional)",
+  "possible similar episodes: BB-20261120-006 Why don't satellites fall down? (shared: space); BB-20261124-010 Why do U.S. rockets launch east from Florida? (shared: rockets, space)"
+ ]
+}

@@ -642,6 +642,32 @@
     "speed squared",
     "takeoff runway"
    ]
+  },
+  {
+   "id": "BB-20261209-030",
+   "date": "2026-12-09",
+   "title": "How do rockets work in space?",
+   "series": "How Does That Even Work?",
+   "mix_lane": "machines and vehicles",
+   "look": "studio3d",
+   "narrative_structure": "build_up_from_parts",
+   "animation_approach": "COUNTERFACTUAL_MODEL",
+   "secondary_approach": "SYSTEM_CUTAWAY",
+   "cover_composition": "object_hero",
+   "opener_pattern": "paradox question (There's no air in space to push against. So how does a rocket speed up?)",
+   "ending_pattern": "image to remember (a can of pressure with one open end)",
+   "environment": "studio3d",
+   "narrator": "am_michael",
+   "premise": [
+    "how rockets work",
+    "rocket propulsion in space",
+    "combustion chamber pressure",
+    "nozzle",
+    "Newton third law",
+    "balloon",
+    "oxidizer",
+    "works better in vacuum"
+   ]
   }
  ]
 }

@@ -1,0 +1,193 @@
+{
+ "workflow": "studio3d",
+ "title": "How do rockets work in space?",
+ "series": "How Does That Even Work?",
+ "post_id": "BB-20261209-030",
+ "slot_date": "2026-12-09",
+ "slot": "B",
+ "scene_module": "scenes3d.py",
+ "design_system": "studio3d",
+ "environment": "studio3d",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "tense",
+  "bpm": 88,
+  "peak_db": -30
+ },
+ "cover_title": "How does a rocket fly in *empty space?*",
+ "record": {
+  "question": "How do rockets work in space, where there's no air to push against?",
+  "audience_reason": "Rob's seed list ('how do rockets work'); launches are in the news every week and 'what does it push against?' is the classic question almost every adult has wondered about (mass test). One repeatable insight: the rocket pushes on its own gas, not on air.",
+  "editorial_contribution": {
+   "type": "visual model + resolved contradiction/misconception",
+   "statement": "A 3D cutaway of a rocket engine chamber where hot gas presses on every wall; we open the back end so gas blasts out while the same pressure shoves the front wall forward, then pull the chamber forward on Newton's third law. We answer 'what does it push against?' with 'its own gas', open the rocket to show it carries oxidizer beside the fuel, and finish with a two-worlds comparison (in air vs in space) for NASA's point that rockets work better in space (arrows labelled illustrative)."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "COUNTERFACTUAL_MODEL",
+  "secondary_approach": "SYSTEM_CUTAWAY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models): a white rocket with an orange/yellow plume climbing through a star field; hard cut to a section of a combustion chamber and nozzle where orange gas particles bounce and orange pressure arrows press on every wall; the back opens, particles stream out the nozzle and three big yellow arrows push the front wall; the chamber slides forward with a yellow net arrow (NEWTON) while gas goes back; NOT AIR stamp; cut to the rocket whose outer shell pops away to reveal an oxidizer tank and a fuel tank; cut to two rockets side by side, one surrounded by air molecules (IN AIR) and one in empty space (IN SPACE) with a slightly longer thrust arrow (ILLUSTRATIVE); back to the hero rocket climbing away.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question top, rocket and plume fill middle and bottom",
+   "environment": "studio3d (star field)",
+   "text_amount": "question (one starred phrase)",
+   "main_object": "3D rocket with orange/yellow plume among stars"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: gas particles, pressure arrows, thrust arrow lengths and air molecules are qualitative (labelled ILLUSTRATIVE); 'works better in space' is NASA's wording, no number is shown; rocket and engine proportions are a toy model, not to scale.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261208-029 How do planes actually fly? (same 3D kit and machines lane; different machine and mechanism: wing turns air down vs rocket pushes on its own gas; structure build_up_from_parts instead of myth_then_mechanism; approach COUNTERFACTUAL_MODEL instead of SYSTEM_CUTAWAY)",
+   "BB-20261128-016 elevator cable (machine safety, unrelated mechanism)"
+  ],
+  "render_review_status": "qa_passed (rendered 2026-12-09 ~17:20 ET; 48.68 s)"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "There's no air in space to push against. So how does a rocket speed up?",
+   "caption": "There's no air in space|to push against.|So how does a rocket|speed up?",
+   "speed": 1.05,
+   "subject": "3D rocket climbing through a star field",
+   "explain": {
+    "understand": "the question: what does a rocket push against in empty space",
+    "objects": "rocket, plume, stars",
+    "change": "rocket climbs, camera rises with it",
+    "cause": "the engine plume (highlighted) is where the answer is",
+    "text": [
+     "Nothing to push against?"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Inside the engine, burning fuel makes hot gas at huge pressure. It presses on every wall.",
+   "caption": "Inside the engine,|burning fuel makes hot gas|at huge pressure.|It presses on every wall.",
+   "speed": 1.05,
+   "subject": "section of a combustion chamber with gas particles and pressure arrows on every wall",
+   "explain": {
+    "understand": "the engine is a chamber full of high-pressure hot gas that pushes on all its walls",
+    "objects": "chamber walls, nozzle, orange gas particles, orange pressure arrows",
+    "change": "particles bounce; arrows pop onto every wall",
+    "cause": "combustion makes gas at high temperature and pressure",
+    "text": [
+     "Inside the engine",
+     "ILLUSTRATIVE",
+     "HOT GAS",
+     "PRESSURE ON EVERY WALL"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "But the back is open. Gas blasts out... while the same pressure shoves the front wall forward.",
+   "caption": "But the back is open.|Gas blasts out...|while the same pressure|shoves the front wall forward.",
+   "speed": 1.05,
+   "subject": "gas streams out of the open nozzle; yellow arrows push the front wall",
+   "explain": {
+    "understand": "gas escapes out the back while pressure keeps pushing the front wall forward",
+    "objects": "chamber, nozzle, gas stream, yellow arrows on the front wall",
+    "change": "particles stream out the bottom; front-wall arrows grow yellow",
+    "cause": "pressure pushes the gas out one way and the chamber walls the other",
+    "text": [
+     "One end is *open*",
+     "ILLUSTRATIVE",
+     "GAS OUT",
+     "FRONT WALL PUSHED"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Gas goes back, the rocket goes forward, like a released balloon. Newton's third law.",
+   "caption": "Gas goes back,|the rocket goes forward,|like a released balloon.|Newton's third law.",
+   "speed": 1.05,
+   "subject": "the chamber slides forward while gas streams back; yellow net arrow",
+   "explain": {
+    "understand": "action and reaction: gas pushed back, rocket pushed forward",
+    "objects": "chamber, gas stream, yellow net arrow",
+    "change": "chamber moves up as gas leaves downward",
+    "cause": "Newton's third law",
+    "text": [
+     "Action, *reaction*",
+     "NEWTON",
+     "3rd law"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "It's not pushing on air. It's pushing on its own gas.",
+   "caption": "It's not pushing|on air.|It's pushing|on its own gas.",
+   "speed": 1.0,
+   "subject": "camera pulls back from the chamber; NOT AIR stamp",
+   "explain": {
+    "understand": "the rocket's push comes from its own gas, not the outside air",
+    "objects": "chamber with exhaust",
+    "change": "camera pulls back; stamp appears",
+    "cause": "the pressure is inside the engine",
+    "text": [
+     "Pushes on *its own gas*",
+     "NOT AIR"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "No oxygen up there? It carries its own, right beside the fuel.",
+   "caption": "No oxygen up there?|It carries its own,|right beside the fuel.",
+   "speed": 1.05,
+   "subject": "rocket shell pops away to show an oxidizer tank and a fuel tank",
+   "explain": {
+    "understand": "rockets carry an oxidizer as well as fuel because space has no oxygen to burn with",
+    "objects": "rocket, oxidizer tank, fuel tank",
+    "change": "white shell disappears, two tanks are labelled",
+    "cause": "combustion needs oxygen",
+    "text": [
+     "It brings *its own oxygen*",
+     "OXIDIZER",
+     "FUEL",
+     "NOT TO SCALE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "NASA even says rockets work better in space, where the exhaust escapes freely.",
+   "caption": "NASA even says|rockets work better in space,|where the exhaust|escapes freely.",
+   "speed": 1.05,
+   "subject": "two rockets: one surrounded by air molecules, one in empty space with a longer thrust arrow",
+   "explain": {
+    "understand": "air gets in the way of the exhaust, so rockets work better in space",
+    "objects": "two rockets, air molecules around one, yellow thrust arrows",
+    "change": "air molecules appear around the left rocket; the right arrow grows longer",
+    "cause": "in space the exhaust escapes freely",
+    "text": [
+     "Even *better* in space",
+     "ARROWS: ILLUSTRATIVE",
+     "IN AIR",
+     "IN SPACE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "A rocket is a can of pressure with one open end. Follow for one bonus braincell per scroll.",
+   "caption": "A rocket is a can of pressure|with one open end.|Follow for one|bonus braincell per scroll.",
+   "speed": 1.05,
+   "subject": "hero rocket climbing away through the stars",
+   "explain": {
+    "understand": "payoff image: a pressure can with one open end",
+    "objects": "rocket, plume, stars",
+    "change": "wide shot, rocket climbs away",
+    "cause": "continuous gas pressure inside the engine",
+    "text": [
+     "A can of pressure, *one open end*"
+    ]
+   }
+  }
+ ]
+}
