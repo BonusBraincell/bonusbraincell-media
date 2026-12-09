@@ -10,7 +10,7 @@
  "design_system": "studio3d",
  "workflow": "studio3d",
  "duration_s": 48.68,
- "status": "ready_to_upload",
+ "status": "published",
  "mix_lane": "machines and vehicles",
  "captions": {
   "instagram": "TL;DR: Rockets don't push on air. Gas pressure inside the engine shoves the rocket forward as gas blasts out the back.\n\nOne-liner: \"A rocket isn't pushing on space. It's pushing on its own gas.\"\n\nKnowledge pearl: Fuel can't burn without an oxidizer, so rockets carry one, such as liquid oxygen, up to space alongside their fuel.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #rockets #space #physics #explained",
@@ -49,7 +49,29 @@
   },
   "qa_report_pass": true
  },
- "platforms": {},
+ "platforms": {
+  "instagram": {
+   "status": "published",
+   "url": "https://www.instagram.com/reel/Dgvo-wfhuLn/",
+   "external_id": "17987081940124309",
+   "timestamp": "2026-12-09T17:23-05:00",
+   "comment_id": "17972359278197585"
+  },
+  "tiktok": {
+   "status": "published",
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7717432965332045070",
+   "external_id": "7717432965332045070",
+   "timestamp": "2026-12-09T17:23-05:00"
+  },
+  "youtube": {
+   "status": "published",
+   "url": "https://www.youtube.com/watch?v=DTaNBSHFqmA",
+   "external_id": "DTaNBSHFqmA",
+   "timestamp": "2026-12-09T17:23-05:00",
+   "youtube_playlist": "pending_rob",
+   "thumbnail_image_id": "2f1c18cb-794e-4742-8daf-b53165f9feeb"
+  }
+ },
  "record": {
   "question": "How do rockets work in space, where there's no air to push against?",
   "audience_reason": "Rob's seed list ('how do rockets work'); launches are in the news every week and 'what does it push against?' is the classic question almost every adult has wondered about (mass test). One repeatable insight: the rocket pushes on its own gas, not on air.",
@@ -74,6 +96,6 @@
    "BB-20261208-029 How do planes actually fly? (same 3D kit and machines lane; different machine and mechanism: wing turns air down vs rocket pushes on its own gas; structure build_up_from_parts instead of myth_then_mechanism; approach COUNTERFACTUAL_MODEL instead of SYSTEM_CUTAWAY)",
    "BB-20261128-016 elevator cable (machine safety, unrelated mechanism)"
   ],
-  "render_review_status": "qa_passed (rendered 2026-12-09 ~17:20 ET; 48.68 s)"
+  "render_review_status": "published (IG, TikTok, YouTube 2026-12-09 ~17:23 ET)"
  }
 }

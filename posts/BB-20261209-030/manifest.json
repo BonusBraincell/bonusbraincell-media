@@ -24,5 +24,21 @@
  "pinned_comment": "Which machine should we open up next: a submarine or a jet engine?",
  "is_ai_generated": true,
  "package_folder": "Published/2026-12-09_BB-20261209-030_how-do-rockets-work-in-space",
- "published": null
+ "published": {
+  "instagram": {
+   "url": "https://www.instagram.com/reel/Dgvo-wfhuLn/",
+   "external_id": "17987081940124309",
+   "timestamp": "2026-12-09T17:23-05:00"
+  },
+  "tiktok": {
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7717432965332045070",
+   "external_id": "7717432965332045070",
+   "timestamp": "2026-12-09T17:23-05:00"
+  },
+  "youtube": {
+   "url": "https://www.youtube.com/watch?v=DTaNBSHFqmA",
+   "external_id": "DTaNBSHFqmA",
+   "timestamp": "2026-12-09T17:23-05:00"
+  }
+ }
 }
