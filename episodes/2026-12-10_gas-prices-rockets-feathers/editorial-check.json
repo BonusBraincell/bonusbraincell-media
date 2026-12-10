@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why do gas prices rise fast but fall slowly?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "116 narrated words"
+ ]
+}

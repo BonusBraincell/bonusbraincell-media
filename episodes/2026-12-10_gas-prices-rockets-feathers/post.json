@@ -1,0 +1,83 @@
+{
+  "post_id": "BB-20261210-031",
+  "title": "Why do gas prices rise fast but fall slowly?",
+  "slot_date": "2026-12-10",
+  "slot": "A",
+  "series": "Follow the Money",
+  "lane": "money",
+  "narrator": "am_michael",
+  "look": "studio3d",
+  "look_reason": "Money mechanism with no geography: objects as metaphors (price sign, barrel, cost + margin column, rocket vs feather); per S3D.md routing.",
+  "design_system": "studio3d",
+  "workflow": "studio3d",
+  "status": "ready_to_upload",
+  "duration_s": 49.88,
+  "captions": {
+    "instagram": "TL;DR: Pump prices tend to rise fast, fall slowly. Research points to stations guarding margins and drivers shopping around less.\n\nOne-liner: \"Gas goes up like a rocket and down like a feather, partly because we compare prices less when they fall.\"\n\nKnowledge pearl: The 1997 study found the biggest lag where wholesale prices pass to the pump, possibly reflecting short-run market power among gas retailers, the authors said.\n\nEducational only, not financial advice. Prices on screen are illustrative.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #gasprices #oilprices #economics #explained",
+    "tiktok": "TL;DR: Pump prices tend to rise fast, fall slowly. Research points to stations guarding margins and drivers shopping around less.\nOne-liner: \"Gas goes up like a rocket and down like a feather, partly because we compare prices less when they fall.\"\nKnowledge pearl: The 1997 study found the biggest lag where wholesale prices pass to the pump, possibly reflecting short-run market power among gas retailers, the authors said.\nEducational only, not financial advice. Prices on screen are illustrative.\nFollow @bonusbraincell for one bonus braincell per scroll.\n#BBFollowTheMoney #gasprices #oilprices #economics #explained",
+    "pinned_comment": "Where else have you seen prices go up like a rocket and come down like a feather? Gas, groceries, airfare? Tell us below."
+  },
+  "youtube": {
+    "title": "Why do gas prices rise fast but fall slowly?",
+    "description": "Gas prices tend to rise fast when oil jumps and fall slowly when oil drops. Economists call it \"rockets and feathers.\"\n\nWhen oil rises, a station's costs rise and, research finds, it raises prices quickly to protect its margin (the cents it keeps per gallon). When oil falls, costs drop first and prices drift down, so the margin gets fatter for a while. One leading explanation: drivers shop around less when prices are falling. A barrel holds 42 gallons, so each $1 on a barrel of crude is about 2.4 cents a gallon (EIA rule of thumb).\n\nKey moments\n0:00 Why gas goes up fast and down slow\n0:19 Oil up: the margin squeeze\n0:40 Rockets up, feathers down\n\nSources: Borenstein, Cameron & Gilbert, Quarterly Journal of Economics (1997); Federal Reserve Bank of St. Louis, On the Economy (Aug 11, 2026); FTC Bureau of Economics Working Paper 302 (2010); Lewis, Journal of Economics & Management Strategy (2011); U.S. Energy Information Administration (Today in Energy, Nov 3, 2014; Energy Explained).\nEducational only, not financial advice. Prices and shapes on screen are illustrative.\nMore in this series: Follow the Money | Markets & Economics Explained (playlist on our channel).\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #gasprices #economics",
+    "tags": [
+      "why do gas prices rise fast but fall slowly",
+      "rockets and feathers",
+      "gas prices",
+      "oil prices and gas prices",
+      "gas station margins",
+      "how gas prices work",
+      "economics explained",
+      "Follow the Money",
+      "explained",
+      "why are gas prices still high"
+    ],
+    "privacyStatus": "public",
+    "categoryId": 27
+  },
+  "qa": {
+    "qa_passed": true,
+    "qa_report": "qa-report.json pass_ true",
+    "editorial_gate": "PASS",
+    "fact_check": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "claims_checked": 15,
+      "swaps": 0,
+      "fixes": 4,
+      "checker": "fresh general-purpose agent (WebFetch only)"
+    }
+  },
+  "record": {
+    "question": "Why do gas prices shoot up fast when oil jumps, but fall slowly when oil drops?",
+    "audience_reason": "Almost every American adult buys gas and has noticed the pump price climb within days of an oil spike but lag on the way down; 2026's oil spike and slow slide make it a live question. The so-what: after a spike, drivers keep paying more even after crude has fallen. One repeatable insight: stations protect their margin on the way up, and drivers shop around less on the way down.",
+    "editorial_contribution": {
+      "type": "visual model + connection everyday <-> system",
+      "statement": "A 3D model of the pump price as a stacked column (station cost in blue, the station's margin in yellow) beside an oil column: when oil jumps the cost rises under a fixed price and squeezes the yellow margin, so the price top jumps to restore it; when oil falls the cost drops at once while the price top drifts down, so the yellow margin swells. We pair it with the barrel arithmetic (42 gallons, so $1 a barrel is about 2.4 cents a gallon, EIA) and the search explanation from the research (drivers comparing fewer stations when prices fall), all labelled illustrative where qualitative."
+    },
+    "narrative_structure": "comparison_two_worlds",
+    "animation_approach": "TWO_WORLDS",
+    "secondary_approach": "SYSTEM_CUTAWAY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models): a gas-station price sign and pump with a toy rocket shooting up on one side and a feather drifting down on the other; cut to an illustrative chart where a white oil line steps up and back down while a yellow gas line rises right behind it but slopes down slowly; cut to a crude barrel and a gallon jug (42 gallons, $1 = 2.4 cents); cut to the central sequence: an OIL column and a PUMP PRICE column made of blue station cost plus a yellow margin cap; oil jumps, the cost pushes up under the price and squeezes the margin, then the price top jumps; oil drops, cost drops at once, the price top drifts down and the yellow margin swells; cut to three mini stations on a road where three comparing cars shrink to one; back to the sign with rocket up and feather down.",
+    "cover_composition": {
+      "type": "split_two_worlds",
+      "layout": "question top; price sign in the middle splits the frame: rocket shooting up on the left, feather drifting down on the right",
+      "environment": "studio3d",
+      "text_amount": "question (one starred word)",
+      "main_object": "3D gas-station price sign and pump"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: sign prices, column heights, the chart shape and the car count are qualitative (labelled ILLUSTRATIVE / PRICES: ILLUSTRATIVE); 2.4 cents per $1 a barrel is EIA's rule of thumb (not exact or constant); 'one big explanation' attributes the search mechanism to the research (Lewis 2011; FTC Chesnes 2010; St. Louis Fed 2026), not as the only cause.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock, logos or image models.",
+    "similar_recent_episodes": [
+      "BB-20261128-015 Why can one narrow strait move your gas price? (same everyday object, different mechanism: a shipping chokepoint moves crude supply; this one is how retail prices pass oil changes through, asymmetrically)",
+      "BB-20261209-030 How do rockets work in space? (same 3D kit; a toy rocket appears here only as the 'rockets and feathers' metaphor, a different lane and topic)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "platforms": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+  },
+  "is_ai_generated": true
+}
