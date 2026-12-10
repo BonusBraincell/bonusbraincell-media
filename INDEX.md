@@ -16,6 +16,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-04 | Why does a nickel cost 13 cents to make? | https://www.instagram.com/reel/DgiTNUxuRYX/ | https://www.tiktok.com/@bonusbraincell/video/7715511469877546254 | https://www.youtube.com/watch?v=QZxIRoDhBu0 |
 | 2026-12-07 | How do armored-truck companies make money? | https://www.instagram.com/reel/DgqkmJsyoQp/ | https://www.tiktok.com/@bonusbraincell/video/7716702538841509134 | https://www.youtube.com/watch?v=PQ15btjwmO8 |
 | 2026-12-10 | Why do gas prices rise fast but fall slowly? | https://www.instagram.com/reel/Dgxlz4Eq_Va/ | https://www.tiktok.com/@bonusbraincell/video/7717714106043731214 | https://www.youtube.com/watch?v=3RNFHe8dqzY |
+| 2026-12-10 | Why did the Tesla-SpaceX merger talks fall apart? | https://www.instagram.com/reel/DgyUn4Wq6-W/ | https://www.tiktok.com/@bonusbraincell/video/7717819607322529038 | https://www.youtube.com/watch?v=5PrG4qj_R7o |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |
