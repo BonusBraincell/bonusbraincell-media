@@ -1,0 +1,191 @@
+{
+  "workflow": "studio3d",
+  "title": "Why did the Tesla-SpaceX merger talks fall apart?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261210-032",
+  "slot_date": "2026-12-10",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "Why couldn't Musk merge *his own companies?*",
+  "record": {
+    "question": "Elon Musk runs both Tesla and SpaceX. Why did their merger talks fall apart?",
+    "audience_reason": "Tesla and SpaceX are two of the best-known companies in America and the talks' collapse was front-page business news on Dec 7, 2026 (Tesla stock fell about 10% that day). The so-what: the same machinery (special committees, all-stock exchange ratios, takeover premiums) decides what ordinary shareholders get whenever an insider sits on both sides of a deal. Repeatable insight: even the boss of both companies doesn't set the price; independent committees haggle it, and they can say no.",
+    "editorial_contribution": {
+      "type": "visual model + connection everyday <-> system",
+      "statement": "A 3D negotiating table: the boss figure literally appears on both sides (buyer and seller), steps out, and yellow committee figures take the seats; share chips change color mid-flight to show an all-stock swap at a ratio; two price columns show today's price plus a big asked premium vs a small offered premium with a red gap; then the table splits. Built only from the 8-K and attributed reporting; the premium sizes are illustrative (no single-sourced percentages)."
+    },
+    "narrative_structure": "mystery_resolved_through_evidence",
+    "animation_approach": "MINIATURE_WORLD",
+    "secondary_approach": "VISUAL_CASE_FILE",
+    "custom_scene": "3D studio (Blender Workbench, code-built models): a negotiating table with a white TESLA tower and a blue SPACEX tower at its ends; a gray boss figure slides to the Tesla side while an identical copy pops on the SpaceX side, a yellow link joins them, then both vanish; three yellow committee figures pop in on each side; cut to share chips flying from a white stack to a blue stack and changing color mid-air (1 -> ? ratio); cut to two price columns (white today's price + yellow premium cap: big ask vs small offer, red GAP bar, NO DEAL); back to the table, which splits in two as the towers slide apart and the Tesla tower sinks (about -10% on Dec 7); wide closing shot with the committees on each half and the small boss behind.",
+    "cover_composition": {
+      "type": "miniature_world",
+      "layout": "question top; negotiating table with two labeled company towers and one boss figure in the middle",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase) + two name plates",
+      "main_object": "3D negotiating table with TESLA and SPACEX towers"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: column heights, premium sizes, chip counts and the ratio are illustrative (labelled ILLUSTRATIVE; '1 -> ?' not a real ratio); the boss figure is a generic pawn, not a likeness; status as of 2026-12-10 (on screen).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock, logos, likenesses or image models.",
+    "similar_recent_episodes": [
+      "BB-20261207-027 How do armored truck companies make money? (Follow the Money business model; this one is deal mechanics: conflicts, committees, all-stock ratios, premiums)",
+      "BB-20261210-031 Why do gas prices rise fast but fall slowly? (same kit and series, different lane: news, and a miniature-world table instead of price columns as the hero)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Musk runs Tesla and SpaceX. So why couldn't he merge them?",
+      "caption": "Musk runs Tesla|and SpaceX.|So why couldn't he|merge them?",
+      "speed": 1.08,
+      "subject": "two company towers at the ends of a negotiating table, one boss figure in the middle",
+      "explain": {
+        "understand": "the question: one man runs both companies, yet the merger failed",
+        "objects": "TESLA tower, SPACEX tower, table, boss figure",
+        "change": "towers lurch toward each other and bounce back",
+        "cause": "sets up the puzzle",
+        "text": [
+          "Why couldn't Musk merge *his own companies?*",
+          "Why couldn't he *merge them?*",
+          "TESLA",
+          "SPACEX",
+          "MUSK: CEO OF BOTH"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "He's on both sides of the table. Buyer and seller... same boss. So he stepped out.",
+      "caption": "He's on both sides|of the table.|Buyer and seller...|same boss.|So he stepped out.",
+      "speed": 1.06,
+      "subject": "the boss figure appears on both sides of the table, linked, then steps out",
+      "explain": {
+        "understand": "a conflict of interest: the same person would be buyer and seller, so he could not take part",
+        "objects": "two identical boss figures, yellow link, table",
+        "change": "boss slides to the Tesla side, a copy pops on the SpaceX side, a link joins them, both vanish",
+        "cause": "Musk could not take part in the talks (TNW; Fox Business/Reuters: competing fiduciary duties)",
+        "text": [
+          "Both sides of the *table*",
+          "SELLER: TESLA",
+          "BUYER: SPACEX",
+          "SAME BOSS"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Each side handed the talks to a special committee: independent directors working only for other shareholders. They can say no.",
+      "caption": "Each side handed the talks|to a special committee:|independent directors|working only for|other shareholders.|They can say no.",
+      "speed": 1.07,
+      "subject": "yellow committee figures take the seats on each side",
+      "explain": {
+        "understand": "who actually negotiates: a special committee of independent directors on each side, with the power to say no",
+        "objects": "three yellow figures per side, table, towers",
+        "change": "committee figures pop in, side by side",
+        "cause": "boards formed special committees (Tesla 8-K; Fox); committees represent unaffiliated stockholders and can say no (Debevoise via Harvard Law School Forum)",
+        "text": [
+          "Enter the *committees*",
+          "INDEPENDENT DIRECTORS",
+          "TESLA COMMITTEE",
+          "SPACEX COMMITTEE",
+          "CAN SAY NO"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The deal was all stock: Tesla shares swapped for SpaceX shares at a ratio both committees accept.",
+      "caption": "The deal was all stock:|Tesla shares swapped|for SpaceX shares|at a ratio|both committees accept.",
+      "speed": 1.07,
+      "subject": "white Tesla share chips fly over and turn into blue SpaceX chips",
+      "explain": {
+        "understand": "an all-stock deal pays in shares, at an exchange ratio",
+        "objects": "white chip stack, blue chip stack, flying chips",
+        "change": "chips leave the Tesla stack, change color mid-flight, land on the SpaceX stack",
+        "cause": "the planned deal was all-stock with an exchange ratio set by the committees (TNW citing FT; TechTimes; FINRA on share-for-share mergers)",
+        "text": [
+          "An *all-stock* deal",
+          "TESLA SHARES",
+          "SPACEX SHARES",
+          "1 → ?",
+          "the exchange ratio",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Sellers want a premium above today's price. Buyers want to pay less. Tesla's filing says they couldn't agree, including on valuation.",
+      "caption": "Sellers want a premium|above today's price.|Buyers want to pay less.|Tesla's filing says|they couldn't agree,|including on valuation.",
+      "speed": 1.07,
+      "subject": "two price columns: today's price plus a big yellow premium (ask) vs a small one (offer); a red gap between",
+      "explain": {
+        "understand": "the sticking point was price: how big a premium above the market price",
+        "objects": "two white base columns, yellow premium caps, red gap bar",
+        "change": "the seller's premium cap grows, the buyer's stays small, a gap appears",
+        "cause": "8-K: unable to agree on terms including valuation; FINRA: offers above the current share price",
+        "text": [
+          "The fight: the *premium*",
+          "TODAY'S PRICE",
+          "SELLERS WANT MORE",
+          "BUYERS WANT LESS",
+          "GAP",
+          "NO DEAL",
+          "8-K: \"unable to reach agreement\"",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "On December 7th, Tesla said talks were over. Its stock fell about ten percent that day.",
+      "caption": "On December 7th,|Tesla said talks were over.|Its stock fell|about ten percent that day.",
+      "speed": 1.06,
+      "subject": "the table splits in two and the towers slide apart; the Tesla tower sinks",
+      "explain": {
+        "understand": "the outcome and what it cost Tesla shareholders that day",
+        "objects": "table halves, towers, committee figures",
+        "change": "halves and towers separate; Tesla tower shrinks",
+        "cause": "Tesla 8-K Dec 7 2026; Tesla fell 10.4% Dec 7 (electrek, TechTimes)",
+        "text": [
+          "Talks *over*",
+          "DEC 7, 2026 · TESLA 8-K",
+          "TESLA ≈ −10%",
+          "stock on Dec 7, 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Even the boss doesn't set the price. Own shares? In deals like this, that's who guards your slice. Follow for one bonus braincell per scroll.",
+      "caption": "Even the boss|doesn't set the price.|Own shares?|In deals like this,|that's who guards your slice.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.06,
+      "subject": "wide shot: split table, committees on each side, the small boss figure behind",
+      "explain": {
+        "understand": "the repeatable insight: when an insider sits on both sides, independent committees negotiate for ordinary shareholders",
+        "objects": "split table, committee figures, boss figure, towers",
+        "change": "boss figure reappears small at the back; committee figures bounce",
+        "cause": "special committees represent unaffiliated stockholders (Debevoise via HLS Forum)",
+        "text": [
+          "The boss doesn't *set the price*",
+          "Who guards *your slice*",
+          "Educational only, not financial advice.",
+          "AS OF DEC 10, 2026"
+        ]
+      }
+    }
+  ]
+}

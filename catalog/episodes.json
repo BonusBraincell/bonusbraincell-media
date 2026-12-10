@@ -692,6 +692,31 @@
       "ending_pattern": "consequence reveal + repeatable line",
       "environment": "studio3d",
       "narrator": "am_michael"
+    },
+    {
+      "id": "BB-20261210-032",
+      "date": "2026-12-10",
+      "title": "Why did the Tesla-SpaceX merger talks fall apart?",
+      "series": "Follow the Money",
+      "premise_keywords": [
+        "Tesla SpaceX merger",
+        "special committee",
+        "conflict of interest",
+        "all-stock deal",
+        "exchange ratio",
+        "takeover premium",
+        "8-K Dec 7 2026"
+      ],
+      "mix_lane": "news",
+      "look": "studio3d",
+      "narrative_structure": "mystery_resolved_through_evidence",
+      "animation_approach": "MINIATURE_WORLD",
+      "secondary_approach": "VISUAL_CASE_FILE",
+      "cover_composition": "miniature_world",
+      "opener_pattern": "tension/paradox question (Musk runs both. So why couldn't he merge them?)",
+      "ending_pattern": "consequence reveal + repeatable line (Even the boss doesn't set the price)",
+      "environment": "studio3d",
+      "narrator": "af_sarah"
     }
   ]
 }
