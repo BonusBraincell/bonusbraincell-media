@@ -24,5 +24,21 @@
   "pinned_comment": "Where else have you seen prices go up like a rocket and come down like a feather? Gas, groceries, airfare? Tell us below.",
   "is_ai_generated": true,
   "package_folder": "Published/2026-12-10_BB-20261210-031_why-do-gas-prices-rise-fast-but-fall-slowly",
-  "published": null
+  "published": {
+    "instagram": {
+      "url": "https://www.instagram.com/reel/Dgxlz4Eq_Va/",
+      "external_id": "18419294257093433",
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    },
+    "tiktok": {
+      "url": "https://www.tiktok.com/@bonusbraincell/video/7717714106043731214",
+      "external_id": "7717714106043731214",
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    },
+    "youtube": {
+      "url": "https://www.youtube.com/watch?v=3RNFHe8dqzY",
+      "external_id": "3RNFHe8dqzY",
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    }
+  }
 }

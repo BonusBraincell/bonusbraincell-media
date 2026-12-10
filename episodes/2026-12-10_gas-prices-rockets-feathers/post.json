@@ -10,7 +10,7 @@
   "look_reason": "Money mechanism with no geography: objects as metaphors (price sign, barrel, cost + margin column, rocket vs feather); per S3D.md routing.",
   "design_system": "studio3d",
   "workflow": "studio3d",
-  "status": "ready_to_upload",
+  "status": "published",
   "duration_s": 49.88,
   "captions": {
     "instagram": "TL;DR: Pump prices tend to rise fast, fall slowly. Research points to stations guarding margins and drivers shopping around less.\n\nOne-liner: \"Gas goes up like a rocket and down like a feather, partly because we compare prices less when they fall.\"\n\nKnowledge pearl: The 1997 study found the biggest lag where wholesale prices pass to the pump, possibly reflecting short-run market power among gas retailers, the authors said.\n\nEducational only, not financial advice. Prices on screen are illustrative.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #gasprices #oilprices #economics #explained",
@@ -72,12 +72,33 @@
       "BB-20261128-015 Why can one narrow strait move your gas price? (same everyday object, different mechanism: a shipping chokepoint moves crude supply; this one is how retail prices pass oil changes through, asymmetrically)",
       "BB-20261209-030 How do rockets work in space? (same 3D kit; a toy rocket appears here only as the 'rockets and feathers' metaphor, a different lane and topic)"
     ],
-    "render_review_status": "qa_passed"
+    "render_review_status": "published (IG, TikTok, YouTube 2026-12-10 ~11:31 ET)"
   },
   "platforms": {
-    "instagram": null,
-    "tiktok": null,
-    "youtube": null
+    "instagram": {
+      "status": "published",
+      "url": "https://www.instagram.com/reel/Dgxlz4Eq_Va/",
+      "external_id": "18419294257093433",
+      "comment_id": "17933323818181834",
+      "ai_label": true,
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    },
+    "tiktok": {
+      "status": "published",
+      "url": "https://www.tiktok.com/@bonusbraincell/video/7717714106043731214",
+      "external_id": "7717714106043731214",
+      "ai_label": true,
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    },
+    "youtube": {
+      "status": "published",
+      "url": "https://www.youtube.com/watch?v=3RNFHe8dqzY",
+      "external_id": "3RNFHe8dqzY",
+      "privacy": "public",
+      "thumbnail_image_id": "2f63d9c5-cdd3-42c7-83b2-b687d7cf6e78",
+      "youtube_playlist": "pending_rob",
+      "timestamp": "2026-12-10T11:31:00-05:00"
+    }
   },
   "is_ai_generated": true
 }
