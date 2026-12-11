@@ -1,0 +1,208 @@
+{
+  "workflow": "studio3d",
+  "title": "Why do hybrids get better mileage in city traffic?",
+  "series": "How Does That Even Work?",
+  "post_id": "BB-20261211-034",
+  "slot_date": "2026-12-11",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "bright",
+    "bpm": 96,
+    "peak_db": -30
+  },
+  "cover_title": "Better mileage *in traffic?*",
+  "record": {
+    "question": "Why does a hybrid get better gas mileage in city traffic than on the highway, when regular cars are the other way around?",
+    "audience_reason": "Almost every American adult drives or rides in a car and pays for gas, and hybrids are now common. The EPA window sticker shows the flip: the 2024 RAV4 Hybrid AWD is rated 41 city / 38 highway, while the gas RAV4 LE AWD is 27 city / 34 highway. So-what: where you drive decides how much a hybrid's design saves at the pump. Repeatable insight: gas cars waste their stops; hybrids recycle them.",
+    "editorial_contribution": {
+      "type": "comparison from verified inputs + visual model (resolved contradiction)",
+      "statement": "We resolve the contradiction on the EPA sticker (a hybrid beats its own highway number in the city, a gas car does the reverse) with one comparison and one cutaway: to-scale mpg columns for the same SUV in gas and hybrid form, then a chassis cutaway where a yellow energy stream runs wheel -> motor-generator -> battery when braking and back battery -> motor -> wheels when pulling away, while a brake disc on a normal car just glows with heat. We finish with the arithmetic we computed from the EPA ratings: the hybrid gains +14 mpg in the city but only +4 on the highway."
+    },
+    "narrative_structure": "myth_then_mechanism",
+    "animation_approach": "SYSTEM_CUTAWAY",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). A generic white SUV (not a likeness of any brand) waits at a red light on a small city block. Cut to four to-scale mpg columns (1 unit = 1 mpg x 0.12): gas city 27, gas highway 34, hybrid city 41 (yellow), hybrid highway 38. Cut to a big wheel cutaway of a normal car: the wheel slows, the brake disc glows orange and heat lines rise. Cut to the hybrid chassis cutaway (body drawn as a sky-blue outline): when it brakes, yellow energy beads run from the front wheels into the motor-generator and on into the battery, whose yellow fill rises; when it pulls away the beads run back to the wheels; at the red light the engine block greys out with ENGINE OFF. Then a city street with three lights: the car stops at each and a yellow bead jumps into a floating battery each time; then an empty highway where the car cruises and almost nothing comes back, with the computed gains +14 city vs +4 highway. Closing hero shot at the red light.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question top (one starred phrase); white SUV large in the foreground at a crosswalk, red traffic light at left, city blocks behind",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase)",
+      "main_object": "3D generic hybrid SUV stopped at a red light"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the comparison pairs the 2024 RAV4 LE AWD (gas) with the 2024 RAV4 Hybrid AWD (LE), EPA estimates; +14 / +4 are differences we computed from those ratings (41-27, 38-34). The SUV model, the chassis layout, the energy beads, battery fill and the city/highway stages are illustrative (labeled ILLUSTRATIVE); the mpg columns are to scale (labeled TO SCALE). Hybrid designs differ; 'can switch off' because the engine does not always shut off when stopped. Evergreen; ratings as of the 2024 model year (on screen).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). The SUV is a generic box model, not a likeness of a Toyota or any brand; no logos, photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261207-026 Why does your phone battery die in the cold? (battery, but chemistry in the cold; this one is energy recovery in a car)",
+      "BB-20261208-029 How do planes actually fly? (built lane, SYSTEM_CUTAWAY on a vehicle, but lift; this one is braking energy and fuel economy)",
+      "BB-20261210-031 Why do gas prices rise fast but fall slowly? (gas money, but pump pricing; this one is how a car uses less gas)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "This SUV gets better mileage in city traffic... than on the highway.",
+      "caption": "This SUV gets better mileage|in city traffic...|than on the highway.",
+      "speed": 1.04,
+      "subject": "a white SUV rolls up and stops at a red light on a city block",
+      "explain": {
+        "understand": "the contradiction: this car does better in traffic than on the open road",
+        "objects": "SUV, traffic light (red), crosswalk, city blocks",
+        "change": "SUV slows to a stop at the light; camera eases in",
+        "cause": "EPA ratings for the 2024 RAV4 Hybrid AWD: 41 city, 38 highway (fueleconomy.gov)",
+        "text": [
+          "Better mileage *in traffic?*",
+          "Than on the *highway?*",
+          "HYBRID SUV"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The RAV4 Hybrid: 41 city, 38 highway. The gas version flips it. 27 city, 34 highway.",
+      "caption": "The RAV4 Hybrid:|41 city, 38 highway.|The gas version flips it.|27 city, 34 highway.",
+      "speed": 1.06,
+      "subject": "four to-scale mpg columns: hybrid city 41 (yellow) and highway 38, gas city 27 and highway 34",
+      "explain": {
+        "understand": "the real numbers: the hybrid's city rating beats its highway rating; the gas version is the reverse",
+        "objects": "four columns in two groups (HYBRID, GAS) with mpg values",
+        "change": "hybrid columns grow first, then gas columns; the city column of each group is marked",
+        "cause": "EPA estimates on fueleconomy.gov 2024 RAV4 page; confirmed in Toyota's 2024 RAV4 eBrochure and DriveClean (CARB)",
+        "text": [
+          "Same SUV, *two engines*",
+          "HYBRID · 41 CITY",
+          "HYBRID · 38 HWY",
+          "GAS · 27 CITY",
+          "GAS · 34 HWY",
+          "EPA MPG · 2024 RAV4 LE AWD",
+          "TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Why? A normal car's brakes turn that motion into heat. Wasted.",
+      "caption": "Why? A normal car's brakes|turn that motion into heat.|Wasted.",
+      "speed": 1.05,
+      "subject": "a big wheel cutaway of a normal car: the wheel slows, the brake disc glows orange, heat lines rise",
+      "explain": {
+        "understand": "in a conventional car, braking throws the car's motion away as heat",
+        "objects": "wheel, brake disc, caliper, heat lines",
+        "change": "wheel spin slows; disc glows orange; heat lines rise and fade",
+        "cause": "friction brakes turn the car's motion into heat (Mazda USA explainer); DOE: regenerative braking captures 'otherwise wasted energy from braking'",
+        "text": [
+          "A normal car *brakes*",
+          "BRAKE",
+          "HEAT",
+          "WASTED",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A hybrid brakes partly with its electric motor, working as a generator. Slowing down charges the battery.",
+      "caption": "A hybrid brakes partly|with its electric motor,|working as a generator.|Slowing down|charges the battery.",
+      "speed": 1.05,
+      "subject": "hybrid chassis cutaway: yellow energy beads run from the wheels to the motor-generator to the battery; battery fill rises",
+      "explain": {
+        "understand": "regenerative braking: the wheels spin the motor as a generator, which slows the car and makes electricity for the battery",
+        "objects": "chassis outline, wheels, engine, motor-generator, battery with fill level, yellow energy beads",
+        "change": "beads flow wheel -> motor -> battery; battery fill rises",
+        "cause": "AFDC: the generator makes electricity from the rotating wheels while braking and sends it to the battery; fueleconomy.gov: regenerative braking recaptures energy normally lost in braking",
+        "text": [
+          "A hybrid *recycles* it",
+          "MOTOR = GENERATOR",
+          "BATTERY",
+          "ENGINE",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Pulling away, that battery helps push. Stopped at a red, the engine can switch off.",
+      "caption": "Pulling away,|that battery helps push.|Stopped at a red,|the engine can switch off.",
+      "speed": 1.05,
+      "subject": "same cutaway: beads run back from the battery to the motor and wheels; then the engine greys out at a red light",
+      "explain": {
+        "understand": "the stored energy helps the car accelerate, and at a stop the engine can shut off instead of idling",
+        "objects": "chassis, battery, motor, wheels, engine block, red light",
+        "change": "beads flow battery -> motor -> wheels, wheels spin up; then the engine turns dark with ENGINE OFF",
+        "cause": "fueleconomy.gov: the electric motor assists the engine in accelerating; the engine automatically shuts off when the vehicle stops and restarts when the accelerator is pressed",
+        "text": [
+          "Then it *spends* it",
+          "ASSIST",
+          "ENGINE OFF",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "City driving is stop, go, stop... so that energy keeps coming back.",
+      "caption": "City driving is|stop, go, stop...|so that energy|keeps coming back.",
+      "speed": 1.05,
+      "subject": "a city street with three traffic lights: the SUV stops at each one and a yellow bead jumps into a floating battery each time",
+      "explain": {
+        "understand": "more stops means more braking energy recovered",
+        "objects": "street, three traffic lights, SUV, floating battery, yellow beads",
+        "change": "SUV drives and stops three times; each stop adds yellow to the battery",
+        "cause": "DOE fueleconomy.gov 'Where the energy goes: hybrids': braking takes 13-20% of the power to the wheels in city driving vs 3-4% on the highway; hybrids are more efficient especially in stop-and-go driving",
+        "text": [
+          "The city: *stop, go, stop*",
+          "STOP 1",
+          "STOP 2",
+          "STOP 3",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "On the highway, you barely brake. Little to recover, so the advantage shrinks.",
+      "caption": "On the highway,|you barely brake.|Little to recover,|so the advantage shrinks.",
+      "speed": 1.05,
+      "subject": "an empty highway; the SUV cruises with almost nothing coming back to the battery; computed gains +14 city vs +4 highway",
+      "explain": {
+        "understand": "at steady highway speed there is little braking, so the hybrid's edge is small",
+        "objects": "highway, SUV, floating battery, gain numbers",
+        "change": "SUV cruises; the battery barely changes; +14 vs +4 pops in",
+        "cause": "fueleconomy.gov: hybrids offer little advantage on the highway; computed from EPA ratings: 41-27 = +14 city, 38-34 = +4 highway",
+        "text": [
+          "The highway: *little braking*",
+          "+14 vs +4",
+          "MPG GAINED: CITY vs HIGHWAY",
+          "hybrid vs gas · EPA 2024 RAV4 LE AWD",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "So a hybrid's edge depends on how often you stop. Gas cars waste their stops. Hybrids recycle them. Follow for one bonus braincell per scroll.",
+      "caption": "So a hybrid's edge depends|on how often you stop.|Gas cars waste their stops.|Hybrids recycle them.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.05,
+      "subject": "back at the red light: the SUV stops and yellow beads rise from its wheels into the car",
+      "explain": {
+        "understand": "the repeatable insight: braking energy is wasted in gas cars and recycled in hybrids, so stops are where hybrids win",
+        "objects": "SUV, traffic light, yellow beads",
+        "change": "camera pulls back; beads rise from the wheels; the light stays red",
+        "cause": "fueleconomy.gov: more efficient especially in stop-and-go driving",
+        "text": [
+          "It depends on *how often you stop*",
+          "Gas cars waste their stops. *Hybrids recycle them.*",
+          "EPA estimates · 2024 RAV4 LE AWD"
+        ]
+      }
+    }
+  ]
+}
