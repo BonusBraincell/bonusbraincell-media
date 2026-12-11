@@ -717,6 +717,31 @@
       "ending_pattern": "consequence reveal + repeatable line (Even the boss doesn't set the price)",
       "environment": "studio3d",
       "narrator": "af_sarah"
+    },
+    {
+      "id": "BB-20261211-033",
+      "date": "2026-12-11",
+      "title": "The Fed raised rates. Why does your credit card care?",
+      "series": "Follow the Money",
+      "premise_keywords": [
+        "Fed rate hike Dec 9 2026",
+        "federal funds rate",
+        "prime rate 7.25",
+        "credit card APR",
+        "APR margin",
+        "variable rate",
+        "Fed G.19 22.36%"
+      ],
+      "mix_lane": "news",
+      "look": "studio3d",
+      "narrative_structure": "journey",
+      "animation_approach": "FOLLOW_THE_JOURNEY",
+      "secondary_approach": "DATA_STORY",
+      "cover_composition": "journey_stations (card foreground, bank, Fed behind)",
+      "opener_pattern": "tension/paradox question (You've never borrowed from the Fed. So why will your card cost more?)",
+      "ending_pattern": "number to repeat + consequence (The Fed moves a quarter point. Your bank sets most of the rate.)",
+      "environment": "studio3d",
+      "narrator": "af_sarah"
     }
   ]
 }

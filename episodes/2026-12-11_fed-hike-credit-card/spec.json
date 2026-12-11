@@ -1,0 +1,190 @@
+{
+  "workflow": "studio3d",
+  "title": "The Fed raised rates. Why does your credit card care?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261211-033",
+  "slot_date": "2026-12-11",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 94,
+    "peak_db": -30
+  },
+  "cover_title": "The Fed raised rates. *Why does your card care?*",
+  "record": {
+    "question": "The Fed raised rates on Dec 9, 2026. How does that reach my credit card?",
+    "audience_reason": "The Fed's Dec 9, 2026 hike was national news this week, and about every American adult has a credit card. So-what: most card rates are variable and track the prime rate, so a Fed move shows up in what card balances cost; the bigger share of a card's rate, though, is the bank's own margin. Repeatable insight: the Fed moves a quarter point; your bank sets most of the rate.",
+    "editorial_contribution": {
+      "type": "visual model + calculation from verified inputs",
+      "statement": "We follow one yellow quarter point as a physical token from the Fed to a bank's prime rate to a card's APR stack (prime + margin), then a labeled worked example ($5,000 x 0.25 point = $12.50 a year) and a to-scale bar showing today's prime (7.25%) is under a third of the average card rate charging interest (22.36%, Fed G.19, Q3 2026). The point we add: the Fed nudges your card rate; the bank's margin is the bigger number."
+    },
+    "narrative_structure": "journey",
+    "animation_approach": "FOLLOW_THE_JOURNEY",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models) on one long stage: a generic columned building marked THE FED with a to-scale rate column (4.00 -> 4.25), a bank with a vault door and a to-scale prime column (7.00 -> 7.25), and a giant credit card with an APR stack (white prime block + blue margin block, illustrative). A yellow coin, the quarter point, pops at the Fed column, arcs to the bank column (its cap rises), then arcs to the card stack where it becomes a yellow sliver that fills the slot under the blue margin block. A path line draws along the floor between stations. Cut to a labeled example: a white chip stack ($5,000 balance) gets one small yellow chip (+$12.50/yr). Cut to an exact to-scale bar: 22.36% average APR, with today's prime (7.25%) as the white bottom third and the rest in blue. Closing wide shot of the whole journey; the margin block pulses.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question top; giant credit card foreground right, bank and columned Fed building receding left along a lit path; yellow coin",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase)",
+      "main_object": "3D credit card with the Fed building behind it"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the $5,000 balance is a labeled example and the 0.25 point is applied as simple yearly interest ('about'); the APR stack beside the card is illustrative (not to scale); the rate columns and the final bar are to scale; the 22.36% average is commercial-bank accounts assessed interest in Q3 2026 (Fed G.19, Dec 7, 2026), compared with today's prime (7.25%); status as of Dec 11, 2026 (on screen).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). The Fed building is a generic columned box, not a likeness. No photos, stock, logos or image models.",
+    "similar_recent_episodes": [
+      "BB-20261129-017 Why aren't credit card numbers random? (same object, different mechanism: card numbering, not interest rates)",
+      "BB-20261210-031 Why do gas prices rise fast but fall slowly? (money pass-through, but prices at the pump; this one is the rate chain Fed -> prime -> APR, a news peg, and a journey instead of two worlds)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "The Fed just raised rates. You've never borrowed from the Fed. So why will your credit card cost more?",
+      "caption": "The Fed just raised rates.|You've never borrowed|from the Fed.|So why will your credit card|cost more?",
+      "speed": 1.08,
+      "subject": "the journey stage: giant credit card in front, bank and Fed building behind along a path",
+      "explain": {
+        "understand": "the question: the Fed hiked, and the viewer's card is somehow affected even though they never deal with the Fed",
+        "objects": "credit card, bank, columned Fed building, yellow coin",
+        "change": "camera glides along the path from the card toward the Fed; the yellow coin pops at the Fed",
+        "cause": "sets up the puzzle (FOMC statement Dec 9, 2026)",
+        "text": [
+          "The Fed raised rates. *Why does your card care?*",
+          "Why does *your card* care?",
+          "THE FED",
+          "YOUR CARD",
+          "DEC 9, 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Follow the quarter point. The Fed's target, the rate banks charge each other overnight, is now four to four and a quarter percent.",
+      "caption": "Follow the quarter point.|The Fed's target,|the rate banks charge|each other overnight,|is now 4 to 4.25 percent.",
+      "speed": 1.07,
+      "subject": "the Fed building and its to-scale rate column; the yellow coin lands on top and the cap rises",
+      "explain": {
+        "understand": "step 1: the Fed raised its target for the overnight bank-to-bank rate by a quarter point",
+        "objects": "Fed building, rate column, yellow coin",
+        "change": "coin drops onto the column; yellow cap rises from 4.00 to 4.25",
+        "cause": "FOMC statement Dec 9, 2026: target range raised 1/4 point to 4 to 4-1/4 percent; Fed: the federal funds rate is the rate banks charge to borrow from each other overnight",
+        "text": [
+          "Step 1: *the Fed*",
+          "FED FUNDS TARGET",
+          "4.00–4.25%",
+          "+0.25 point · Dec 9, 2026",
+          "TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Banks pass it on to their prime rate. Wells Fargo moved prime from seven to seven and a quarter percent.",
+      "caption": "Banks pass it on|to their prime rate.|Wells Fargo moved prime|from 7 to 7.25 percent.",
+      "speed": 1.07,
+      "subject": "the coin arcs from the Fed column to the bank's prime column, which rises by the same quarter point",
+      "explain": {
+        "understand": "step 2: banks raise their prime rate by the same quarter point",
+        "objects": "bank with vault door, prime column, coin, path line",
+        "change": "path draws on the floor; coin arcs to the bank; prime cap rises 7.00 -> 7.25",
+        "cause": "Wells Fargo release Dec 9, 2026 (prime to 7.25% from 7.00%, effective Dec 10); Ascensus (prime 7.00 -> 7.25); AP: prime is the rate banks charge their best customers",
+        "text": [
+          "Step 2: *prime rate*",
+          "PRIME RATE",
+          "7.00% → 7.25%",
+          "Wells Fargo, effective Dec 10, 2026",
+          "TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Most card rates are prime, plus a margin the bank sets. Prime goes up... so your rate follows.",
+      "caption": "Most card rates are prime,|plus a margin|the bank sets.|Prime goes up...|so your rate follows.",
+      "speed": 1.06,
+      "subject": "card's APR stack: white prime block + blue margin block; the coin becomes a yellow sliver that lifts the margin block",
+      "explain": {
+        "understand": "step 3: a card APR = prime + the bank's margin; when prime rises, a variable APR rises with it",
+        "objects": "credit card, APR stack (prime block, margin block), coin",
+        "change": "coin arcs to the stack and turns into a yellow sliver that fills the slot between the prime block and the margin block",
+        "cause": "CFPB: the APR on most card accounts can be viewed as the prime rate plus the APR margin; AP: most cards have variable rates that track prime",
+        "text": [
+          "Step 3: *your card*",
+          "PRIME",
+          "MARGIN (BANK SETS)",
+          "YOUR APR",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Example: on a five thousand dollar balance, a quarter point is about twelve dollars and fifty cents a year.",
+      "caption": "Example: on a $5,000 balance,|a quarter point|is about $12.50 a year.",
+      "speed": 1.06,
+      "subject": "a white chip stack labeled as a $5,000 balance gets one small yellow chip on top",
+      "explain": {
+        "understand": "what the hike alone costs, in dollars, on a labeled example",
+        "objects": "white chip stack, small yellow chip, card behind",
+        "change": "yellow chip drops onto the stack",
+        "cause": "arithmetic: $5,000 x 0.25% = $12.50 a year (simple interest, example)",
+        "text": [
+          "What the hike costs",
+          "$5,000 BALANCE",
+          "≈ $12.50 a year",
+          "$5,000 × 0.25% · EXAMPLE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The bigger number? The average card charging interest was about twenty two percent. Prime is under a third of it.",
+      "caption": "The bigger number?|The average card|charging interest|was about 22 percent.|Prime is under a third of it.",
+      "speed": 1.06,
+      "subject": "an exact to-scale bar: 22.36% average APR; today's prime 7.25% as the white bottom part, the rest in blue",
+      "explain": {
+        "understand": "most of a card's rate is not the Fed-linked part",
+        "objects": "one to-scale bar, prime segment, rest segment",
+        "change": "bar grows to 22.36; the prime segment is marked; the rest turns blue",
+        "cause": "Fed G.19 (Dec 7, 2026): credit card plans, accounts assessed interest, 22.36% in Q3 2026; prime 7.25% (Wells Fargo, Dec 10); 7.25/22.36 = 32%",
+        "text": [
+          "The *bigger* number",
+          "AVG CARD APR 22.36%",
+          "accounts charged interest · Q3 2026 · Fed G.19",
+          "PRIME TODAY 7.25%",
+          "THE REST",
+          "TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The rest is the bank's margin. The Fed moves a quarter point. Your bank sets most of the rate. Follow for one bonus braincell per scroll.",
+      "caption": "The rest is the bank's margin.|The Fed moves|a quarter point.|Your bank sets|most of the rate.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.06,
+      "subject": "wide shot of the whole journey; the margin block on the card stack pulses",
+      "explain": {
+        "understand": "the repeatable insight: the Fed nudges your card rate; the bank's margin is most of it",
+        "objects": "Fed, bank, card, APR stack, path",
+        "change": "camera pulls back over the whole journey; MARGIN label on the blue block",
+        "cause": "CFPB: issuers set the APR margin; Fed G.19 + prime arithmetic",
+        "text": [
+          "The rest: *the bank's margin*",
+          "Your bank sets *most of the rate*",
+          "MARGIN",
+          "AS OF DEC 11, 2026",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}
