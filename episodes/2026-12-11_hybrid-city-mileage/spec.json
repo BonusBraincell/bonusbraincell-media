@@ -44,7 +44,7 @@
       "BB-20261208-029 How do planes actually fly? (built lane, SYSTEM_CUTAWAY on a vehicle, but lift; this one is braking energy and fuel economy)",
       "BB-20261210-031 Why do gas prices rise fast but fall slowly? (gas money, but pump pricing; this one is how a car uses less gas)"
     ],
-    "render_review_status": "qa_passed"
+    "render_review_status": "published"
   },
   "scenes": [
     {

@@ -36,6 +36,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-08 | How does a tiny snail spread across an island? | https://www.instagram.com/reel/DgsaGEus2rH/ | https://www.tiktok.com/@bonusbraincell/video/7716967114707422478 | https://www.youtube.com/watch?v=FdHPG7iQ47Q |
 | 2026-12-08 | How do planes actually fly? | https://www.instagram.com/reel/DgtOoK3Al_I/ | https://www.tiktok.com/@bonusbraincell/video/7717085428104416542 | https://www.youtube.com/watch?v=7nDIbJ24CLY |
 | 2026-12-09 | How do rockets work in space? | https://www.instagram.com/reel/Dgvo-wfhuLn/ | https://www.tiktok.com/@bonusbraincell/video/7717432965332045070 | https://www.youtube.com/watch?v=DTaNBSHFqmA |
+| 2026-12-11 | Why do hybrids get better mileage in city traffic? | https://www.instagram.com/reel/Dg06JZDB3SO/ | https://www.tiktok.com/@bonusbraincell/video/7718192273309240589 | https://www.youtube.com/watch?v=trWJfHfRV48 |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
