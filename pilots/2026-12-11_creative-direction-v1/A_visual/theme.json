@@ -1,0 +1,79 @@
+{
+  "id": "A_premium_3d_editorial+pump_amber",
+  "style": "A_premium_3d_editorial",
+  "palette_id": "pump_amber",
+  "mode": "light",
+  "palette": {
+    "bg_top": "#F9F2E4",
+    "bg_bottom": "#E0DACC",
+    "glow": "#FFFBEC",
+    "surface": "#DEDBCD",
+    "surface2": "#AFAEA1",
+    "secondary_dark": "#24403A",
+    "secondary": "#44615A",
+    "secondary_light": "#96A4A0",
+    "deep": "#112622",
+    "floor": "#FBF4E5",
+    "ink": "#0D1916",
+    "glass": "#C3C9C5",
+    "panel": "#0D1916",
+    "muted": "#757971",
+    "accent": "#E2861F",
+    "accent_text": "#C16600",
+    "hot": "#DC6237",
+    "alert": "#C8372D",
+    "good": "#2F8A5B"
+  },
+  "linear_colors": true,
+  "lighting": {
+    "mode": "STUDIO",
+    "shadow": 0.28,
+    "cavity": false,
+    "specular": true,
+    "outline": false,
+    "light_direction": [
+      0.55,
+      -0.45,
+      0.75
+    ],
+    "dof": true,
+    "fstop": 5.6,
+    "exposure": 0.66,
+    "studio_light": "paint.sl",
+    "outline_color": "#0D1916"
+  },
+  "backdrop": {
+    "kind": "radial",
+    "glow_strength": 0.55,
+    "glow_size": 1.15,
+    "vignette": 0.12
+  },
+  "type": {
+    "title_align": "center",
+    "title_shadow": false,
+    "label_style": "plain",
+    "caption_style": "card",
+    "title_scale": 0.95,
+    "label_fill": "#DEDBCD",
+    "label_ink": "#0D1916",
+    "leader_color": "#0D1916",
+    "caption_fill": "#0D1916",
+    "caption_ink": "#DEDBCD",
+    "number_stroke": "#F9F2E4",
+    "handle_color": "#0D1916",
+    "tag_ink": "#0D1916",
+    "label_stroke": "#F9F2E4"
+  },
+  "grade": {
+    "grain": 0.008,
+    "contrast": 1.03
+  },
+  "checks": {
+    "ink_on_bg": 14.45,
+    "accent_on_bg": 2.2,
+    "bg_chroma": 0.02,
+    "accent_chroma": 0.153,
+    "ok": true,
+    "notes": []
+  }
+}

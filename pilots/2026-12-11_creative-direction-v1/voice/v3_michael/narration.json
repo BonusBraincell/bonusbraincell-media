@@ -1,0 +1,135 @@
+{
+  "engine": "kokoro-v1.0",
+  "voice": "am_michael",
+  "lines": [
+    "You've probably noticed this at the pump. When oil spikes, gas jumps within days, but when oil falls, it takes its time coming back down.",
+    "Economists even have a name for it, rockets and feathers, and studies going back to 1997 keep finding it.",
+    "A barrel holds 42 gallons, so every dollar crude moves works out to about 2.4 cents a gallon.",
+    "When oil jumps, the station's costs jump with it and squeeze its margin, the few cents it keeps on each gallon. Research finds stations raise prices fast to protect that margin.",
+    "On the way down, it flips. Costs fall first, the price drifts down behind them, and that margin actually gets fatter.",
+    "And part of the reason is us. When prices are falling, drivers don't shop around as much, so stations feel less pressure to cut.",
+    "So after a spike, you keep paying more for a while, even once crude has dropped. Rockets up, feathers down. Follow for one bonus braincell per scroll."
+  ],
+  "spoken": [
+    "You've probably noticed this at the pump. When oil spikes, gas jumps within days, but when oil falls, it takes its time coming back down.",
+    "Economists even have a name for it, rockets and feathers, and studies going back to nineteen ninety-seven keep finding it.",
+    "A barrel holds forty-two gallons, so every dollar crude moves works out to about two point four cents a gallon.",
+    "When oil jumps, the station's costs jump with it and squeeze its margin, the few cents it keeps on each gallon. Research finds stations raise prices fast to protect that margin.",
+    "On the way down, it flips. Costs fall first, the price drifts down behind them, and that margin actually gets fatter.",
+    "And part of the reason is us. When prices are falling, drivers don't shop around as much, so stations feel less pressure to cut.",
+    "So after a spike, you keep paying more for a while, even once crude has dropped. Rockets up, feathers down. Follow for one bonus braincell per scroll."
+  ],
+  "normalized_changes": [
+    [],
+    [
+      [
+        "1997",
+        "nineteen ninety-seven",
+        "year"
+      ]
+    ],
+    [
+      [
+        "42",
+        "forty-two",
+        "number"
+      ],
+      [
+        "2.4",
+        "two point four",
+        "number"
+      ]
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "unspeakable_leftovers": [],
+  "passages": [
+    {
+      "scenes": [
+        0
+      ],
+      "beat": "opening",
+      "speed": 1.0,
+      "seconds": 9.19,
+      "words": 25,
+      "wpm": 163.1
+    },
+    {
+      "scenes": [
+        1
+      ],
+      "beat": "context",
+      "speed": 1.0,
+      "seconds": 7.53,
+      "words": 20,
+      "wpm": 159.3
+    },
+    {
+      "scenes": [
+        2
+      ],
+      "beat": "explanation",
+      "speed": 0.95,
+      "seconds": 7.81,
+      "words": 20,
+      "wpm": 153.7
+    },
+    {
+      "scenes": [
+        3
+      ],
+      "beat": "explanation",
+      "speed": 0.95,
+      "seconds": 12.33,
+      "words": 31,
+      "wpm": 150.8
+    },
+    {
+      "scenes": [
+        4
+      ],
+      "beat": "explanation",
+      "speed": 0.95,
+      "seconds": 8.28,
+      "words": 21,
+      "wpm": 152.2
+    },
+    {
+      "scenes": [
+        5
+      ],
+      "beat": "reveal",
+      "speed": 0.96,
+      "seconds": 8.66,
+      "words": 24,
+      "wpm": 166.3
+    },
+    {
+      "scenes": [
+        6
+      ],
+      "beat": "conclusion",
+      "speed": 0.97,
+      "seconds": 10.33,
+      "words": 27,
+      "wpm": 156.9
+    }
+  ],
+  "durations": [
+    9.535,
+    7.871,
+    8.108,
+    12.631,
+    8.797,
+    9.101,
+    10.775
+  ],
+  "lead": 0.12,
+  "total_s": 66.94,
+  "words": 168,
+  "wpm_speech": 157.2,
+  "wpm_overall": 150.6
+}

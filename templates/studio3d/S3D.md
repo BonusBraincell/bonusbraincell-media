@@ -10,6 +10,17 @@ Rob, 2026-12-08: "it shouldn't always be vox, but when the topic is applicable a
 | Business, law or money with no map (mergers, ownership, rules) | **3D studio** by default (objects as metaphors: company blocks, stacks, valves, scales); Vox desk only if the story really is a paper trail |
 | A topic that has both (submarine hiding in the ocean = 3D sub + Vox ocean map) | Pick the look of the **central sequence**; one look per episode |
 
+## Art direction v1 (2026-12-11, pilot): every episode gets its own look
+The navy + yellow studio below is now ONE style (`H_classic_navy`), not the default. Before building, run
+`templates/creative/art_direction.py brief` (see `templates/creative/CREATIVE.md`); put `"theme": "theme.json"`
+in the spec and call `S.use_spec(SPEC, SPEC_PATH)` right after loading the spec (planes.py does). The theme
+remaps the named colors (`white`, `metal`, `navy`, `blue`, `sky`, `yellow`, `ground`, `dark`...) to the
+episode's palette roles, and sets lighting (studio light / matcap / outline / depth of field / exposure),
+backdrop (radial, paper, grid, dots, sky), grade + grain, and title/label/caption treatments. Keep using the
+color NAMES in episode code so a theme can re-skin it; use hexes only for truly fixed colors. Follow the
+brief's opening composition, staging and camera language. Rules 3, 6 and 7 below read "accent" for yellow.
+With no theme, output is pixel-identical to v1.
+
 ## The look (rules)
 1. **Engine:** Blender Workbench via `bpy` (pip). EEVEE and Cycles are far too slow on the 2-CPU workspace (EEVEE ~12 s/frame, Cycles ~25 s/frame); Workbench is ~1 s/frame at 720x1280, upscaled to 1080x1920. Studio light, soft shadows, cavity edges, dark object outlines, transparent film over a navy studio gradient (`backdrop()`).
 2. **Models:** built from primitives in code (`box`, `cyl`, `cone`, `sphere`, `torus`, `extrude_profile`, `naca4`, `arrow`, `tube`). Simple, clean, toy-model proportions; no imported meshes, no image model, no stock. Recognizable silhouette first, detail second.

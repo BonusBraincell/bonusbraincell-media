@@ -1,0 +1,151 @@
+{
+  "post_id": "TEST-031",
+  "date": "2026-12-11",
+  "title": "Why do gas prices rise fast but fall slowly?",
+  "category": "money",
+  "tags": "energy,oil,consumer,economics",
+  "style": "A_premium_3d_editorial",
+  "palette_id": "pump_amber",
+  "opening_composition": "macro_detail_pullback",
+  "staging": "chart_as_object",
+  "camera_moves": [
+    "lateral_track",
+    "dive_through",
+    "orbit"
+  ],
+  "transitions": [
+    "dissolve_texture",
+    "camera_pass_through"
+  ],
+  "why": "Everyday money topic built around a chart and a price stack: a light premium-editorial look (cream sweep, matte objects, one amber ink, shallow focus) reads as finance journalism and breaks the navy studio streak (last 4 uploads 0.77-0.95 similar).",
+  "why_override": null,
+  "narrative_opening": "familiar_everyday_experience",
+  "visual_metaphors": [
+    "rocket up / feather down",
+    "price as a stacked column with a margin cap",
+    "barrel to gallon pour"
+  ],
+  "candidates": {
+    "styles": {
+      "A_premium_3d_editorial": 6.0,
+      "D_editorial_infographic": 4.0,
+      "B_cinematic_science": 0.0,
+      "C_architectural_isometric": 0.0
+    },
+    "palettes": {
+      "pump_amber": 8.617923811879892,
+      "forest_ledger": 2.5683712325073875,
+      "lavender_cream": 0.9352367311778205,
+      "clinic_coral": -1.03236914537727
+    }
+  },
+  "diversity": {
+    "rows": [
+      {
+        "post_id": "BB-20261204-023",
+        "title": "How did fish get into a pond no river reaches?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261205-024",
+        "title": "Why does Greenland look as big as Africa?",
+        "similarity": 0.252,
+        "shared": [
+          "staging"
+        ]
+      },
+      {
+        "post_id": "BB-20261206-025",
+        "title": "Why don't you see cashew fruit in stores?",
+        "similarity": 0.128,
+        "shared": [
+          "opening"
+        ]
+      },
+      {
+        "post_id": "BB-20261207-026",
+        "title": "Why does your phone battery die in the cold?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261207-027",
+        "title": "How do armored-truck companies make money?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261208-028",
+        "title": "How does a tiny snail spread across an island?",
+        "similarity": 0.252,
+        "shared": [
+          "staging"
+        ]
+      },
+      {
+        "post_id": "BB-20261208-029",
+        "title": "How do planes actually fly?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261209-030",
+        "title": "How do rockets work in space?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261210-031",
+        "title": "Why do gas prices rise fast but fall slowly?",
+        "similarity": 0.028,
+        "shared": []
+      },
+      {
+        "post_id": "BB-20261210-032",
+        "title": "Why did the Tesla-SpaceX merger talks fall apart?",
+        "similarity": 0.028,
+        "shared": []
+      }
+    ],
+    "max_last3": 0.028,
+    "mean_last10": 0.083,
+    "flags": [],
+    "pass": true
+  },
+  "history_entry": {
+    "post_id": "TEST-031",
+    "date": "2026-12-11",
+    "title": "Why do gas prices rise fast but fall slowly?",
+    "category": "money",
+    "style": "A_premium_3d_editorial",
+    "palette_id": "pump_amber",
+    "palette": {
+      "dominant": "#F1EADC",
+      "supporting": "#24403A",
+      "accent": "#E2861F"
+    },
+    "background": "radial-light",
+    "lighting": "STUDIO+dof",
+    "materials": "matte ceramic, brushed metal, frosted acrylic; one glossy accent object",
+    "opening_composition": "macro_detail_pullback",
+    "staging": "chart_as_object",
+    "camera_moves": [
+      "lateral_track",
+      "dive_through",
+      "orbit"
+    ],
+    "transitions": [
+      "dissolve_texture",
+      "camera_pass_through"
+    ],
+    "typography": "Inter/center/card/plain",
+    "visual_metaphors": [
+      "rocket up / feather down",
+      "price as a stacked column with a margin cap",
+      "barrel to gallon pour"
+    ],
+    "narrative_opening": "familiar_everyday_experience",
+    "why_override": null
+  }
+}

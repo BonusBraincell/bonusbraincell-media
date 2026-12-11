@@ -1,0 +1,13 @@
+# pilot render scratch
+pilots/**/out/frames/
+pilots/**/out/stills_raw/
+pilots/**/out/*.f32
+pilots/**/out/part*.mp4
+pilots/**/out/silent.mp4
+pilots/**/out/premix.wav
+pilots/**/out/vo_*.wav
+pilots/**/out/video.mp4
+pilots/**/out/still_*.jpg
+pilots/**/out/l.txt
+pilots/**/out/narration.wav
+pilots/**/render.log

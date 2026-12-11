@@ -1,0 +1,180 @@
+{
+  "_doc": "Art direction library v1 (2026-12-11). Each style is a STARTING POINT, not a template: a render preset for the studio3d kit (lighting, backdrop, type, grade) plus direction for the episode author (composition, camera, motion, transitions, metaphors). art_direction.py merges a style with a palette into theme.json and writes creative-brief.md. Combine styles by naming a base style and overriding sections in the brief. Add new styles here; keep ids stable because history.jsonl stores them.",
+  "styles": {
+    "A_premium_3d_editorial": {
+      "name": "Premium 3D Editorial",
+      "fits": ["economics", "business", "money", "everyday_objects", "abstract", "markets", "consumer"],
+      "engine": "studio3d",
+      "mode": ["light", "dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "shadow": 0.28, "cavity": false, "specular": true, "outline": false, "light_direction": [0.55, -0.45, 0.75], "dof": true, "fstop": 5.6, "exposure": 0.35},
+        "backdrop": {"kind": "radial", "glow_strength": 0.55, "glow_size": 1.15, "vignette": 0.12},
+        "type": {"title_align": "center", "title_shadow": false, "label_style": "plain", "caption_style": "shadow", "title_scale": 0.95},
+        "grade": {"grain": 0.008, "contrast": 1.03}
+      },
+      "direction": {
+        "composition": ["hero object off-center on a third with generous negative space", "two objects in conversation, scale contrast", "overhead still life arranged on a seamless sweep", "macro close-up that pulls back to reveal the whole"],
+        "camera": ["slow dolly-in on the hero", "orbit 20-40 degrees around the object", "rack focus from foreground to the mechanism", "top-down to three-quarter tilt"],
+        "motion": ["object transformations (one object becomes the next)", "exploded view that reassembles", "stacking and unstacking value as physical blocks"],
+        "transitions": ["match cut on shape", "object-to-object morph", "camera passes through an object"],
+        "materials": "matte ceramic, brushed metal, frosted acrylic; one glossy accent object",
+        "avoid": ["every scene as one centered object on a plain floor", "outlines on everything (reads as toy)"]
+      }
+    },
+    "B_cinematic_science": {
+      "name": "Cinematic Scientific Visualization",
+      "fits": ["space", "physics", "biology", "chemistry", "medicine", "energy_physics", "nuclear", "weather"],
+      "engine": "studio3d",
+      "mode": ["dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "shadow": 0.5, "cavity": true, "specular": true, "outline": false, "light_direction": [-0.6, 0.3, 0.55], "dof": true, "fstop": 1.8, "exposure": 0.0},
+        "backdrop": {"kind": "sky", "stars": 220, "glow_strength": 0.7, "glow_size": 0.9, "vignette": 0.45, "glow_y": 0.5},
+        "type": {"title_align": "left", "title_y": 250, "title_shadow": true, "label_style": "plain", "caption_style": "shadow", "kicker_font": "Mono"},
+        "grade": {"grain": 0.03, "contrast": 1.08}
+      },
+      "direction": {
+        "composition": ["tiny subject against a vast dark field (scale)", "cross-section filling the frame edge to edge", "subject lit from one side, the rest falling into shadow", "foreground particles drifting past the lens for depth"],
+        "camera": ["slow push through a cutaway", "long lens float with shallow focus", "scale jump: zoom from human scale to micro or macro"],
+        "motion": ["cross-sections opening", "particles and flows obeying the physics", "glow pulses only where energy is"],
+        "transitions": ["dive into the object", "fade through black", "light flare wipe"],
+        "materials": "translucent glass, glowing cores, dark metal; accent only on what emits or moves",
+        "avoid": ["flat studio floor", "bright even lighting"]
+      }
+    },
+    "C_architectural_isometric": {
+      "name": "Architectural and Isometric Visualization",
+      "fits": ["transportation", "engineering", "infrastructure", "urban_planning", "logistics", "buildings", "manufacturing"],
+      "engine": "studio3d",
+      "mode": ["light", "dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "shadow": 0.55, "cavity": true, "specular": false, "outline": true, "outline_color": "#20252B", "light_direction": [0.35, -0.6, 0.72], "dof": false, "exposure": 0.45},
+        "backdrop": {"kind": "grid", "grid_step": 54, "line_alpha": 0.05, "glow_strength": 0.3, "vignette": 0.1},
+        "type": {"title_align": "left", "title_shadow": false, "label_style": "outline", "caption_style": "bar", "kicker_font": "Mono"},
+        "grade": {"grain": 0.0, "contrast": 1.0}
+      },
+      "direction": {
+        "composition": ["isometric diorama seen from a 30-35 degree high angle (orthographic feel: long lens)", "exploded stack of layers floating apart", "cutaway block of a building or machine with one wall removed"],
+        "camera": ["long-lens slow pan across a miniature world", "crane up from street level to the whole system", "lock-off while parts animate"],
+        "motion": ["things travel along routes and conveyors", "layers lift apart then settle", "counters and flows run through infrastructure"],
+        "transitions": ["the diorama slides out and the next slides in", "zoom out reveals the previous scene was one block of a bigger map"],
+        "materials": "concrete, painted steel, asphalt, glass; consistent scale",
+        "avoid": ["perspective distortion (keep lens 70-120 mm)", "random object scale"]
+      }
+    },
+    "D_editorial_infographic": {
+      "name": "Modern Editorial Infographic",
+      "fits": ["statistics", "finance", "money", "markets", "politics_economics", "historical_comparison", "news", "rules", "economics"],
+      "engine": "studio3d",
+      "mode": ["light"],
+      "render": {
+        "lighting": {"mode": "MATCAP", "matcap": "clay_studio.exr", "shadow": 0.25, "cavity": true, "specular": false, "outline": true, "outline_color": "#2B2620", "light_direction": [-0.5, -0.4, 0.8], "dof": false, "exposure": 0.55},
+        "backdrop": {"kind": "paper", "glow_strength": 0.45, "vignette": 0.12},
+        "type": {"title_align": "left", "title_shadow": false, "label_style": "outline", "caption_style": "card", "number_font": "Anton", "title_scale": 1.0},
+        "grade": {"grain": 0.02}
+      },
+      "direction": {
+        "composition": ["magazine layout: big headline block, object in the lower two thirds", "chart as a physical object (bars as blocks, lines as rails)", "split page: two columns compared side by side"],
+        "camera": ["mostly locked-off with small pushes on each reveal", "slide sideways along a chart", "top-down on a desk of numbers"],
+        "motion": ["animated charts that build in sync with the sentence", "counters ticking", "highlighter sweeps over the key number"],
+        "transitions": ["page turn / slide", "the chart line becomes the next object's edge"],
+        "materials": "paper, clay, printed card, brass; one accent ink",
+        "avoid": ["dark studio voids", "more than one accent color"]
+      }
+    },
+    "E_historical_documentary": {
+      "name": "Historical Documentary",
+      "fits": ["history", "inventions", "business_history", "culture", "origin_stories", "geography_history"],
+      "engine": "studio3d",
+      "mode": ["light", "dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "studio_light": "paint.sl", "shadow": 0.4, "cavity": true, "specular": false, "outline": false, "light_direction": [-0.7, -0.2, 0.65], "dof": true, "fstop": 2.8, "exposure": 0.3},
+        "backdrop": {"kind": "paper", "glow_strength": 0.35, "vignette": 0.38},
+        "type": {"title_align": "left", "title_font": "Serif", "title_shadow": false, "label_style": "outline", "label_font": "Serif", "label_case": "title", "caption_style": "bar", "number_font": "Serif", "kicker_font": "Typewriter"},
+        "grade": {"grain": 0.045, "contrast": 0.96, "lift": 0.04, "tint": "#B08A5A", "amount": 0.18}
+      },
+      "direction": {
+        "composition": ["artifacts on a desk lit by one warm window light", "reconstructed period scene as a miniature", "map or ledger as the floor the objects stand on"],
+        "camera": ["slow parallax drift across layered cutouts", "push in on a dated document", "top-down over an animated map"],
+        "motion": ["timelines that draw like ink", "objects age or swap to their modern versions", "parallax layers"],
+        "transitions": ["dissolve through paper texture", "date stamp wipe"],
+        "materials": "paper, wood, brass, aged steel; period-appropriate colors",
+        "avoid": ["neon accents", "glossy plastic"]
+      }
+    },
+    "F_tactile_organic": {
+      "name": "Tactile and Organic",
+      "fits": ["food", "agriculture", "nature", "geography", "human_behavior", "animals", "home"],
+      "engine": "studio3d",
+      "mode": ["light"],
+      "render": {
+        "lighting": {"mode": "MATCAP", "matcap": "clay_warm.exr", "shadow": 0.45, "cavity": true, "specular": false, "outline": false, "light_direction": [0.6, -0.3, 0.7], "dof": true, "fstop": 2.4, "exposure": 0.5},
+        "backdrop": {"kind": "radial", "glow_strength": 0.6, "glow_size": 1.3, "vignette": 0.22},
+        "type": {"title_align": "center", "title_shadow": false, "label_style": "plain", "caption_style": "card", "kicker_font": "SerifItalic"},
+        "grade": {"grain": 0.02, "tint": "#C79A6B", "amount": 0.08}
+      },
+      "direction": {
+        "composition": ["close-up with shallow focus, the subject filling half the frame", "a hand-made tabletop world", "growth or flow seen from ground level"],
+        "camera": ["macro slide", "slow tilt up from soil to sky", "handheld-feel drift (small noise on the target)"],
+        "motion": ["organic growth, squash and settle", "things pour, fall, roll with weight", "seasons or time-lapse changes"],
+        "transitions": ["seed-to-plant style transformations", "wipe by a foreground leaf or object"],
+        "materials": "clay, wood, linen, soil, wax; soft rounded shapes",
+        "avoid": ["hard technical outlines", "cold blues"]
+      }
+    },
+    "G_futuristic_technical": {
+      "name": "Futuristic Technical Visualization",
+      "fits": ["ai", "computing", "robotics", "emerging_tech", "internet", "electronics", "crypto_tech", "batteries"],
+      "engine": "studio3d",
+      "mode": ["dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "shadow": 0.35, "cavity": true, "specular": true, "outline": true, "outline_color": "#05070B", "light_direction": [0.2, -0.5, 0.85], "dof": true, "fstop": 3.2, "exposure": 0.1},
+        "backdrop": {"kind": "grid", "grid_step": 48, "line_alpha": 0.07, "glow_strength": 0.5, "glow_size": 1.0, "vignette": 0.35},
+        "type": {"title_align": "left", "title_shadow": false, "label_style": "outline", "label_fill": "#0B0E14", "label_ink": "#E8ECF4", "caption_style": "bar", "kicker_font": "Mono"},
+        "grade": {"grain": 0.012, "contrast": 1.06}
+      },
+      "direction": {
+        "composition": ["transparent layered stack (hardware or software layers)", "circuit-like paths across a dark plane", "single luminous component in a precise grid"],
+        "camera": ["precise linear moves, no wobble", "top-down to low-angle reveal", "track along a data path"],
+        "motion": ["data packets travelling on paths", "layers sliding apart", "precise snaps and locks"],
+        "transitions": ["scan-line wipe", "zoom into a component that becomes the next scene"],
+        "materials": "glass, anodized metal, carbon; emissive accent lines",
+        "avoid": ["organic wobble", "warm paper textures"]
+      }
+    },
+    "H_classic_navy": {
+      "name": "Classic Bonus Braincell (navy + yellow)",
+      "fits": ["general", "any"],
+      "engine": "studio3d",
+      "mode": ["dark"],
+      "render": {
+        "lighting": {"mode": "STUDIO", "shadow": 0.35, "cavity": true, "specular": true, "outline": true, "outline_color": "#05101F"},
+        "backdrop": {"kind": "radial", "glow_strength": 0.6},
+        "type": {"title_align": "center", "label_style": "pill", "caption_style": "pill"},
+        "grade": {}
+      },
+      "direction": {
+        "composition": ["the v1 studio look; use when the topic is general education and recent uploads are not navy"],
+        "camera": ["one move per sentence"],
+        "motion": ["mechanism visible"],
+        "transitions": ["hard cuts between stages"],
+        "materials": "white, metal, navy; yellow for the thing to track",
+        "avoid": ["using it twice in 10 uploads"]
+      }
+    },
+    "V_vox_map": {
+      "name": "Vox paper map (templates/vox)",
+      "fits": ["geography", "routes", "borders", "shipping", "migration", "map_distortion", "territory"],
+      "engine": "vox",
+      "mode": ["light"],
+      "render": {},
+      "direction": {
+        "composition": ["engraved map with paper cutouts"],
+        "camera": ["map camera moves"],
+        "motion": ["routes drawing, regions moving true-size"],
+        "transitions": ["map pans"],
+        "materials": "paper",
+        "avoid": ["using it when the story is not about places"]
+      }
+    }
+  }
+}

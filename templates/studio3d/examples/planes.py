@@ -27,14 +27,23 @@ if "--part" in sys.argv:
     k = sys.argv.index("--part"); PART = (int(sys.argv[k + 1]), int(sys.argv[k + 2]))
 os.makedirs(OUT, exist_ok=True)
 SPEC = json.load(open(SPEC_PATH))
+S.use_spec(SPEC, SPEC_PATH)                # art direction v1 (2026-12-11): theme.json from creative-brief, if the spec names one
 import render_episode as RE
 VOICE = RE.narrator_for(SPEC)[0]          # approved-roster rotation (templates/voices.json); never hardcode
-COVER_HOLD, LEAD, TAIL = 0.6, 0.15, 0.45
+V3 = SPEC.get("narration_engine") == "v3"  # narration v3 (2026-12-11): passage synthesis, normalization, measured phrase cues
+COVER_HOLD, LEAD, TAIL = (0.6, 0.0, 0.0) if V3 else (0.6, 0.15, 0.45)
 SPEED_K = 1.0
 HOLD = {}                                 # extra beats after a scene's narration, e.g. {5: 0.6}
 
 # ---------------------------------------------------------------- narration + timing (same as Vox kit)
+sys.path.insert(0, os.path.join(TPL, "narration"))
+import narrate as NV3
+NMETA = None
 def narrate():
+    global NMETA
+    if V3:
+        NMETA = NV3.narrate(SPEC, OUT, VOICE)
+        return NMETA["durations"]
     info = []; kk = None
     for i, sc in enumerate(SPEC["scenes"]):
         p = os.path.join(OUT, f"vo_{i}.wav")
@@ -57,11 +66,16 @@ NF = int(round(TOTAL * FPS))
 PH = []
 for i, sc in enumerate(SPEC["scenes"]):
     parts = [p.strip() for p in sc["caption"].split("|")]
+    if V3 and NMETA and len(NMETA["chunk_times"][i]) == len(parts):
+        PH.append(list(zip(NMETA["chunk_times"][i], parts))); continue
     wts = [len(p) + 6 for p in parts]; tot = sum(wts); t = LEAD; out = []
     for p, w_ in zip(parts, wts):
         out.append((t, p)); t += VO[i] * w_ / tot
     PH.append(out)
 def cue(i, k):
+    """Phrase onset inside scene i: k = chunk index, or a word/phrase from the caption (preferred: survives rewrites)."""
+    if isinstance(k, str):
+        k = next((j for j, (_, p) in enumerate(PH[i]) if k.lower() in p.lower()), 0)
     return PH[i][min(k, len(PH[i]) - 1)][0]
 def G(i, k=None, dt=0.0):
     """Global frame number of scene i start, or of its phrase k."""
@@ -394,17 +408,25 @@ for i in range(len(VO)):
 cues = [{"t": START[i], "sound": "whoosh", "gain_db": -7} for i in (1, 5)]
 cues += [{"t": START[1] + cue(1, 3), "sound": "stamp", "gain_db": -4}, {"t": START[3] + cue(3, 1), "sound": "swoosh_up", "gain_db": -5},
          {"t": START[3] + cue(3, 2), "sound": "thump", "gain_db": -5}, {"t": START[5] + cue(5, 3), "sound": "stamp", "gain_db": -4}]
-fx = SFX.build_track(cues, TOTAL + 1); mix[: len(fx)] += fx[: n]
-mus = SPEC.get("music")
+fx = SFX.build_track(cues, TOTAL + 1)
+mus = SPEC.get("music"); bed = None
 if mus:
-    bed = SFX.music_bed(TOTAL + 1, seed=7, peak_db=mus.get("peak_db", -30), bpm=mus.get("bpm", 92), mood=mus.get("mood", "curious"))
-    mix[: len(bed)] += bed[: n]
-mix += RE.room_tone(n, SR, -50, 5)
-mix = np.clip(mix / max(1.0, np.max(np.abs(mix)) / 0.89), -1, 1)
-mix[: int(TOTAL * SR)].astype(np.float32).tofile(os.path.join(OUT, "mix.f32"))
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(OUT, "silent.mp4"), "-f", "f32le", "-ar", str(SR), "-ac", "1",
-                "-i", os.path.join(OUT, "mix.f32"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
-                os.path.join(OUT, "video.mp4")], check=True)
+    bed = SFX.music_bed(TOTAL + 1, seed=7, peak_db=mus.get("peak_db", -30) + (4 if V3 else 0), bpm=mus.get("bpm", 92), mood=mus.get("mood", "curious"))
+if V3:   # audio post v1: voice chain + music ducking + two-pass loudnorm
+    import audio_post as AP
+    L_ = int(TOTAL * SR)
+    AUDIO_QA = AP.master(mix[:L_], (bed[:L_] if bed is not None else None), fx[:L_], SR, os.path.join(OUT, "silent.mp4"),
+                         os.path.join(OUT, "video.mp4"), room=RE.room_tone(L_, SR, -50, 5), workdir=OUT)
+else:
+    mix[: len(fx)] += fx[: n]
+    if bed is not None:
+        mix[: len(bed)] += bed[: n]
+    mix += RE.room_tone(n, SR, -50, 5)
+    mix = np.clip(mix / max(1.0, np.max(np.abs(mix)) / 0.89), -1, 1)
+    mix[: int(TOTAL * SR)].astype(np.float32).tofile(os.path.join(OUT, "mix.f32"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(OUT, "silent.mp4"), "-f", "f32le", "-ar", str(SR), "-ac", "1",
+                    "-i", os.path.join(OUT, "mix.f32"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+                    os.path.join(OUT, "video.mp4")], check=True)
 def ts(x):
     h, r = divmod(x, 3600); m, s = divmod(r, 60); return f"{int(h):02d}:{int(m):02d}:{s:06.3f}".replace(".", ",")
 rows = []
@@ -420,5 +442,9 @@ lo, hi = SPEC.get("duration_range", [30, 55])
 qa = {"workflow": "studio3d", "kit": "templates/studio3d v1", "duration_s": round(TOTAL, 2), "duration_range": [lo, hi],
       "duration_ok": lo <= TOTAL <= hi, "size": [W, H], "fps": FPS, "first_frame": "cover", "narrator": VOICE,
       "audio": st if isinstance(st, dict) else {}, "scenes": len(SPEC["scenes"]), "pass_": lo <= TOTAL <= hi}
+if V3:
+    qa["narration"] = {k: NMETA[k] for k in ("engine", "wpm_speech", "wpm_overall", "passages", "unspeakable_leftovers")}
+    qa["mastering"] = AUDIO_QA
+    qa["pass_"] = qa["pass_"] and not NMETA["unspeakable_leftovers"] and AUDIO_QA["voice_minus_bed_1to4k_db"] >= 12
 json.dump(qa, open(os.path.join(OUT, "qa-report.json"), "w"), indent=2, default=str)
 print("done", round(TOTAL, 2), "pass" if qa["pass_"] else "FAIL duration")

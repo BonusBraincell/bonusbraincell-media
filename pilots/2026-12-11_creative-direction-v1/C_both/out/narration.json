@@ -1,0 +1,174 @@
+{
+  "engine": "kokoro-v1.0",
+  "voice": "am_michael",
+  "lines": [
+    "You've probably noticed this at the pump. When oil spikes, gas jumps within days, but when oil falls, it takes its time coming back down.",
+    "Economists even have a name for it, rockets and feathers, and studies since 1997 keep finding it.",
+    "A barrel holds 42 gallons, so each dollar on crude works out to about 2.4 cents a gallon.",
+    "When oil jumps, the station's costs jump too and squeeze its margin, the few cents it keeps per gallon. Research finds stations raise prices fast to protect it.",
+    "On the way down, it flips. Costs fall first, the price drifts down behind them, and that margin gets fatter.",
+    "And part of the reason is us. When prices are falling, drivers shop around less, so there's less pressure to cut.",
+    "So after a spike, you keep paying more even once crude has dropped. Rockets up, feathers down. Follow for one bonus braincell per scroll."
+  ],
+  "spoken": [
+    "You've probably noticed this at the pump. When oil spikes, gas jumps within days, but when oil falls, it takes its time coming back down.",
+    "Economists even have a name for it, rockets and feathers, and studies since nineteen ninety-seven keep finding it.",
+    "A barrel holds forty-two gallons, so each dollar on crude works out to about two point four cents a gallon.",
+    "When oil jumps, the station's costs jump too and squeeze its margin, the few cents it keeps per gallon. Research finds stations raise prices fast to protect it.",
+    "On the way down, it flips. Costs fall first, the price drifts down behind them, and that margin gets fatter.",
+    "And part of the reason is us. When prices are falling, drivers shop around less, so there's less pressure to cut.",
+    "So after a spike, you keep paying more even once crude has dropped. Rockets up, feathers down. Follow for one bonus braincell per scroll."
+  ],
+  "normalized_changes": [
+    [],
+    [
+      [
+        "1997",
+        "nineteen ninety-seven",
+        "year"
+      ]
+    ],
+    [
+      [
+        "42",
+        "forty-two",
+        "number"
+      ],
+      [
+        "2.4",
+        "two point four",
+        "number"
+      ]
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "unspeakable_leftovers": [],
+  "passages": [
+    {
+      "scenes": [
+        0
+      ],
+      "beat": "opening",
+      "speed": 1.0,
+      "seconds": 9.19,
+      "words": 25,
+      "wpm": 163.1
+    },
+    {
+      "scenes": [
+        1
+      ],
+      "beat": "context",
+      "speed": 1.0,
+      "seconds": 7.17,
+      "words": 18,
+      "wpm": 150.7
+    },
+    {
+      "scenes": [
+        2,
+        3
+      ],
+      "beat": "explanation",
+      "speed": 0.95,
+      "seconds": 19.18,
+      "words": 48,
+      "wpm": 150.2
+    },
+    {
+      "scenes": [
+        4
+      ],
+      "beat": "explanation",
+      "speed": 0.95,
+      "seconds": 7.51,
+      "words": 20,
+      "wpm": 159.8
+    },
+    {
+      "scenes": [
+        5
+      ],
+      "beat": "reveal",
+      "speed": 0.96,
+      "seconds": 7.38,
+      "words": 21,
+      "wpm": 170.7
+    },
+    {
+      "scenes": [
+        6
+      ],
+      "beat": "conclusion",
+      "speed": 0.97,
+      "seconds": 9.69,
+      "words": 24,
+      "wpm": 148.7
+    }
+  ],
+  "durations": [
+    9.655,
+    7.508,
+    7.49,
+    11.989,
+    8.029,
+    7.821,
+    10.135
+  ],
+  "lead": 0.12,
+  "chunk_times": [
+    [
+      0.18,
+      2.545,
+      3.95,
+      5.485,
+      7.085
+    ],
+    [
+      0.04,
+      2.225,
+      3.795,
+      6.2
+    ],
+    [
+      0.1,
+      2.4,
+      3.972,
+      5.295
+    ],
+    [
+      0.35,
+      1.6,
+      3.518,
+      5.235,
+      7.625,
+      9.005
+    ],
+    [
+      0.13,
+      2.005,
+      3.086,
+      5.765
+    ],
+    [
+      0.11,
+      1.885,
+      3.65,
+      5.585
+    ],
+    [
+      0.03,
+      1.11,
+      2.895,
+      4.705,
+      6.51
+    ]
+  ],
+  "total_s": 62.63,
+  "words": 156,
+  "wpm_speech": 155.7,
+  "wpm_overall": 149.5
+}

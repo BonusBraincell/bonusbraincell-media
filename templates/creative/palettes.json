@@ -1,0 +1,27 @@
+{
+  "_doc": "Palette library v1 (2026-12-11). Each palette is three authored colors (dominant, supporting, accent) plus a mode; art_direction.derive_roles() expands them into every render role (backdrop, surfaces, floor, ink, panel...) and checks mobile contrast. Illustrative starting points, not mandatory: a brief may author a new palette inline. 'classic_navy' keeps the original brand look available.",
+  "palettes": {
+    "classic_navy":      {"mode": "dark",  "dominant": "#0A1E3E", "supporting": "#3D7BE0", "accent": "#F8D607", "tags": ["general", "any"]},
+    "cobalt_daylight":   {"mode": "light", "dominant": "#E9EEF8", "supporting": "#2448C8", "accent": "#F2C200", "tags": ["general", "any", "education"]},
+    "forest_ledger":     {"mode": "light", "dominant": "#EFE9DA", "supporting": "#1F4B3A", "accent": "#B8893A", "tags": ["economics", "money", "finance", "business", "markets"]},
+    "pump_amber":        {"mode": "light", "dominant": "#F1EADC", "supporting": "#24403A", "accent": "#E2861F", "tags": ["energy", "economics", "money", "consumer", "oil"]},
+    "crude_night":       {"mode": "dark",  "dominant": "#1E1712", "supporting": "#5C6670", "accent": "#F0A830", "tags": ["energy", "oil", "industry"]},
+    "midnight_violet":   {"mode": "dark",  "dominant": "#0B1026", "supporting": "#4B2C83", "accent": "#36E0F0", "tags": ["space", "physics", "astronomy"]},
+    "deep_ocean":        {"mode": "dark",  "dominant": "#06222B", "supporting": "#1E6E7A", "accent": "#7CF3D2", "tags": ["ocean", "biology", "nature", "water"]},
+    "clinic_coral":      {"mode": "light", "dominant": "#F6F3EE", "supporting": "#3E8A86", "accent": "#EF6F5B", "tags": ["medicine", "health", "biology", "body"]},
+    "parchment_burgundy":{"mode": "light", "dominant": "#EADFC8", "supporting": "#6E1F2B", "accent": "#B58B2E", "tags": ["history", "inventions", "business_history", "culture"]},
+    "sepia_archive":     {"mode": "dark",  "dominant": "#2A2018", "supporting": "#8C6A44", "accent": "#E8C27A", "tags": ["history", "inventions", "origin_stories"]},
+    "graphite_safety":   {"mode": "dark",  "dominant": "#1C1F23", "supporting": "#7A838D", "accent": "#FF7A1A", "tags": ["engineering", "manufacturing", "infrastructure", "transportation"]},
+    "concrete_daylight": {"mode": "light", "dominant": "#E7E5E1", "supporting": "#3B4650", "accent": "#F26B1D", "tags": ["engineering", "urban_planning", "logistics", "buildings", "transportation"]},
+    "blueprint":         {"mode": "dark",  "dominant": "#0E2D52", "supporting": "#9EC1E6", "accent": "#FFD23F", "tags": ["engineering", "infrastructure", "aviation"]},
+    "olive_terracotta":  {"mode": "light", "dominant": "#ECE4D3", "supporting": "#55603A", "accent": "#C8643B", "tags": ["nature", "agriculture", "food", "geography"]},
+    "harvest_gold":      {"mode": "light", "dominant": "#F5EBD8", "supporting": "#7A4E2D", "accent": "#E3A62F", "tags": ["food", "agriculture", "home"]},
+    "charcoal_violet":   {"mode": "dark",  "dominant": "#121317", "supporting": "#A4ABB8", "accent": "#8B5CF6", "tags": ["technology", "ai", "computing", "internet", "electronics"]},
+    "signal_mint":       {"mode": "dark",  "dominant": "#0D1514", "supporting": "#3A5550", "accent": "#5BF2A6", "tags": ["technology", "batteries", "electricity", "energy"]},
+    "lavender_cream":    {"mode": "light", "dominant": "#F2EEF4", "supporting": "#6B5B8C", "accent": "#C8647A", "tags": ["psychology", "human_behavior", "consumer"]},
+    "slate_brass":       {"mode": "dark",  "dominant": "#1A2126", "supporting": "#56707F", "accent": "#D4A24C", "tags": ["finance", "markets", "law", "rules", "politics_economics"]},
+    "newsprint_red":     {"mode": "light", "dominant": "#F2F0EA", "supporting": "#222222", "accent": "#D7352B", "tags": ["news", "statistics", "politics_economics", "rules"]},
+    "arctic_teal":       {"mode": "light", "dominant": "#EAF2F3", "supporting": "#1F5662", "accent": "#F09B3E", "tags": ["weather", "geography", "climate", "cold"]},
+    "rocket_dusk":       {"mode": "dark",  "dominant": "#1A1030", "supporting": "#C2416B", "accent": "#FFB547", "tags": ["space", "rockets", "aviation"]}
+  }
+}

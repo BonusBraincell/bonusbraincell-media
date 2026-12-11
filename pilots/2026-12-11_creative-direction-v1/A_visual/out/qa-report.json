@@ -1,0 +1,23 @@
+{
+  "workflow": "studio3d",
+  "kit": "templates/studio3d v1",
+  "duration_s": 49.47,
+  "duration_range": [
+    30,
+    55
+  ],
+  "duration_ok": true,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "first_frame": "cover",
+  "narrator": "am_michael",
+  "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -43.1
+  },
+  "scenes": 7,
+  "pass_": true
+}

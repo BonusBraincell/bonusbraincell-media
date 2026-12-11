@@ -1,0 +1,37 @@
+{
+  "_doc": "Creative + voice settings (2026-12-11). Everything the daily run needs to change without code edits. Status flags stay 'pilot' until Rob approves the A/B listen and look.",
+  "art_direction": {
+    "status": "pilot",
+    "enabled": true,
+    "history_window": 10,
+    "fit_beats_novelty": true,
+    "max_same_style_in_a_row": 2,
+    "classic_navy_max_per_10": 1
+  },
+  "narration": {
+    "status": "pilot",
+    "engine": "kokoro-v1.0",
+    "model": "/home/claude/tts/kokoro.onnx",
+    "voices": "/home/claude/tts/voices.bin",
+    "base_speed": 1.0,
+    "beat_speed": {"opening": 1.0, "context": 1.0, "explanation": 0.95, "reveal": 0.96, "conclusion": 0.97},
+    "passage_max_words": 62,
+    "gap_s": {"default": 0.34, "after_question": 0.42, "before_reveal": 0.52, "before_conclusion": 0.44, "same_beat": 0.30},
+    "first_lead_s": 0.12,
+    "final_tail_s": 0.45,
+    "narrator_policy": "rotation of Rob's four approved voices (templates/voices.json) until Rob picks one house narrator",
+    "providers_considered": {
+      "kokoro": {"cost_per_video_usd": 0, "status": "in use; runs in the cloud workspace"},
+      "vidiq_voiceover": {"cost_per_video": "~26 vidIQ credits (28 per 1,000 characters; ~900 characters per video)", "status": "available through the vidIQ connector; 0 credits until 2026-12-16; plan has 150 credits/month (~5 videos)"},
+      "elevenlabs_api": {"cost_per_video_usd": "~0.05-0.09 (Flash $0.05 / Multilingual-v3 $0.10 per 1,000 characters) + plan", "status": "needs Rob's API key, approval, and api.elevenlabs.io allowed in network settings"},
+      "openai_gpt_4o_mini_tts": {"cost_per_video_usd": "~0.015 (about 1.5 cents per minute)", "status": "needs API key, approval, and api.openai.com allowed in network settings"}
+    }
+  },
+  "audio_post": {
+    "status": "pilot",
+    "loudness_lufs": -14,
+    "true_peak_dbfs": -1.5,
+    "music_peak_db_offset_when_ducked": 4,
+    "min_voice_over_bed_db_1to4k": 12
+  }
+}

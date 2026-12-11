@@ -1,0 +1,188 @@
+{
+  "workflow": "studio3d",
+  "title": "Why do gas prices rise fast but fall slowly?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261210-031",
+  "slot_date": "2026-12-10",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 94,
+    "peak_db": -30
+  },
+  "cover_title": "Why does gas rise fast but fall *slowly?*",
+  "record": {
+    "question": "Why do gas prices shoot up fast when oil jumps, but fall slowly when oil drops?",
+    "audience_reason": "Almost every American adult buys gas and has noticed the pump price climb within days of an oil spike but lag on the way down; 2026's oil spike and slow slide make it a live question. The so-what: after a spike, drivers keep paying more even after crude has fallen. One repeatable insight: stations protect their margin on the way up, and drivers shop around less on the way down.",
+    "editorial_contribution": {
+      "type": "visual model + connection everyday <-> system",
+      "statement": "A 3D model of the pump price as a stacked column (station cost in blue, the station's margin in yellow) beside an oil column: when oil jumps the cost rises under a fixed price and squeezes the yellow margin, so the price top jumps to restore it; when oil falls the cost drops at once while the price top drifts down, so the yellow margin swells. We pair it with the barrel arithmetic (42 gallons, so $1 a barrel is about 2.4 cents a gallon, EIA) and the search explanation from the research (drivers comparing fewer stations when prices fall), all labelled illustrative where qualitative."
+    },
+    "narrative_structure": "comparison_two_worlds",
+    "animation_approach": "TWO_WORLDS",
+    "secondary_approach": "SYSTEM_CUTAWAY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models): a gas-station price sign and pump with a toy rocket shooting up on one side and a feather drifting down on the other; cut to an illustrative chart where a white oil line steps up and back down while a yellow gas line rises right behind it but slopes down slowly; cut to a crude barrel and a gallon jug (42 gallons, $1 = 2.4 cents); cut to the central sequence: an OIL column and a PUMP PRICE column made of blue station cost plus a yellow margin cap; oil jumps, the cost pushes up under the price and squeezes the margin, then the price top jumps; oil drops, cost drops at once, the price top drifts down and the yellow margin swells; cut to three mini stations on a road where three comparing cars shrink to one; back to the sign with rocket up and feather down.",
+    "cover_composition": {
+      "type": "split_two_worlds",
+      "layout": "question top; price sign in the middle splits the frame: rocket shooting up on the left, feather drifting down on the right",
+      "environment": "studio3d",
+      "text_amount": "question (one starred word)",
+      "main_object": "3D gas-station price sign and pump"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: sign prices, column heights, the chart shape and the car count are qualitative (labelled ILLUSTRATIVE / PRICES: ILLUSTRATIVE); 2.4 cents per $1 a barrel is EIA's rule of thumb (not exact or constant); 'one big explanation' attributes the search mechanism to the research (Lewis 2011; FTC Chesnes 2010; St. Louis Fed 2026), not as the only cause.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock, logos or image models.",
+    "similar_recent_episodes": [
+      "BB-20261128-015 Why can one narrow strait move your gas price? (same everyday object, different mechanism: a shipping chokepoint moves crude supply; this one is how retail prices pass oil changes through, asymmetrically)",
+      "BB-20261209-030 How do rockets work in space? (same 3D kit; a toy rocket appears here only as the 'rockets and feathers' metaphor, a different lane and topic)"
+    ],
+    "render_review_status": "published (IG, TikTok, YouTube 2026-12-10 ~11:31 ET)"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Why does gas shoot up like a rocket... but float down like a feather?",
+      "caption": "Why does gas shoot up|like a rocket...|but float down|like a feather?",
+      "speed": 1.1,
+      "subject": "3D gas-station price sign with a rocket rising and a feather falling",
+      "explain": {
+        "understand": "the question: pump prices rise fast and fall slowly",
+        "objects": "price sign, pump, toy rocket, feather",
+        "change": "sign price ticks up while the rocket shoots up; the feather drifts down",
+        "cause": "sets up the asymmetry to explain",
+        "text": [
+          "Why does gas rise fast but fall *slowly?*",
+          "Rocket up, *feather* down?",
+          "PRICES: ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Economists call it rockets and feathers, and studies since 1997 keep finding it.",
+      "caption": "Economists call it|rockets and feathers,|and studies since 1997|keep finding it.",
+      "speed": 1.07,
+      "subject": "illustrative chart: oil line steps up and down, gas line rises fast and falls slowly",
+      "explain": {
+        "understand": "this is a measured pattern with a name, not a feeling",
+        "objects": "white oil line, yellow gas line, axis",
+        "change": "oil steps up, gas follows fast; oil steps down, gas slopes down slowly",
+        "cause": "asymmetric pass-through found by Borenstein, Cameron and Gilbert (1997) and the St. Louis Fed (2026)",
+        "text": [
+          "It has a *name*",
+          "OIL",
+          "GAS",
+          "SHAPE: ILLUSTRATIVE",
+          "ROCKETS & FEATHERS",
+          "1997: QJE STUDY",
+          "2026: ST. LOUIS FED"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A barrel holds 42 gallons, so each dollar on crude moves gas about 2.4 cents a gallon.",
+      "caption": "A barrel holds 42 gallons,|so each dollar on crude|moves gas about|2.4 cents a gallon.",
+      "speed": 1.07,
+      "subject": "3D crude barrel and a gallon jug",
+      "explain": {
+        "understand": "how oil prices translate into pump prices",
+        "objects": "barrel, gallon jug",
+        "change": "camera moves from barrel to jug; the rule of thumb pops",
+        "cause": "a barrel is 42 gallons, so $1/bbl is about 2.4 cents/gal (EIA)",
+        "text": [
+          "Start with the *barrel*",
+          "42 GALLONS",
+          "1 GALLON",
+          "$1 → 2.4¢",
+          "per barrel → per gallon (EIA rule of thumb)"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "When oil jumps, the station's costs jump. Research finds it raises prices fast to protect its margin, the cents it keeps per gallon.",
+      "caption": "When oil jumps,|the station's costs jump.|Research finds|it raises prices fast|to protect its margin,|the cents it keeps per gallon.",
+      "speed": 1.07,
+      "subject": "OIL column and PUMP PRICE column (blue cost + yellow margin)",
+      "explain": {
+        "understand": "on the way up, the margin gets squeezed, so the price is raised quickly",
+        "objects": "oil column, cost block, yellow margin cap",
+        "change": "oil and cost rise, margin shrinks, then the price top jumps",
+        "cause": "retailers raise prices after oil increases to maintain a margin (St. Louis Fed citing Borenstein et al.)",
+        "text": [
+          "Oil goes *up*",
+          "OIL",
+          "STATION COST",
+          "MARGIN",
+          "PRICE UP FAST",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "When oil falls, that margin gets fatter. And one big reason... is us.",
+      "caption": "When oil falls,|that margin gets fatter.|And one big reason...|is us.",
+      "speed": 1.05,
+      "subject": "same columns: oil and cost drop at once, price top drifts down, margin swells",
+      "explain": {
+        "understand": "on the way down, cost falls faster than price, so the margin widens",
+        "objects": "oil column, cost block, swelling yellow margin",
+        "change": "oil and cost drop quickly; price top slides down slowly",
+        "cause": "slower pass-through of cost decreases; higher margins when prices fall (Lewis 2011; FTC 2010)",
+        "text": [
+          "Oil goes *down*",
+          "OIL",
+          "STATION COST",
+          "FATTER MARGIN",
+          "PARTLY US",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "When prices fall, drivers shop around less, so there's less pressure to cut.",
+      "caption": "When prices fall,|drivers shop around less,|so there's less pressure|to cut.",
+      "speed": 1.06,
+      "subject": "three mini stations on a road, cars comparing, then only one car",
+      "explain": {
+        "understand": "less comparison shopping gives stations room to cut slowly",
+        "objects": "three mini stations, road, cars",
+        "change": "three cars hop between stations, then two vanish",
+        "cause": "consumers search less when prices are falling (Lewis 2011; FTC Chesnes 2010)",
+        "text": [
+          "Less *shopping around*",
+          "FEWER DRIVERS COMPARING",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "So after a spike, you keep paying more even after crude drops. Rockets up, feathers down. Follow for one bonus braincell per scroll.",
+      "caption": "So after a spike,|you keep paying more|even after crude drops.|Rockets up, feathers down.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.04,
+      "subject": "back to the sign: price drifts down slowly, rocket up, feather down",
+      "explain": {
+        "understand": "the consequence for the viewer: higher prices linger after an oil drop",
+        "objects": "price sign, rocket, feather",
+        "change": "sign price slides down slowly while the rocket climbs and the feather falls",
+        "cause": "the asymmetry explained above",
+        "text": [
+          "Paying more *for longer*",
+          "Rockets up, *feathers down*",
+          "PRICES: ILLUSTRATIVE"
+        ]
+      }
+    }
+  ]
+}
