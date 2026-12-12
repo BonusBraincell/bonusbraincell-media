@@ -1,0 +1,13 @@
+{
+ "spec": "spec.json",
+ "title": "How does a refrigerator make cold?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "animation_approach 'SYSTEM_CUTAWAY' repeats one of the last two episodes; keep it only if it clearly serves this story"
+ ],
+ "notes": [
+  "111 narrated words",
+  "possible similar episodes: BB-20261207-026 Why does your phone battery die in the cold? (shared: cold)"
+ ]
+}

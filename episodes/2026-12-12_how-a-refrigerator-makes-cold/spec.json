@@ -1,0 +1,194 @@
+{
+  "workflow": "studio3d",
+  "title": "How does a refrigerator make cold?",
+  "series": "How Does That Even Work?",
+  "post_id": "BB-20261212-036",
+  "slot_date": "2026-12-12",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 88,
+    "peak_db": -30
+  },
+  "cover_title": "How does a fridge *make cold?*",
+  "record": {
+    "question": "How does a refrigerator make cold, and why is the back of it warm?",
+    "audience_reason": "Everyone owns a fridge and has felt its warm back or heard the compressor kick on. So-what: the same heat-moving loop explains why an open fridge door heats your kitchen and how the air conditioner cools your house. Repeatable insight: a fridge doesn't make cold, it moves heat out of the box.",
+    "editorial_contribution": {
+      "type": "resolved contradiction/misconception + visual model",
+      "statement": "We resolve the 'cold box, warm back' puzzle with a code-built cutaway fridge whose refrigerant loop runs visibly (white beads through blue inside coils, compressor, red back coils, valve) while yellow heat puffs leave the food and exit the back; then the open-door counterfactual (cold out the front, more heat out the back) and a cutaway house showing the air conditioner as the same loop with the house as the box."
+    },
+    "narrative_structure": "mystery_resolved_through_evidence",
+    "animation_approach": "SYSTEM_CUTAWAY",
+    "secondary_approach": "COUNTERFACTUAL_MODEL",
+    "custom_scene": "3D studio (Blender Workbench, code-built models): a white fridge with a door and handle on a stage floor. Frame 0 = closed fridge hero with its red condenser coils visible behind. The left wall lifts away to a cutaway: shelves, food, blue evaporator coils inside the top back, compressor dome at the bottom back, red serpentine condenser on the back, a small valve and thin tube back into the box. White beads (the refrigerant) circulate the whole loop from scene 3; yellow puffs (heat, the highlight) drift from the food into the blue coils and stream out of the red coils into the kitchen. Counterfactual: the door swings open, a few blue cold puffs spill out the front while more yellow puffs leave the back and the compressor. Closing stage: a cutaway house with an indoor unit and an outdoor unit joined by the same kind of loop, yellow puffs from the room going out of the outdoor unit.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question top; closed fridge large, three-quarter view with red coils peeking from behind; WARM label",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase) + one label",
+      "main_object": "refrigerator"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the fridge layout is a generic simplified model (many modern fridges hide the condenser underneath with a fan, per Penn State); heat puffs, bead speed and the house are illustrative and labeled ILLUSTRATIVE on screen.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro af_nova (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). Generic appliance and house, no brands or logos. No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261211-034 Why do hybrids get better mileage in city traffic? (energy recovery in a car; this one is heat moving in an appliance)",
+      "BB-20261207-026 Why does your phone battery die in the cold? (temperature, but battery chemistry; no overlap in mechanism)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "How does your fridge make cold? Touch the back... it's warm.",
+      "caption": "How does your fridge|make cold?|Touch the back...|it's warm.",
+      "speed": 1.08,
+      "subject": "closed fridge, 3/4 hero; camera drifts toward the back; red coils behind",
+      "explain": {
+        "understand": "the puzzle: a cold box with a warm back",
+        "objects": "fridge with door and handle, red condenser coils on the back",
+        "change": "camera drifts round to the back; WARM label pops at the coils",
+        "cause": "condenser coils on the back release heat (Penn State EGEE 102)",
+        "text": [
+          "How does a fridge *make cold?*",
+          "WARM"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A fridge doesn't make cold. It moves heat out, into your kitchen.",
+      "caption": "A fridge doesn't|make cold.|It moves heat out,|into your kitchen.",
+      "speed": 1.06,
+      "subject": "side wall lifts away (cutaway); yellow heat puffs travel from the food through the back into the kitchen",
+      "explain": {
+        "understand": "core idea: a refrigerator is a heat mover",
+        "objects": "cutaway fridge, shelves, food, yellow heat puffs",
+        "change": "left wall slides away; puffs travel inside -> back -> kitchen",
+        "cause": "Penn State: 'A refrigerator is a heat mover'; DOE: like a refrigerator, heat pumps transfer heat from a cool space to a warm space",
+        "text": [
+          "It *moves heat*",
+          "HEAT",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A fluid called refrigerant evaporates in the inside coils, soaking up your food's heat.",
+      "caption": "A fluid called refrigerant|evaporates in the inside coils,|soaking up|your food's heat.",
+      "speed": 1.06,
+      "subject": "close on the inside coils: white refrigerant beads start flowing; yellow puffs drift from food into the blue coils",
+      "explain": {
+        "understand": "step 1: evaporating refrigerant absorbs heat inside",
+        "objects": "evaporator coil (sky), beads, food, yellow puffs",
+        "change": "beads flow; puffs move from food into the coil and vanish",
+        "cause": "Penn State: cold, low-pressure refrigerant evaporates in the coils, taking heat from the food and air inside",
+        "text": [
+          "1 \u00b7 *Soak up* heat",
+          "EVAPORATOR",
+          "REFRIGERANT",
+          "HEAT FROM FOOD"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A compressor squeezes that gas, until it's hotter than your kitchen.",
+      "caption": "A compressor|squeezes that gas,|until it's hotter|than your kitchen.",
+      "speed": 1.06,
+      "subject": "close on the compressor at the bottom back; it pulses; red hot shell",
+      "explain": {
+        "understand": "step 2: compressing raises pressure and temperature above room temperature",
+        "objects": "compressor dome, red discharge line, beads",
+        "change": "compressor pulses; hot shell pops; beads leave into red line",
+        "cause": "Penn State: compressor raises pressure and temperature; refrigerant leaves hotter than the kitchen air",
+        "text": [
+          "2 \u00b7 *Squeeze* it",
+          "COMPRESSOR",
+          "HOTTER THAN THE ROOM"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Back coils give the heat away, and the gas turns to liquid.",
+      "caption": "Back coils|give the heat away,|and the gas|turns to liquid.",
+      "speed": 1.06,
+      "subject": "back view: red condenser coils; yellow puffs stream outward into the kitchen",
+      "explain": {
+        "understand": "step 3: the condenser dumps heat into the room and the refrigerant condenses",
+        "objects": "condenser coils, yellow puffs, beads",
+        "change": "puffs leave the coils outward",
+        "cause": "Penn State + Danfoss: in the condenser the refrigerant releases heat and turns back into a liquid",
+        "text": [
+          "3 \u00b7 *Give it away*",
+          "CONDENSER",
+          "HEAT OUT"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A valve drops the pressure. The liquid turns cold... and the loop repeats.",
+      "caption": "A valve|drops the pressure.|The liquid turns cold...|and the loop repeats.",
+      "speed": 1.04,
+      "subject": "wide on the whole loop: valve at the top; beads through the thin tube back into the blue coils",
+      "explain": {
+        "understand": "step 4: the pressure drop makes the refrigerant cold; the cycle repeats",
+        "objects": "valve, capillary tube, full loop with beads",
+        "change": "valve label; beads pass through; loop highlights",
+        "cause": "Penn State: the expansion valve lets high-pressure liquid expand into a low-pressure zone, which cools it; Danfoss: capillary tube serves as the expansion device",
+        "text": [
+          "4 \u00b7 *Drop the pressure*",
+          "VALVE",
+          "THE LOOP"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "So an open fridge won't cool your kitchen for long. Its motor adds heat, and the room gets warmer.",
+      "caption": "So an open fridge|won't cool your kitchen|for long. Its motor adds heat,|and the room gets warmer.",
+      "speed": 1.06,
+      "subject": "door swings open; a little cold air spills out the front while more yellow heat leaves the back and the compressor",
+      "explain": {
+        "understand": "so-what: an open fridge heats the room overall",
+        "objects": "open door, blue cold puffs, yellow heat puffs from back and compressor",
+        "change": "door opens; cold out the front, more heat out the back",
+        "cause": "UIUC Physics Q&A + Indiana Public Media: running the fridge with the door open still heats the room overall (first rush of cold air may cool a little; in the long run the room gets warmer) because the motor's energy also ends up as heat",
+        "text": [
+          "Open door = *warmer room*",
+          "WARMER",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Your air conditioner runs the same loop. Your house is the box. Follow for one bonus braincell per scroll.",
+      "caption": "Your air conditioner|runs the same loop.|Your house is the box.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.06,
+      "subject": "cut to a cutaway house: indoor unit takes heat from the room, outdoor unit gives it away outside",
+      "explain": {
+        "understand": "so-what: the same machine cools your home",
+        "objects": "house cutaway, indoor unit, outdoor unit, tubes with beads, yellow puffs",
+        "change": "puffs move from room into indoor unit and out of the outdoor unit",
+        "cause": "DOE: air conditioners employ the same operating principles and basic components as your home refrigerator; they transfer heat from inside your home to the warmer outdoors",
+        "text": [
+          "Your house *is the box*",
+          "SAME LOOP",
+          "ILLUSTRATIVE"
+        ]
+      }
+    }
+  ]
+}

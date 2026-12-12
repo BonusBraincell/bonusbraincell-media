@@ -793,6 +793,35 @@
       "ending_pattern": "image to remember (You're not buying a seat. You're buying whichever bucket is still open.)",
       "environment": "studio3d",
       "narrator": "am_fenrir"
+    },
+    {
+      "id": "BB-20261212-036",
+      "date": "2026-12-12",
+      "title": "How does a refrigerator make cold?",
+      "series": "How Does That Even Work?",
+      "premise_keywords": [
+        "refrigerator",
+        "fridge",
+        "refrigeration cycle",
+        "refrigerant",
+        "evaporator",
+        "compressor",
+        "condenser coils",
+        "expansion valve",
+        "heat mover",
+        "open fridge door warms kitchen",
+        "air conditioner same loop"
+      ],
+      "mix_lane": "built",
+      "look": "studio3d",
+      "narrative_structure": "mystery_resolved_through_evidence",
+      "animation_approach": "SYSTEM_CUTAWAY",
+      "secondary_approach": "COUNTERFACTUAL_MODEL",
+      "cover_composition": "object_hero (closed fridge three-quarter view, red coils peeking, question top)",
+      "opener_pattern": "question + physical clue (How does your fridge make cold? Touch the back... it's warm.)",
+      "ending_pattern": "consequence reveal (Your air conditioner runs the same loop. Your house is the box.)",
+      "environment": "studio3d",
+      "narrator": "af_nova"
     }
   ]
 }
