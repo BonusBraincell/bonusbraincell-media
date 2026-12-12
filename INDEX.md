@@ -18,6 +18,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-10 | Why do gas prices rise fast but fall slowly? | https://www.instagram.com/reel/Dgxlz4Eq_Va/ | https://www.tiktok.com/@bonusbraincell/video/7717714106043731214 | https://www.youtube.com/watch?v=3RNFHe8dqzY |
 | 2026-12-10 | Why did the Tesla-SpaceX merger talks fall apart? | https://www.instagram.com/reel/DgyUn4Wq6-W/ | https://www.tiktok.com/@bonusbraincell/video/7717819607322529038 | https://www.youtube.com/watch?v=5PrG4qj_R7o |
 | 2026-12-11 | The Fed raised rates. Why does your credit card care? | https://www.instagram.com/reel/Dg0KvN-hr5a/ | https://www.tiktok.com/@bonusbraincell/video/7718085375993974030 | https://www.youtube.com/watch?v=qGtoSd-EIE8 |
+| 2026-12-12 | How do airlines decide what your seat costs? | https://www.instagram.com/reel/Dg2uu62q3u9/ | https://www.tiktok.com/@bonusbraincell/video/7718454692648455438 | https://www.youtube.com/watch?v=PF04IyzNb_g |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |

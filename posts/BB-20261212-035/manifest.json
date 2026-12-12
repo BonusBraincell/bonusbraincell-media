@@ -24,5 +24,19 @@
   "pinned_comment": "Seen a fare change between two searches? One reason: a cheaper fare class closed, or reopened. Which route have you watched?",
   "is_ai_generated": true,
   "package_folder": "Published/2026-12-12_BB-20261212-035_airline-seat-prices",
-  "published": null
+  "published": {
+    "instagram": {
+      "url": "https://www.instagram.com/reel/Dg2uu62q3u9/",
+      "id": "18117476768126927"
+    },
+    "tiktok": {
+      "url": "https://www.tiktok.com/@bonusbraincell/video/7718454692648455438",
+      "id": "7718454692648455438"
+    },
+    "youtube": {
+      "url": "https://www.youtube.com/watch?v=PF04IyzNb_g",
+      "id": "PF04IyzNb_g"
+    },
+    "at_et": "2026-12-12 ~11:33"
+  }
 }
