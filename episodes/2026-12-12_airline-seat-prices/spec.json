@@ -1,0 +1,178 @@
+{
+  "workflow": "studio3d",
+  "title": "How do airlines decide what your seat costs?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261212-035",
+  "slot_date": "2026-12-12",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "bright",
+    "bpm": 92,
+    "peak_db": -30
+  },
+  "cover_title": "Who decides what *your seat costs?*",
+  "record": {
+    "question": "Two people sit side by side on the same flight and paid very different prices. How do airlines decide what a seat costs?",
+    "audience_reason": "Almost every American adult has booked a flight and watched a fare change between searches, and holiday travel is peaking. So-what: the price you are shown depends on which fare classes are still open when you search, which is why the same search can show a different price later. Repeatable insight: you're not buying a seat, you're buying whichever price bucket is still open.",
+    "editorial_contribution": {
+      "type": "visual model (labeled hypothetical)",
+      "statement": "We build a 30-seat toy cabin and three labeled example fare buckets ($129 / $199 / $349) and run the booking curve: the cheap bucket drains as seats sell, closes, and the lowest visible price jumps; seats are held back for late, higher fares; then the airline reopens cheap seats when sales are slow and the price drops back. The cabin ends where it started, two neighbours who paid different prices, now explained."
+    },
+    "narrative_structure": "consequence_unfolding",
+    "animation_approach": "DATA_STORY",
+    "secondary_approach": "COUNTERFACTUAL_MODEL",
+    "custom_scene": "3D studio (Blender Workbench, code-built models): a toy cabin floor in the shape of a fuselage with 30 seats (5 rows of 6, centre aisle) and three open-top fare buckets in front of it (sky $129, blue $199, orange $349; example prices). Frame 0 shows the full cabin with two neighbours tagged with different fares. The cabin rewinds to empty; each bucket's fill level rises to its seat allotment; seats sell from the cheapest open bucket (passengers pop in coloured by the bucket they bought from) while that bucket's fill drains; when it empties a lid drops and a yellow ring (the open bucket = the price you see) jumps to the next bucket. Orange 'held back' cushions appear on seats protected for late, higher fares. Counterfactual: sales are slow, the lid on the cheap bucket lifts, two held-back seats move to it and the yellow ring moves back. Closing wide shot: the cabin fills back to the opening state while the ring climbs.",
+    "cover_composition": {
+      "type": "diagram_hero",
+      "layout": "question top; toy cabin from above filling the frame, two neighbour labels with different example prices",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase) + two price labels",
+      "main_object": "toy airline cabin with seats in three colours and three fare buckets"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the three prices, the 10/10/rest allotments, the 30-seat cabin and the order of sales are a labeled example ('EXAMPLE PRICES', 'SIMPLIFIED MODEL' on screen); real airlines use more fare classes, nested limits and forecasting software; buckets can open and close in either direction.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours), Inter font (SIL OFL 1.1); narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). Generic cabin, no airline livery or logos. No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261208-029 How do planes actually fly? (aviation, but physics of lift; this one is pricing, no aircraft exterior)",
+      "BB-20261210-031 Why do gas prices rise fast but fall slowly? (consumer prices, but retail margin pass-through; this one is inventory pricing with fare classes)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Same flight, same cabin. Your neighbor may have paid a very different price. So who decides what your seat costs?",
+      "caption": "Same flight, same cabin.|Your neighbor may have paid|a very different price.|So who decides|what your seat costs?",
+      "speed": 1.06,
+      "subject": "full toy cabin from above; two neighbours in the same row tagged with different example fares",
+      "explain": {
+        "understand": "the puzzle: same seat, different prices",
+        "objects": "cabin, 30 passengers in three colours, two price tags",
+        "change": "camera drifts over the cabin; two neighbour tags pop",
+        "cause": "airlines sell the same seat at several prices (PolyU)",
+        "text": [
+          "Who decides what *your seat costs?*",
+          "PAID $129",
+          "PAID $349",
+          "EXAMPLE PRICES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Airlines sell the same seat at several prices, called fare classes. Think of them as buckets.",
+      "caption": "Airlines sell the same seat|at several prices,|called fare classes.|Think of them as buckets.",
+      "speed": 1.06,
+      "subject": "cabin rewinds to empty; three fare buckets pop up in front",
+      "explain": {
+        "understand": "fare classes = the same seat at several prices",
+        "objects": "empty cabin, three buckets",
+        "change": "passengers vanish (booking opens); buckets pop in",
+        "cause": "PolyU: airlines sell the same economy seat in fare classes with different prices and rules",
+        "text": [
+          "Same seat, *several prices*",
+          "BOOKING OPENS",
+          "FARE CLASSES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Each bucket has a limited number of seats. For example, ten at a hundred twenty-nine dollars, ten at one ninety-nine, and the rest at three forty-nine.",
+      "caption": "Each bucket has|a limited number of seats.|For example, ten at $129,|ten at $199,|and the rest at $349.",
+      "speed": 1.08,
+      "subject": "each bucket's fill rises to its allotment; price plates appear",
+      "explain": {
+        "understand": "each fare class has a seat limit",
+        "objects": "three buckets with fill levels, price plates",
+        "change": "fills rise one by one with their prices",
+        "cause": "DOT: some airlines set aside only a few seats at the lower rates; PolyU: booking limits",
+        "text": [
+          "Each bucket: *limited seats*",
+          "$129 · 10 SEATS",
+          "$199 · 10 SEATS",
+          "$349 · THE REST",
+          "EXAMPLE PRICES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Cheap buckets sell first. When one runs out, it closes... and the price you see jumps.",
+      "caption": "Cheap buckets sell first.|When one runs out,|it closes...|and the price you see jumps.",
+      "speed": 1.06,
+      "subject": "sky passengers pop into seats while the $129 bucket drains; lid drops; yellow ring jumps to $199",
+      "explain": {
+        "understand": "the visible price is the cheapest bucket still open; it jumps when that bucket sells out",
+        "objects": "cabin, $129 bucket, lid, yellow ring",
+        "change": "10 seats sell, fill drains, lid closes, ring moves",
+        "cause": "Cranky Flier: no seats left at the lower fare level, so it shows you a higher price",
+        "text": [
+          "The cheapest *open* bucket",
+          "CLOSED",
+          "$129 → $199",
+          "SIMPLIFIED MODEL"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Why not sell it all cheap? Higher fares tend to book late, so seats are held back for them.",
+      "caption": "Why not sell it all cheap?|Higher fares tend|to book late,|so seats are held back|for them.",
+      "speed": 1.06,
+      "subject": "orange 'held back' cushions pop on ten empty seats; some $199 seats sell",
+      "explain": {
+        "understand": "seats are protected for later, higher-paying bookings",
+        "objects": "cabin, orange cushions on held seats",
+        "change": "cushions pop; a few blue passengers fill",
+        "cause": "PolyU: cheap fares can fill the cabin before the late, dear ones arrive, so some seats are kept back for the higher fares",
+        "text": [
+          "Seats *held back*",
+          "HELD FOR LATE, HIGHER FARES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Selling slowly? The airline can open more cheap seats. That's one reason fares change so often.",
+      "caption": "Selling slowly?|The airline can open|more cheap seats.|That's one reason|fares change so often.",
+      "speed": 1.06,
+      "subject": "the $129 lid lifts, two held seats move into it, the yellow ring moves back to $129",
+      "explain": {
+        "understand": "it works both ways: buckets reopen when demand is weak",
+        "objects": "$129 bucket, lid, ring, two cushions",
+        "change": "lid lifts, fill rises a little, ring moves back, price drops",
+        "cause": "Cranky Flier: if it's slow to sell, the system may open up more cheap seats; this is one mechanism behind fare changes",
+        "text": [
+          "It works *both ways*",
+          "REOPENED",
+          "$199 → $129"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "So you're not buying a seat. You're buying whichever bucket is still open. Follow for one bonus braincell per scroll.",
+      "caption": "So you're not buying a seat.|You're buying|whichever bucket|is still open.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.06,
+      "subject": "the cabin fills back to the opening state while the ring climbs bucket to bucket",
+      "explain": {
+        "understand": "repeatable insight: you buy the open bucket, not the seat",
+        "objects": "full cabin, buckets, ring",
+        "change": "remaining seats fill; lids close; ring ends on $349",
+        "cause": "summary of the model",
+        "text": [
+          "You buy the *open bucket*",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}

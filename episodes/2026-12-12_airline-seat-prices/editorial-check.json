@@ -1,0 +1,12 @@
+{
+ "spec": "spec.json",
+ "title": "How do airlines decide what your seat costs?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "narration uses a hypothetical; make sure the screen labels it ILLUSTRATIVE / hypothetical"
+ ],
+ "notes": [
+  "133 narrated words"
+ ]
+}
