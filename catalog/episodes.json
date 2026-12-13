@@ -822,6 +822,34 @@
       "ending_pattern": "consequence reveal (Your air conditioner runs the same loop. Your house is the box.)",
       "environment": "studio3d",
       "narrator": "af_nova"
+    },
+    {
+      "id": "BB-20261213-037",
+      "date": "2026-12-13",
+      "title": "How does your bank make money off your deposits?",
+      "series": "Follow the Money",
+      "premise_keywords": [
+        "bank",
+        "deposits",
+        "savings rate",
+        "net interest margin",
+        "spread",
+        "loans",
+        "prime rate",
+        "Fed hike Dec 2026",
+        "deposit beta",
+        "how banks make money"
+      ],
+      "mix_lane": "money",
+      "look": "studio3d",
+      "narrative_structure": "journey",
+      "animation_approach": "FOLLOW_THE_JOURNEY",
+      "secondary_approach": "DATA_STORY",
+      "cover_composition": "object_hero_with_flow (bank hero, savings jar left, coins mid-hop, question top)",
+      "opener_pattern": "question + half-answer twist (It borrows them from you.)",
+      "ending_pattern": "image to remember (Your savings aren't idle. They're the bank's raw material.)",
+      "environment": "studio3d",
+      "narrator": "af_nova"
     }
   ]
 }

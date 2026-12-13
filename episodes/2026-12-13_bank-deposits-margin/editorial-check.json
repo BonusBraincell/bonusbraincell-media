@@ -1,0 +1,12 @@
+{
+ "spec": "spec.json",
+ "title": "How does your bank make money off your deposits?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [
+  "payoff uses the recurring 'contrast_couplet' ending; most recent episodes ended this way"
+ ],
+ "notes": [
+  "116 narrated words"
+ ]
+}

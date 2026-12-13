@@ -1,0 +1,201 @@
+{
+  "workflow": "studio3d",
+  "title": "How does your bank make money off your deposits?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261213-037",
+  "slot_date": "2026-12-13",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 92,
+    "peak_db": -30
+  },
+  "cover_title": "How does your bank make money *off your deposits?*",
+  "record": {
+    "question": "How does your bank make money off the money you deposit, and why didn't your savings rate jump when the Fed hiked?",
+    "audience_reason": "Nearly every adult has a bank account and has seen a tiny savings rate; the Fed hiked on Dec 9, 2026. So-what: the rate on your savings is the bank's cost, and the gap between it and loan rates is the bank's main income, which is why loan rates move faster than savings rates after a hike. Repeatable insight: your bank borrows from you cheap and lends it out for more; the gap is its paycheck.",
+    "mix_lane": "money",
+    "editorial_contribution": {
+      "type": "journey",
+      "statement": "We follow yellow coins round a code-built loop (savings jar -> bank -> house and shop as borrowers -> heavy stream back to the bank, thin trickle back to the saver), name the gap (net interest margin, 3.39% for all FDIC-insured banks in Q3 2026) and show this week's Fed hike widening it: prime rose the next day while deposit rates rise by less (NY Fed)."
+    },
+    "narrative_structure": "journey",
+    "animation_approach": "FOLLOW_THE_JOURNEY",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio: navy stage with a glass savings jar (left), a bank with a vault door (center back), a house and a shop (right). Yellow coins travel jar -> bank (deposit), bank -> house/shop (loans), a heavy stream house/shop -> bank (interest in), and a thin stream of small coins bank -> jar (interest out). Two illustrative bars beside the bank (interest in, interest out) with a yellow gap cap that grows when the Fed hikes. A yellow arrow over the borrowers jumps; a small white arrow over the jar barely rises.",
+    "cover_composition": {
+      "type": "object_hero_with_flow",
+      "layout": "question top; bank hero center with the savings jar left and coins mid-hop toward the bank",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase) + one label",
+      "main_object": "bank + savings jar"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: coin flows, bar heights and arrow sizes are illustrative and tagged ILLUSTRATIVE; 0.39% is the FDIC national savings rate (a deposit-weighted average), 3.39% is industry net interest margin (net interest income as a share of earning assets), not a loan-minus-savings rate.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours); Inter (SIL OFL 1.1); narration Kokoro af_nova (Apache-2.0); music and sfx synthesized (templates/sfx.py). Generic bank/house/shop shapes, no logos; Wells Fargo named in text only as the source of the prime-rate notice.",
+    "similar_recent_episodes": [
+      "BB-20261211-033 The Fed raised rates. Why does your credit card care? (borrower side of the same hike; this one is the bank's business model and the saver side)",
+      "BB-20261116-001 Who sets an IPO's first price? (Follow the Money, different mechanism)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "How does your bank make money off your deposits? It borrows them from you.",
+      "caption": "How does your bank make money|off your deposits?|It borrows them|from you.",
+      "speed": 1.08,
+      "subject": "bank hero on a navy stage; glass savings jar on the left; yellow coins hop from the jar into the bank",
+      "explain": {
+        "understand": "the question, and the first half of the answer: a deposit is money the bank borrows from you",
+        "objects": "bank building, savings jar, yellow coins",
+        "change": "coins travel jar -> bank",
+        "cause": "IMF Back to Basics: banks take in deposits from those with money",
+        "text": [
+          "How does your bank make money *off your deposits?*",
+          "YOUR SAVINGS",
+          "It *borrows* them from you"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "On average, savings accounts pay zero point three nine percent, per the FDIC.",
+      "caption": "On average,|savings accounts pay 0.39%,|per the FDIC.",
+      "speed": 1.08,
+      "subject": "close on the jar: a thin trickle of tiny coins comes back from the bank",
+      "explain": {
+        "understand": "what the bank pays you is small",
+        "objects": "jar, tiny returning coins, 0.39% number",
+        "change": "trickle of small coins bank -> jar",
+        "cause": "FDIC national savings rate 0.39% (Nov 2026 release)",
+        "text": [
+          "What it *pays you*",
+          "0.39%",
+          "National savings rate · FDIC, Nov 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "It lends that money to people and businesses.",
+      "caption": "It lends that money|to people|and businesses.",
+      "speed": 1.08,
+      "subject": "camera swings right: coins flow from the bank to a house and a shop",
+      "explain": {
+        "understand": "deposits fund loans",
+        "objects": "house, shop, coins",
+        "change": "coins travel bank -> house and shop",
+        "cause": "IMF: banks use shorter-term deposits to make longer-term loans",
+        "text": [
+          "Then it *lends it out*",
+          "PEOPLE",
+          "BUSINESSES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Borrowers pay it more interest than it pays you. That gap is its main paycheck.",
+      "caption": "Borrowers pay it|more interest|than it pays you.|That gap is its main paycheck.",
+      "speed": 1.08,
+      "subject": "wide: a heavy stream of coins returns from house and shop to the bank while a trickle goes to the jar; two bars pop beside the bank with a yellow gap",
+      "explain": {
+        "understand": "the spread: interest in minus interest out",
+        "objects": "big coin stream, trickle, IN/OUT bars, yellow gap",
+        "change": "bars grow; yellow gap cap appears",
+        "cause": "IMF: banks pay depositors less than they receive from borrowers; the spread is the bulk of income",
+        "text": [
+          "The *gap*",
+          "INTEREST IN",
+          "INTEREST OUT",
+          "THE GAP",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Bankers measure it with net interest margin: three point three nine percent across U.S. banks last quarter.",
+      "caption": "Bankers measure it with|net interest margin:|3.39% across U.S. banks|last quarter.",
+      "speed": 1.08,
+      "subject": "close on the bars and bank; big number 3.39%",
+      "explain": {
+        "understand": "the gap has a name and a real industry-wide size",
+        "objects": "bars, yellow gap, big number",
+        "change": "number pops",
+        "cause": "FDIC QBP Q3 2026: industry NIM 3.39%",
+        "text": [
+          "*Net interest margin*",
+          "3.39%",
+          "All FDIC-insured banks · Q3 2026",
+          "ILLUSTRATIVE BARS"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "After Wednesday's Fed hike, Wells Fargo's prime rate rose the next day.",
+      "caption": "After Wednesday's|Fed hike,|Wells Fargo's prime rate|rose the next day.",
+      "speed": 1.08,
+      "subject": "right side: a yellow arrow shoots up over the house and shop",
+      "explain": {
+        "understand": "loan-side rates moved immediately after the hike",
+        "objects": "loan-side up arrow, big number 7.00% -> 7.25%",
+        "change": "arrow grows up",
+        "cause": "FOMC Dec 9 2026 +0.25 pt; Wells Fargo prime 7.00 -> 7.25 effective Dec 10",
+        "text": [
+          "Prime rate *rises*",
+          "PRIME RATE",
+          "7.00% → 7.25%",
+          "Wells Fargo prime · effective Dec 10, 2026",
+          "FED +0.25 POINT · DEC 9, 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Savings rates? The New York Fed finds deposit rates usually rise less than the Fed's rate, which can boost bank earnings.",
+      "caption": "Savings rates?|The New York Fed finds deposit rates|usually rise less than the Fed's rate,|which can boost bank earnings.",
+      "speed": 1.08,
+      "subject": "left side: a small white arrow over the jar barely rises; the yellow gap on the bars grows",
+      "explain": {
+        "understand": "deposit rates follow the policy rate only partly, which widens the gap",
+        "objects": "small arrow over jar, bars, growing gap",
+        "change": "small arrow rises a little; gap cap grows",
+        "cause": "NY Fed Liberty Street (2022): deposit rates follow the fed funds rate but are typically lower; betas lower when fed funds rising; low deposit betas boost bank earnings",
+        "text": [
+          "Savings rates *lag*",
+          "DEPOSIT RATES: RISE LESS THAN THE FED'S",
+          "ILLUSTRATIVE",
+          "NY Fed, Liberty Street (2022)"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Your savings aren't idle. They're the bank's raw material. Follow for one bonus braincell per scroll.",
+      "caption": "Your savings|aren't idle.|They're the bank's raw material.|Follow for one bonus braincell per scroll.",
+      "speed": 1.08,
+      "subject": "pull back to the whole loop: jar -> bank -> borrowers -> bank, trickle back",
+      "explain": {
+        "understand": "payoff: your deposit is the input to the bank's lending business",
+        "objects": "whole loop",
+        "change": "camera pulls back; loop keeps flowing",
+        "cause": "synthesis of rows 1-4 of the ledger",
+        "text": [
+          "Your savings = *raw material*",
+          "AS OF DEC 13, 2026",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}
