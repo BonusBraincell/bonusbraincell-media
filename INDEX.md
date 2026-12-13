@@ -50,6 +50,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-11-29 | Why is pachinko legal in Japan? | https://www.instagram.com/reel/DgWgLjEhrNh/ | https://www.tiktok.com/@bonusbraincell/video/7713810440387693838 | https://www.youtube.com/watch?v=h2B8T-JtnnY |
 | 2026-12-03 | Why are clocks dropping the leap second? | https://www.instagram.com/reel/Dgf0SqEIe3S/ | https://www.tiktok.com/@bonusbraincell/video/7715152443562020110 | https://www.youtube.com/watch?v=Uc-uj2OCT9o |
 | 2026-12-05 | Why does Greenland look as big as Africa? | https://www.instagram.com/reel/Dgkr47XhnFr/ | https://www.tiktok.com/@bonusbraincell/video/7715854219542007053 | https://www.youtube.com/watch?v=9rKPW-1A4wA |
+| 2026-12-13 | Stocks now trade 23 hours a day. What changes? | https://www.instagram.com/reel/Dg6DA8vNRz8/ | https://www.tiktok.com/@bonusbraincell/video/7718932674835926285 | https://www.youtube.com/watch?v=ZYlLGldurD0 |
 
 ## You Asked
 (no episodes yet)
