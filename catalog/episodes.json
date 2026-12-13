@@ -850,6 +850,34 @@
       "ending_pattern": "image to remember (Your savings aren't idle. They're the bank's raw material.)",
       "environment": "studio3d",
       "narrator": "af_nova"
+    },
+    {
+      "id": "BB-20261213-038",
+      "date": "2026-12-13",
+      "title": "Stocks now trade 23 hours a day. What changes?",
+      "series": "The Fine Print",
+      "premise_keywords": [
+        "23-hour trading",
+        "23/5",
+        "overnight trading",
+        "Nasdaq",
+        "NYSE Arca",
+        "extended hours",
+        "bid-ask spread",
+        "liquidity",
+        "limit orders",
+        "market structure news Dec 2026"
+      ],
+      "mix_lane": "news",
+      "look": "studio3d",
+      "narrative_structure": "consequence_unfolding",
+      "animation_approach": "COUNTERFACTUAL_MODEL",
+      "secondary_approach": "DATA_STORY",
+      "cover_composition": "object_hero_dial (24-hour dial, yellow overnight arc, question top)",
+      "opener_pattern": "headline + paradox question (So why can a 2 a.m. trade cost you more?)",
+      "ending_pattern": "image to remember (Open all night isn't busy all night.)",
+      "environment": "studio3d",
+      "narrator": "am_michael"
     }
   ]
 }

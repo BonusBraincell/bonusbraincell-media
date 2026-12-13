@@ -1,0 +1,217 @@
+{
+  "workflow": "studio3d",
+  "title": "Stocks now trade 23 hours a day. What changes?",
+  "series": "The Fine Print",
+  "post_id": "BB-20261213-038",
+  "slot_date": "2026-12-13",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "Stocks now trade *23 hours a day*",
+  "record": {
+    "question": "U.S. stocks can now trade 23 hours a day on Nasdaq and NYSE Arca. Why can a 2 a.m. trade get you a worse price?",
+    "audience_reason": "Headline from Dec 6-7, 2026 (Nasdaq and NYSE Arca 23/5 launch); millions of Americans have brokerage apps that may now offer overnight trading. So-what: overnight prices come from a thinner market with wider bid-ask spreads, and many brokers accept only limit orders after hours (SEC). Repeatable insight: open longer isn't the same as busy; at night the gap between buyers and sellers is wider.",
+    "mix_lane": "news",
+    "editorial_contribution": {
+      "type": "visual model",
+      "statement": "A code-built 24-hour dial shows exactly which hours were already open (4 a.m.-8 p.m.) and which are new (9 p.m.-4 a.m., yellow), then an illustrative order book shows why the new hours are different: when the crowd of bids and asks thins out, the gap between the best bid and best ask (the spread) widens, confirmed by first-week data (Massive: all 15 most-traded tickers had wider overnight quotes) and the SEC's Dec 7 bulletin."
+    },
+    "narrative_structure": "consequence_unfolding",
+    "animation_approach": "COUNTERFACTUAL_MODEL",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio, two stages. Stage 1: a tilted 24-hour dial of 48 half-hour segments; regular hours (white) light first, then existing early/late sessions (blue), then the new overnight session (yellow); one dark segment pair = 8-9 p.m. pause. Stage 2: an illustrative order book on a price rail: blue bid stacks left, white ask stacks right, a yellow spread bar between the best bid and best ask; day = dense stacks, tiny gap; night = stacks shrink, inner ones vanish, the yellow bar stretches. A limit flag drops onto the ask side.",
+    "cover_composition": {
+      "type": "object_hero_dial",
+      "layout": "question top; 24-hour dial filling the middle with the yellow overnight arc lit",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase)",
+      "main_object": "24-hour clock dial"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Order-book stacks, heights and the gap width are illustrative (tagged ILLUSTRATIVE); the dial's session boundaries are exact (Nasdaq 23/5 page, NYSE extended hours FAQ).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours); Inter (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music and sfx synthesized (templates/sfx.py). No logos; Nasdaq, NYSE Arca, SEC and Massive named in text only as sources.",
+    "similar_recent_episodes": [
+      "BB-20261116-001 Who sets an IPO's first price? (exchange mechanics, different question)",
+      "BB-20261212-035 How do airlines decide what your seat costs? (prices, different market)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Stocks now trade twenty-three hours a day. So why can a two a.m. trade cost you more?",
+      "caption": "Stocks now trade|23 hours a day.|So why can a 2 a.m. trade|cost you more?",
+      "speed": 1.12,
+      "subject": "24-hour dial hero; yellow overnight arc glowing; question title",
+      "explain": {
+        "understand": "the headline and the open question",
+        "objects": "24-hour dial",
+        "change": "dial slowly turns toward camera",
+        "cause": "Nasdaq/NYSE Arca 23/5 from Dec 6, 2026",
+        "text": [
+          "Stocks now trade *23 hours a day*",
+          "Why can *2 a.m.* cost you?"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "On December sixth, Nasdaq and NYSE Arca added a session from nine p.m. to four a.m.",
+      "caption": "On Dec. 6,|Nasdaq and NYSE Arca|added a session|from 9 p.m. to 4 a.m.",
+      "speed": 1.12,
+      "subject": "dial empties then lights the new overnight arc in yellow",
+      "explain": {
+        "understand": "what exactly was added",
+        "objects": "dial, yellow overnight arc",
+        "change": "yellow segments pop in 9 p.m. to 4 a.m.",
+        "cause": "Nasdaq 23/5 page; NYSE extended hours FAQ",
+        "text": [
+          "New since *Dec. 6*",
+          "NEW: 9 P.M.–4 A.M. ET"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Early and late trading already filled most other hours.",
+      "caption": "Early and late trading|already filled|most other hours.",
+      "speed": 1.12,
+      "subject": "white regular block and blue early/late arcs light; a dark one-hour notch remains",
+      "explain": {
+        "understand": "most hours were already open; the new part is the night",
+        "objects": "dial: white regular, blue early/late, yellow overnight, dark pause",
+        "change": "white then blue segments pop; pause notch labeled",
+        "cause": "Nasdaq FAQ session table; NYSE FAQ",
+        "text": [
+          "*23 of 24* hours",
+          "REGULAR 9:30–4",
+          "EARLY + LATE",
+          "PAUSE 8–9 P.M."
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "But every trade needs a buyer and a seller.",
+      "caption": "But every trade|needs|a buyer|and a seller.",
+      "speed": 1.12,
+      "subject": "cut to an order book: blue bid stacks on the left, white ask stacks on the right, crowded",
+      "explain": {
+        "understand": "a price needs a buyer and a seller",
+        "objects": "bid stacks, ask stacks, price rail",
+        "change": "stacks rise",
+        "cause": "basic order book (SEC Investor.gov bid/ask)",
+        "text": [
+          "Every trade has *two sides*",
+          "BIDS (BUYERS)",
+          "ASKS (SELLERS)",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The gap between the best bid and best ask is the spread. At noon, it's tight.",
+      "caption": "The gap between the best bid|and best ask|is the spread.|At noon, it's tight.",
+      "speed": 1.12,
+      "subject": "close on the center: a thin yellow bar between the inner stacks",
+      "explain": {
+        "understand": "define the spread; daytime spread is small",
+        "objects": "yellow spread bar",
+        "change": "bar pops between best bid and best ask",
+        "cause": "SEC Investor.gov extended-hours bulletin (spreads wider after hours implies tighter in regular hours)",
+        "text": [
+          "The *spread*",
+          "BEST BID",
+          "BEST ASK",
+          "NOON",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "At night, fewer people trade... and the SEC warns spreads can widen.",
+      "caption": "At night,|fewer people trade...|and the SEC warns|spreads can widen.",
+      "speed": 1.12,
+      "subject": "stacks shrink, the inner ones vanish, the yellow bar stretches wide",
+      "explain": {
+        "understand": "less liquidity -> wider spread",
+        "objects": "shrinking stacks, stretching yellow bar",
+        "change": "stacks shrink; bar widens",
+        "cause": "SEC Investor.gov Extended-Hours Trading bulletin (Dec 7, 2026): lack of liquidity, wider spreads",
+        "text": [
+          "The gap *widens*",
+          "2 A.M.",
+          "SPREAD",
+          "ILLUSTRATIVE",
+          "SEC Investor.gov, Dec. 7, 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The fifteen most-traded tickers all had wider spreads overnight, per data firm Massive.",
+      "caption": "The 15 most-traded tickers|all had wider spreads|overnight,|per data firm Massive.",
+      "speed": 1.12,
+      "subject": "wide on the thin night book; big number 15 of 15",
+      "explain": {
+        "understand": "real first-week data confirms it",
+        "objects": "night book, big number",
+        "change": "number pops",
+        "cause": "Massive blog, Dec 11, 2026: consolidated quote wider overnight for all 15 most-traded names",
+        "text": [
+          "Week one *data*",
+          "15 of 15",
+          "Top 15 tickers, wider overnight · Massive"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Many brokers take only limit orders after hours: you set your worst price.",
+      "caption": "Many brokers take only|limit orders after hours:|you set|your worst price.",
+      "speed": 1.12,
+      "subject": "a yellow limit flag drops onto the ask side of the price rail",
+      "explain": {
+        "understand": "what a limit order is and why it matters at night",
+        "objects": "limit flag on the price rail",
+        "change": "flag drops in",
+        "cause": "SEC Investor.gov: many brokerage firms accept only limit orders in extended hours",
+        "text": [
+          "*Limit* orders",
+          "YOUR LIMIT",
+          "SEC Investor.gov"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Open all night isn't busy all night. Follow for one bonus braincell per scroll.",
+      "caption": "Open all night|isn't busy all night.|Follow for one bonus braincell per scroll.",
+      "speed": 1.12,
+      "subject": "cut back to the dial at night; overnight arc yellow; thin book in background",
+      "explain": {
+        "understand": "payoff line",
+        "objects": "dial",
+        "change": "camera pulls back",
+        "cause": "synthesis of ledger rows",
+        "text": [
+          "Open ≠ *busy*",
+          "AS OF DEC 13, 2026",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}

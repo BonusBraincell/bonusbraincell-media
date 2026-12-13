@@ -1,0 +1,11 @@
+{
+ "spec": "spec.json",
+ "title": "Stocks now trade 23 hours a day. What changes?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "119 narrated words",
+  "possible similar episodes: BB-20261125-011 Who actually pays a tariff? (shared: trade)"
+ ]
+}
