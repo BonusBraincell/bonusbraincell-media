@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "What caused the 2008 financial crisis?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "136 narrated words"
+ ]
+}

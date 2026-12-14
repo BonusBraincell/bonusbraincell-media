@@ -1,0 +1,259 @@
+{
+ "workflow": "studio3d",
+ "title": "What caused the 2008 financial crisis?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261214-040",
+ "slot_date": "2026-12-14",
+ "slot": "B",
+ "scene_module": "scenes3d.py",
+ "design_system": "studio3d",
+ "environment": "studio3d",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "tense",
+  "bpm": 88,
+  "peak_db": -30
+ },
+ "cover_title": "What caused *the 2008 crash?*",
+ "record": {
+  "question": "What actually caused the 2008 financial crisis?",
+  "audience_reason": "Everyone has heard of 2008 and many lived through the job losses; 'are we headed for another 2008?' comes up whenever markets wobble. So-what: the crisis reached ordinary paychecks (payroll jobs fell from 138 million to 129 million, BLS) and the same ingredients (borrowed money, short-term funding) are what people mean when they ask about the next one. Repeatable insight: at 40 to 1, losing 1 dollar in 40 (2.5%) wipes out the bank's own money.",
+  "editorial_contribution": {
+   "type": "calculation + visual model",
+   "statement": "We turn the FCIC's leverage finding into a to-scale tower: 40 blue asset slabs on one yellow slab of the bank's own money, then do the what-if on screen (lose the top slab, 1 of 40 = 2.5%, and the yellow slab is gone). Around it we follow one chain: easy mortgages on a toy street, bundled into an AAA bond crate, stacked with borrowed money, funded by overnight loans that circle the tower and vanish when home prices fall."
+  },
+  "narrative_structure": "calculation_reveal",
+  "animation_approach": "FOLLOW_THE_JOURNEY",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). Hero: bank facade beside a to-scale tower of 40 thin blue slabs on one yellow slab (40:1). Street: five toy houses, mortgage cards pop up, fly into a blue bond crate, AAA lands. Build: a second tower stacks slab by slab on the yellow slab. What-if: top slab (1/40 = 2.5%) flies off and the yellow slab flattens to zero, then both return. Overnight: a ring of white beads loops round the tower. Run: houses sink, the crate squashes, the beads vanish and the slabs topple. Jobs: two to-scale bars from zero (138M, 129M) with a yellow 9M gap that drains. Verdict: report book with AVOIDABLE and three dissent booklets. Close: hero tower, 40 : 1.",
+  "cover_composition": {
+   "type": "scale_contrast",
+   "layout": "question top (2 lines); tall thin 40-slab tower on a yellow base right of centre, bank facade left, filling the 3:4 crop",
+   "environment": "studio3d",
+   "text_amount": "question (one starred phrase)",
+   "main_object": "40-to-1 leverage tower"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: 40 to 1 is the FCIC's 'as high as' figure for the five major investment banks as of 2007 (PBS NewsHour quoting the FCIC conclusions; the GPO PDF confirms the passage but its numerals do not extract); the tower is to scale for the ratio, everything else illustrative; '$1 of $40 = 2.5%' is arithmetic; jobs are BLS rounded levels (138M Jan 2008, 129M Feb 2010). The FCIC majority view is attributed and the dissents are mentioned; no forecast.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). Generic bank and houses, no logos (Lehman named in text only). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261213-037 How does your bank make money off your deposits? (retail bank margin; this is investment-bank leverage and 2008 history, different mechanism)",
+   "BB-20261211-033 The Fed raised rates. Why does your credit card care? (rates; no overlap)",
+   "BB-20261213-038 Stocks now trade 23 hours a day (market structure; no overlap)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "Going into two thousand eight, a three percent dip could sink a big investment bank. Here's how.",
+   "caption": "Going into 2008,|a 3% dip could sink|a big investment bank.|Here's how.",
+   "speed": 1.26,
+   "subject": "hero: a to-scale tower of 40 blue slabs (assets) on one yellow slab (the bank's own money) beside a bank facade; the tower wobbles",
+   "explain": {
+    "understand": "payoff first: the big investment banks were stacked so high on borrowed money that a small dip could erase their own money",
+    "objects": "bank facade, 40 blue asset slabs on 1 yellow capital slab",
+    "change": "tower wobbles; title swaps from the question to the 3% claim",
+    "cause": "FCIC conclusions via PBS NewsHour: leverage as high as 40 to 1; less than a 3% drop in assets could wipe out a firm",
+    "text": [
+     "What caused *the 2008 crash?*",
+     "A *3%* dip could sink a big investment bank",
+     "TO SCALE: 40 TO 1 · BANK ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "It started with houses. Many lenders barely checked if borrowers could pay.",
+   "caption": "It started with houses.|Many lenders barely checked|if borrowers could pay.",
+   "speed": 1.11,
+   "subject": "a street of toy houses; a white mortgage card pops up over each one",
+   "explain": {
+    "understand": "step 1: loose lending; mortgages made with little checking of ability to pay",
+    "objects": "five houses, five mortgage cards",
+    "change": "cards pop up over houses as the camera pans the street",
+    "cause": "FCIC: many mortgage lenders set the bar so low they took borrowers' qualifications on faith",
+    "text": [
+     "Step 1 · *Easy loans*",
+     "MORTGAGE",
+     "LITTLE CHECKING",
+     "ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "Wall Street bundled those loans into bonds, and rating agencies stamped many triple-A.",
+   "caption": "Wall Street bundled those loans|into bonds,|and rating agencies|stamped many triple-A.",
+   "speed": 1.11,
+   "subject": "the mortgage cards fly into a blue crate (a mortgage bond); a big AAA pops on it",
+   "explain": {
+    "understand": "step 2: securitization: loans pooled into securities sold to investors, many rated top grade",
+    "objects": "mortgage cards, blue bond crate, AAA stamp",
+    "change": "cards fly from houses into the crate; AAA stamp lands",
+    "cause": "Federal Reserve History: loans repackaged into pools sold to investors; FCIC: Moody's rated many mortgage-related securities triple-A",
+    "text": [
+     "Step 2 · *Bundle & rate*",
+     "MORTGAGE BOND",
+     "AAA",
+     "ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "Then big investment banks borrowed to buy more. Some had forty dollars of assets for every one dollar of their own.",
+   "caption": "Then big investment banks|borrowed to buy more.|Some had $40 of assets|for every $1 of their own.",
+   "speed": 1.16,
+   "subject": "the tower builds up: one yellow slab, then 40 blue slabs drop on top one after another",
+   "explain": {
+    "understand": "step 3: leverage: borrowed money stacked 40 dollars of assets on one dollar of capital",
+    "objects": "yellow capital slab ($1), 40 blue asset slabs ($40)",
+    "change": "slabs drop in one by one; labels $40 ASSETS and $1 OWN MONEY",
+    "cause": "FCIC (PBS): as of 2007, the five major investment banks had leverage ratios as high as 40 to 1",
+    "text": [
+     "Step 3 · *Borrow & stack*",
+     "$40 ASSETS",
+     "$1 OWN MONEY",
+     "TO SCALE · 2007, FCIC"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "At forty to one... a three percent drop wipes that dollar out.",
+   "caption": "At 40 to 1...|a 3% drop|wipes that dollar out.",
+   "speed": 1.07,
+   "subject": "what-if: the top slab (1 of 40 = 2.5%) pops off and the yellow slab shrinks to nothing; then both return",
+   "explain": {
+    "understand": "the calculation: losing 1 of 40 dollars (2.5%) erases the 1 dollar of own money",
+    "objects": "tower, top slab, yellow slab",
+    "change": "top slab flies off; yellow slab flattens to zero; restored at scene end (it's a what-if)",
+    "cause": "arithmetic: $1 / $40 = 2.5%; FCIC: less than a 3% drop could wipe out a firm",
+    "text": [
+     "The *math*",
+     "-$1 of $40 = -2.5%",
+     "OWN MONEY GONE",
+     "WHAT-IF · ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "And much of that borrowing was overnight, renewed every single day.",
+   "caption": "And much of that borrowing|was overnight,|renewed every single day.",
+   "speed": 1.11,
+   "subject": "white loan beads circle the tower on a ring: borrowed overnight, paid back, borrowed again",
+   "explain": {
+    "understand": "step 4: fragile funding: short-term loans had to be rolled over daily",
+    "objects": "tower, ring of white overnight-loan beads",
+    "change": "beads loop around the tower continuously",
+    "cause": "FCIC conclusions: much of their borrowing was short-term, in the overnight market, renewed each and every day",
+    "text": [
+     "Step 4 · *Overnight money*",
+     "OVERNIGHT LOANS",
+     "RENEWED DAILY",
+     "ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "When home prices fell, the bonds sank, lenders pulled back, and Lehman Brothers went bankrupt.",
+   "caption": "When home prices fell,|the bonds sank,|lenders pulled back,|and Lehman Brothers went bankrupt.",
+   "speed": 1.16,
+   "subject": "houses sink and the bond crate crushes; cut to the tower: the loan beads vanish and the slabs topple",
+   "explain": {
+    "understand": "the chain reaction: falling prices -> bond losses -> funding run -> failures",
+    "objects": "houses, bond crate, tower, overnight-loan beads",
+    "change": "houses sink, crate squashes, beads disappear, tower topples",
+    "cause": "Federal Reserve History: home prices fell about 30% mid-2006 to mid-2009; PMBS downgraded; Bear Stearns could not find funding; Lehman filed Sept 15, 2008",
+    "text": [
+     "The *run*",
+     "HOME PRICES ≈ -30%",
+     "LEHMAN · BANKRUPT SEPT 15, 2008",
+     "ILLUSTRATIVE"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "U.S. payrolls fell from a hundred thirty-eight to a hundred twenty-nine million jobs.",
+   "caption": "U.S. payrolls fell|from 138 to 129 million jobs.",
+   "speed": 1.09,
+   "subject": "two to-scale bars from zero: 138M (Jan 2008) and 129M (Feb 2010); the 9M gap glows yellow then empties",
+   "explain": {
+    "understand": "so-what: the crisis reached ordinary jobs",
+    "objects": "two to-scale bars, yellow gap block",
+    "change": "bars rise; gap block drains away",
+    "cause": "BLS Spotlight 2012: nonfarm employment peaked at 138 million in Jan 2008, low of 129 million in Feb 2010",
+    "text": [
+     "*Jobs* followed",
+     "JAN 2008 · 138M",
+     "FEB 2010 · 129M",
+     "-9M",
+     "BARS TO SCALE · BLS"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "A federal commission called it avoidable. Some members blamed other causes.",
+   "caption": "A federal commission|called it avoidable.|Some members|blamed other causes.",
+   "speed": 1.09,
+   "subject": "a big report book; an AVOIDABLE stamp; three thin dissent booklets slide in beside it",
+   "explain": {
+    "understand": "the official verdict, and that it was contested",
+    "objects": "report book, stamp, dissent booklets",
+    "change": "book lands, stamp pops, booklets slide in",
+    "cause": "FCIC: 'We conclude this financial crisis was avoidable'; dissents by Hennessey, Holtz-Eakin, Thomas and by Wallison",
+    "text": [
+     "The *verdict*",
+     "AVOIDABLE",
+     "DISSENTS",
+     "Financial Crisis Inquiry Commission, Jan 2011"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  },
+  {
+   "visual": "custom",
+   "tts": "Remember: forty to one. Follow for one bonus braincell per scroll.",
+   "caption": "Remember:|40 to 1.|Follow for one bonus braincell|per scroll.",
+   "speed": 1.09,
+   "subject": "back to the hero tower (40 blue on 1 yellow); camera pulls back",
+   "explain": {
+    "understand": "the number to repeat",
+    "objects": "tower, bank facade",
+    "change": "camera pulls back; 40 : 1 pops",
+    "cause": "FCIC leverage figure",
+    "text": [
+     "*40 to 1*",
+     "40 : 1"
+    ]
+   },
+   "changes": [],
+   "transition": "cut"
+  }
+ ]
+}
