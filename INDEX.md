@@ -40,6 +40,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-09 | How do rockets work in space? | https://www.instagram.com/reel/Dgvo-wfhuLn/ | https://www.tiktok.com/@bonusbraincell/video/7717432965332045070 | https://www.youtube.com/watch?v=DTaNBSHFqmA |
 | 2026-12-11 | Why do hybrids get better mileage in city traffic? | https://www.instagram.com/reel/Dg06JZDB3SO/ | https://www.tiktok.com/@bonusbraincell/video/7718192273309240589 | https://www.youtube.com/watch?v=trWJfHfRV48 |
 | 2026-12-12 | How does a refrigerator make cold? | https://www.instagram.com/reel/Dg3g8T0hmix/ | https://www.tiktok.com/@bonusbraincell/video/7718567775878401293 | https://www.youtube.com/watch?v=7-cF0ZY00-4 |
+| 2026-12-14 | How does a nuclear power plant make electricity? | https://www.instagram.com/reel/Dg761UqvUsP/ | https://www.tiktok.com/@bonusbraincell/video/7719202547054939406 | https://www.youtube.com/watch?v=RdW_heUA9H4 |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
