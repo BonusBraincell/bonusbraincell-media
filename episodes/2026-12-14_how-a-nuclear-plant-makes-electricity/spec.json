@@ -1,0 +1,226 @@
+{
+  "workflow": "studio3d",
+  "title": "How does a nuclear power plant make electricity?",
+  "series": "How Does That Even Work?",
+  "post_id": "BB-20261214-039",
+  "slot_date": "2026-12-14",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "How does a nuclear plant make *electricity?*",
+  "record": {
+    "question": "How does a nuclear power plant actually make electricity?",
+    "audience_reason": "Everyone has seen a cooling tower and heard 'nuclear' in the AI-power headlines, but few can say what happens inside. So-what: nuclear makes about 18% of U.S. utility-scale electricity (EIA, 2025) and Meta has signed deals to power its AI data centers with it, so it is part of the grid behind the viewer's own outlets. Repeatable insight: a nuclear plant is a giant kettle; splitting atoms only makes the heat, and steam spins the same kind of turbine a coal plant uses.",
+    "editorial_contribution": {
+      "type": "visual model + connection everyday <-> system",
+      "statement": "We reduce a nuclear plant to a kettle with a code-built model: an illustrative fission close-up (a neutron splits a uranium atom, heat flashes, freed neutrons split more, a control rod soaks one up), then a cutaway pressurized-water loop where the hot sealed loop boils a second loop, steam spins a visibly turning turbine and generator, and a condenser returns the water; then a side-by-side showing a coal boiler and a reactor feeding the same steam, and the to-scale 18% share."
+    },
+    "narrative_structure": "build_up_from_parts",
+    "animation_approach": "SYSTEM_CUTAWAY",
+    "secondary_approach": "TWO_WORLDS",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). Stage 1: plant hero (white containment dome, hyperboloid cooling tower with a rising plume, turbine hall). Stage 2 (NOT TO SCALE): a large uranium nucleus is hit by a small neutron, splits into two pieces with a yellow heat flash; two freed neutrons fly into two more nuclei that split; a dark control rod slides down and catches a neutron. Stage 3 (SIMPLIFIED, one reactor type): reactor vessel with yellow-glowing fuel rods and dark control rods, an orange sealed loop with beads running to a steam generator, a white steam loop to a turbine whose blades spin, a generator with a yellow power arrow to a pylon, a condenser fed by blue cooling water, water beads back to the steam generator. Stage 4 (TWO_WORLDS): coal boiler with orange flames and grey smoke vs reactor core under an identical boiler, both sending white steam to identical turbines. Stage 5: to-scale bar (18% of 100) beside a small data-center block. Closing: plant hero pulls back.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question top (2 lines); dome + cooling tower large, three-quarter view, plume rising behind the title",
+      "environment": "studio3d",
+      "text_amount": "question (one starred phrase)",
+      "main_object": "nuclear power plant"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the loop is a simplified pressurized-water reactor (NRC PWR page); boiling-water reactors boil water in the vessel directly, so the model is tagged SIMPLIFIED. Atom close-up, plant and data center are illustrative and tagged. 18% = EIA, share of U.S. utility-scale generation in 2025 (WNA gives 17% of total output). Encyclopedia level only: no dimensions, fuel specs, quantities or process parameters.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). Generic plant and data center, no logos. No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261212-036 How does a refrigerator make cold? (also a loop cutaway; this one is a power plant: heat source + turbine, different structure build_up_from_parts and secondary TWO_WORLDS)",
+      "BB-20261211-034 Why do hybrids get better mileage in city traffic? (energy in a car; no overlap in mechanism)",
+      "BB-20261210-031 Why do gas prices rise fast but fall slowly? (energy prices, not generation)"
+    ],
+    "render_review_status": "rendered"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "A nuclear power plant is a giant kettle. Here's how.",
+      "caption": "A nuclear power plant|is a giant kettle.|Here's how.",
+      "speed": 1.1,
+      "subject": "plant hero: dome, cooling tower with rising plume, turbine hall; camera pushes in",
+      "explain": {
+        "understand": "the payoff first: a nuclear plant boils water",
+        "objects": "containment dome, cooling tower, plume, turbine hall",
+        "change": "camera pushes toward the dome; title swaps to the answer",
+        "cause": "EIA: reactors use heat from fission to boil water and produce steam",
+        "text": [
+          "How does a nuclear plant *make electricity?*",
+          "A giant *kettle*",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Inside, uranium atoms split. That's fission, and it releases heat.",
+      "caption": "Inside, uranium atoms|split.|That's fission,|and it releases heat.",
+      "speed": 1.14,
+      "subject": "close-up: neutron hits a uranium nucleus, it splits in two, yellow heat flash",
+      "explain": {
+        "understand": "fission: splitting a uranium atom releases heat",
+        "objects": "uranium nucleus, neutron, two fragments, yellow heat flash",
+        "change": "neutron flies in, nucleus splits, fragments fly apart, heat flashes",
+        "cause": "EIA Nuclear explained: a neutron strikes a uranium atom and splits it, releasing energy as heat; NRC: when atoms split apart, they release heat",
+        "text": [
+          "Step 1 · *Split atoms*",
+          "URANIUM ATOM",
+          "NEUTRON",
+          "HEAT",
+          "NOT TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Freed neutrons split more atoms... a chain reaction. Control rods soak up neutrons to keep it steady.",
+      "caption": "Freed neutrons|split more atoms...|a chain reaction.|Control rods soak up neutrons|to keep it steady.",
+      "speed": 1.14,
+      "subject": "freed neutrons fly into two more nuclei, which split; a control rod slides down and catches a neutron",
+      "explain": {
+        "understand": "the chain reaction and how it is controlled",
+        "objects": "nuclei, neutrons, control rod",
+        "change": "two more splits; a dark rod descends and a neutron stops in it",
+        "cause": "EIA: split releases more neutrons that strike other uranium atoms (chain reaction), which reactors control; NRC glossary: by absorbing neutrons, a control rod prevents further fissions",
+        "text": [
+          "*Chain* reaction",
+          "CONTROL ROD",
+          "NOT TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "That heat warms a sealed water loop, which boils a second loop into steam.",
+      "caption": "That heat warms|a sealed water loop,|which boils a second loop|into steam.",
+      "speed": 1.14,
+      "subject": "cutaway: reactor vessel with glowing fuel rods, orange sealed loop to the steam generator, white steam leaving the top",
+      "explain": {
+        "understand": "step 2: heat moves by a sealed water loop and boils a second loop",
+        "objects": "reactor vessel, fuel rods, orange loop with beads, steam generator, white steam pipe",
+        "change": "orange beads circulate; steam beads leave the steam generator",
+        "cause": "NRC PWR page: pressurized water in the primary loop carries heat to the steam generator, which vaporizes water in a secondary loop",
+        "text": [
+          "Step 2 · *Boil water*",
+          "REACTOR CORE",
+          "SEALED LOOP",
+          "STEAM",
+          "SIMPLIFIED · ONE REACTOR TYPE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Steam spins a turbine, which spins a generator. Electricity.",
+      "caption": "Steam spins a turbine,|which spins|a generator.|Electricity.",
+      "speed": 1.14,
+      "subject": "turbine blades spin, generator turns, yellow power arrow to a pylon",
+      "explain": {
+        "understand": "step 3: steam turns a turbine and a generator makes electricity",
+        "objects": "turbine with spinning blades, generator, power arrow, pylon",
+        "change": "blades spin up; arrow grows to the pylon",
+        "cause": "NRC PWR: steam turns the turbine generator, which produces electricity; EIA: the reactor provides heat to make steam, which drives a turbine that drives the generator",
+        "text": [
+          "Step 3 · *Spin*",
+          "TURBINE",
+          "GENERATOR",
+          "ELECTRICITY"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A condenser turns steam back to water, and it repeats.",
+      "caption": "A condenser turns steam|back to water,|and it repeats.",
+      "speed": 1.14,
+      "subject": "condenser with blue cooling water; water beads return to the steam generator; whole loop wide",
+      "explain": {
+        "understand": "step 4: the steam is condensed and reused",
+        "objects": "condenser, blue cooling-water pipe, return pipe, whole loop",
+        "change": "beads go from turbine to condenser and back; camera pulls wide",
+        "cause": "NRC PWR: unused steam is exhausted to the condenser, where it is condensed into water and pumped back; EIA: some plants use water from lakes, rivers or the ocean for cooling",
+        "text": [
+          "Step 4 · *Cool & repeat*",
+          "CONDENSER",
+          "COOLING WATER",
+          "BACK TO BOILER",
+          "SIMPLIFIED"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Coal plants boil water too. Nuclear makes the heat without burning anything.",
+      "caption": "Coal plants|boil water too.|Nuclear makes the heat|without burning anything.",
+      "speed": 1.14,
+      "subject": "two worlds: coal fire under a boiler with smoke vs a reactor core under an identical boiler; same steam, same turbine",
+      "explain": {
+        "understand": "the only difference is the heat source",
+        "objects": "coal boiler with flames and smoke, reactor boiler, two identical turbines",
+        "change": "both boilers send steam to spinning turbines; smoke only on the coal side",
+        "cause": "EIA: nearly all coal-fired plants use steam turbines; nuclear plants use steam turbines to produce electricity from fission; EIA: reactors do not produce air pollution or CO2 while operating",
+        "text": [
+          "Same steam, *different fire*",
+          "COAL: BURNS FUEL",
+          "NUCLEAR: SPLITS ATOMS",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "That's about 18% of U.S. electricity, and Meta signed deals to power AI data centers with it.",
+      "caption": "That's about 18%|of U.S. electricity,|and Meta signed deals|to power AI data centers with it.",
+      "speed": 1.14,
+      "subject": "to-scale bar of 100 with an 18-unit yellow segment; a data-center block connected to a small reactor dome",
+      "explain": {
+        "understand": "so-what: nuclear is part of the grid behind your outlets and the AI build-out",
+        "objects": "to-scale share bar, data center, dome, cable",
+        "change": "yellow 18% segment grows; cable lights from dome to data center",
+        "cause": "EIA: nuclear about 18% of U.S. utility-scale electricity generation in 2025 (WNA: 17% of total output); Meta newsroom Jun 3 2025 (Constellation Clinton, 20 years from 2027) and Utility Dive Jan 9 2026 (Oklo, Vistra, TerraPower, up to 6.6 GW by 2035)",
+        "text": [
+          "*18%* of U.S. power",
+          "Nuclear share of U.S. utility-scale electricity, 2025 · EIA",
+          "18%",
+          "AI DATA CENTER",
+          "Meta deals: Constellation (2025) · Oklo, Vistra, TerraPower (2026)",
+          "BAR TO SCALE · ART ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Split atoms, boiling water, spinning turbine. Follow for one bonus braincell per scroll.",
+      "caption": "Split atoms, boiling water,|spinning turbine.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.06,
+      "subject": "plant hero pulls back; plume rises; the three-step chain as labels",
+      "explain": {
+        "understand": "the image to remember: atoms -> water -> turbine",
+        "objects": "plant hero, plume",
+        "change": "camera pulls back; three chain labels pop in order",
+        "cause": "recap of NRC/EIA mechanism above",
+        "text": [
+          "Atoms → *steam* → spin",
+          "SPLIT ATOMS",
+          "BOILING WATER (on reactor)",
+          "SPINNING TURBINE",
+          "ILLUSTRATIVE"
+        ]
+      }
+    }
+  ]
+}

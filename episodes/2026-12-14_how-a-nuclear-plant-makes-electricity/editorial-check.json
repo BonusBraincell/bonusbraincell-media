@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "How does a nuclear power plant make electricity?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "112 narrated words"
+ ]
+}

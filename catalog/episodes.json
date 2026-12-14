@@ -878,6 +878,36 @@
       "ending_pattern": "image to remember (Open all night isn't busy all night.)",
       "environment": "studio3d",
       "narrator": "am_michael"
+    },
+    {
+      "id": "BB-20261214-039",
+      "date": "2026-12-14",
+      "title": "How does a nuclear power plant make electricity?",
+      "series": "How Does That Even Work?",
+      "premise_keywords": [
+        "nuclear power plant",
+        "fission",
+        "uranium",
+        "chain reaction",
+        "control rods",
+        "pressurized water reactor",
+        "steam generator",
+        "turbine",
+        "condenser",
+        "coal vs nuclear",
+        "18% of US electricity",
+        "Meta nuclear deals AI data centers"
+      ],
+      "mix_lane": "built",
+      "look": "studio3d",
+      "narrative_structure": "build_up_from_parts",
+      "animation_approach": "SYSTEM_CUTAWAY",
+      "secondary_approach": "TWO_WORLDS",
+      "cover_composition": "object_hero_landmark (dome + cooling tower with plume, question top)",
+      "opener_pattern": "payoff-first (EXP-11): A nuclear power plant is a giant kettle. Here's how.",
+      "ending_pattern": "image to remember (Split atoms, boiling water, spinning turbine.)",
+      "environment": "studio3d",
+      "narrator": "am_michael"
     }
   ]
 }
