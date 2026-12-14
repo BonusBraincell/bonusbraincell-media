@@ -20,6 +20,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-11 | The Fed raised rates. Why does your credit card care? | https://www.instagram.com/reel/Dg0KvN-hr5a/ | https://www.tiktok.com/@bonusbraincell/video/7718085375993974030 | https://www.youtube.com/watch?v=qGtoSd-EIE8 |
 | 2026-12-12 | How do airlines decide what your seat costs? | https://www.instagram.com/reel/Dg2uu62q3u9/ | https://www.tiktok.com/@bonusbraincell/video/7718454692648455438 | https://www.youtube.com/watch?v=PF04IyzNb_g |
 | 2026-12-13 | How does your bank make money off your deposits? | https://www.instagram.com/reel/Dg5VGYUBCaP/ | https://www.tiktok.com/@bonusbraincell/video/7718829347779497230 | https://www.youtube.com/watch?v=QIYfdA57-A4 |
+| 2026-12-14 | What caused the 2008 financial crisis? | https://www.instagram.com/reel/Dg8oxy7uFQ-/ | posted (link pending) | https://www.youtube.com/watch?v=fn7_vN10hJo |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |
