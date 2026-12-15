@@ -20,7 +20,8 @@ Hypothetical/illustrative items labeled on screen: S0 EXAMPLE (no prices), S2-S3
 
 ## Fact-check
 - Pass 1 (desk, before scripting): PASS. Not used: Investor.gov glossary (definition text missing on fetch); cepr.org (robots blocked). Avoided "risk-free"/"free money" (charter row caveat); no prices quoted.
-- Pass 2 (fresh agent, WebFetch only): see run log / post.json qa.fact_check.
+- Pass 2 (fresh general-purpose agent, WebFetch only, 8 URLs, all narration/on-screen/caption/description/X claims): PASS in round 1, 0 must-fix. Optional applied before the final render: S8 "A latte can't be shipped" -> "can't easily be shipped" (source: "can't be easily traded"); EXAMPLE tag added to the cover. Optional not applied: "first lasting cable" wording for 1866 ("crossed" judged accurate).
+- Verdict: PASS.
 
 ## Asset provenance (Vox map)
 Natural Earth 1:50m land and countries (public domain); Source Serif 4, Courier Prime, Anton (SIL Open Font License 1.1); Special Elite (Apache 2.0); all drawings (bales, ship, crates, latte, chart, columns) are original code (templates/vox). No photos, stock or image models.

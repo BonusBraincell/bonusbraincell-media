@@ -1,0 +1,223 @@
+{
+ "workflow": "vox",
+ "title": "What is arbitrage, and why does it keep prices honest?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261215-041",
+ "slot_date": "2026-12-15",
+ "slot": "A",
+ "scene_module": "vox_scenes.py",
+ "design_system": "vox",
+ "environment": "vox_map",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "curious",
+  "bpm": 94,
+  "peak_db": -30
+ },
+ "disclaimer": "Educational only, not financial advice.",
+ "record": {
+  "question": "What is arbitrage, and why does it keep prices honest?",
+  "audience_reason": "Most adults know 'buy low, sell high' but not why the same good tends to cost about the same wherever it can be shipped. So-what: arbitrage is part of why tradable goods you buy tend toward one price across markets, while local things like a latte don't. Repeatable insight: every price gap is a magnet for traders, and their trading closes it.",
+  "editorial_contribution": {
+   "type": "visual model + concrete historical example",
+   "statement": "We show arbitrage as a map mechanism: a labeled example gap between New York and Liverpool cotton, the trade pushing both prices together down to shipping and fees, then the real 1866 transatlantic telegraph test (Steinwender, AER 2018): once prices crossed by wire instead of a ten-day steamship, the New York-Liverpool cotton price gap got smaller and much steadier. Ends on the latte vs shipped goods contrast from the St. Louis Fed."
+  },
+  "narrative_structure": "mystery_resolved_through_evidence",
+  "animation_approach": "COUNTERFACTUAL_MODEL",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "Vox map of the North Atlantic (Natural Earth): New York and Liverpool tagged; two paper price columns over the cities move toward each other as a ship carries cotton across; the yellow gap shrinks to a grey SHIPPING + FEES block; a steamship crawls while a day counter ticks to 10; the 1866 cable draws Ireland to Newfoundland in mustard and pulses race along it; a paper chart card shows an illustrative before/after gap line (smaller, steadier); world map with crates converging on ONE PRICE while a latte cup stays local.",
+  "cover_composition": {
+   "type": "map_route",
+   "layout": "FIG card question top, Atlantic map with two cities and dashed route middle, ransom EASY PROFIT? bottom",
+   "environment": "vox_map",
+   "text_amount": "question + one ransom phrase",
+   "main_object": "New York-Liverpool route with two price tags"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: New York cheaper than Liverpool is a labeled example (CHEAPER/PRICIER, no prices); the price columns and gap chart are illustrative shapes, not data; the cable route is drawn Valentia (Ireland) to Heart's Content (Newfoundland), the 1866 landing points (IEEE milestone).",
+  "asset_provenance": "All visuals code-drawn with templates/vox (Natural Earth 1:50m public domain; Source Serif 4, Courier Prime, Anton SIL OFL 1.1; Special Elite Apache 2.0). Narration Kokoro af_sarah (Apache-2.0). Music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models; generic props, no logos.",
+  "similar_recent_episodes": [
+   "BB-20261213-038 Stocks now trade 23 hours a day (market mechanics; spreads within one venue at night, not cross-market price gaps)",
+   "BB-20261212-035 How do airlines decide what your seat costs? (pricing by one seller, not price convergence across markets)",
+   "BB-20261210-031 Why do gas prices rise fast but fall slowly? (retail price stickiness, no geography)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "Say cotton is cheaper in New York than in Liverpool. So why doesn't that easy profit last?",
+   "caption": "Say cotton is cheaper|in New York|than in Liverpool.|So why doesn't|that easy profit last?",
+   "speed": 1.14,
+   "subject": "hook map: New York and Liverpool with CHEAPER / PRICIER tags and cotton bales",
+   "explain": {
+    "understand": "the same good can have two prices in two places",
+    "objects": "North Atlantic map, New York and Liverpool tags, two cotton bale cutouts, price tags",
+    "change": "camera drifts across the Atlantic; tags pop on each city",
+    "cause": "example setup (labeled EXAMPLE)",
+    "text": [
+     "FIG. 01 Same cotton, two prices",
+     "CHEAPER",
+     "PRICIER",
+     "EXAMPLE",
+     "EASY PROFIT?"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Because grabbing it closes it. That's arbitrage: buy where it's cheap, sell where it's pricey.",
+   "caption": "Because grabbing it|closes it.|That's arbitrage:|buy where it's cheap,|sell where it's pricey.",
+   "speed": 1.14,
+   "subject": "a paper ship sails the dashed route New York to Liverpool; ARBITRAGE ransom",
+   "explain": {
+    "understand": "arbitrage = buying in the cheap market and selling in the dear one",
+    "objects": "route line, ship cutout, BUY / SELL tags",
+    "change": "route draws on, ship crosses, BUY and SELL tags pop",
+    "cause": "Nasdaq glossary: simultaneous buying and selling at two prices in two markets",
+    "text": [
+     "FIG. 02 Buy here, sell there",
+     "BUY",
+     "SELL",
+     "ARBITRAGE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Buying pushes the cheap price up. Selling pushes the high price down.",
+   "caption": "Buying pushes|the cheap price up.|Selling pushes|the high price down.",
+   "speed": 1.14,
+   "subject": "two price columns over the two cities move toward each other",
+   "explain": {
+    "understand": "the trade itself moves both prices",
+    "objects": "two price columns (New York low, Liverpool high), arrows",
+    "change": "New York column rises, Liverpool column falls",
+    "cause": "EHA: shipping raises demand and price in Chicago and supply in Liverpool, lowering price there",
+    "text": [
+     "FIG. 03 Prices meet",
+     "UP",
+     "DOWN",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "The gap shrinks until it barely covers shipping and fees.",
+   "caption": "The gap shrinks|until it barely covers|shipping and fees.",
+   "speed": 1.08,
+   "subject": "the yellow gap between the columns shrinks down to a grey SHIPPING + FEES block",
+   "explain": {
+    "understand": "the gap stops at the cost of moving the goods",
+    "objects": "gap bracket, shipping + fees block",
+    "change": "yellow gap shrinks until only the costs block is left",
+    "cause": "EHA: transport and transaction costs set the remaining gap",
+    "text": [
+     "FIG. 04 What's left",
+     "GAP",
+     "SHIPPING + FEES",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Traders need to see the gap. In the 1860s, news crossed by steamship... about ten days.",
+   "caption": "Traders need|to see the gap.|In the 1860s,|news crossed by steamship...|about ten days.",
+   "speed": 1.14,
+   "subject": "a steamship crawls across the map; a 10-day counter ticks",
+   "explain": {
+    "understand": "prices could only travel as fast as ships",
+    "objects": "ship cutout on route, day counter",
+    "change": "ship crosses slowly while the counter ticks to 10",
+    "cause": "Steinwender / AEA: news took about a ten-day voyage",
+    "text": [
+     "FIG. 05 News by boat",
+     "1860s",
+     "10 DAYS",
+     "DAY 1...10"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Then in 1866, a telegraph cable crossed the Atlantic. Prices arrived almost live.",
+   "caption": "Then in 1866,|a telegraph cable|crossed the Atlantic.|Prices arrived|almost live.",
+   "speed": 1.14,
+   "subject": "mustard cable line draws from Ireland to Newfoundland; flashes run along it",
+   "explain": {
+    "understand": "the telegraph made price news nearly instant",
+    "objects": "cable line Valentia to Heart's Content, signal pulses",
+    "change": "cable draws on, pulses race across",
+    "cause": "IEEE milestone: cable landed Heart's Content July 27 1866 from Valentia; Steinwender: near real-time communication",
+    "text": [
+     "FIG. 06 News by wire",
+     "1866",
+     "IRELAND",
+     "NEWFOUNDLAND"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "A study of cotton found the price gap got smaller... and much steadier.",
+   "caption": "A study of cotton found|the price gap got smaller...|and much steadier.",
+   "speed": 1.08,
+   "subject": "a paper chart: a jagged gap line before 1866, lower and calmer after",
+   "explain": {
+    "understand": "faster news made arbitrage work better: gap smaller and steadier",
+    "objects": "chart card with before/after line, 1866 divider",
+    "change": "line draws on: wild before 1866, calm after",
+    "cause": "Steinwender, AER 2018: mean and volatility of the price difference fell after the telegraph",
+    "text": [
+     "FIG. 07 After the cable",
+     "BEFORE",
+     "AFTER",
+     "SMALLER",
+     "STEADIER",
+     "ILLUSTRATIVE SHAPE \u00b7 STEINWENDER, AER 2018"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Today, goods that trade easily tend toward one price. A latte can't easily be shipped, so it doesn't.",
+   "caption": "Today, goods|that trade easily|tend toward one price.|A latte|can't easily be shipped,|so it doesn't.",
+   "speed": 1.14,
+   "subject": "world map: crates with arrows converge on one price tag; a latte cup stays put with a STAYS LOCAL tag",
+   "explain": {
+    "understand": "the law of one price applies to tradable goods, not to local services",
+    "objects": "world map, crate cutouts, one-price tag, latte cup cutout",
+    "change": "crates slide between continents and their tags merge; latte tag stays",
+    "cause": "St. Louis Fed: law of one price needs trade without barriers; a latte isn't easily traded",
+    "text": [
+     "FIG. 08 Today",
+     "ONE PRICE",
+     "STAYS LOCAL"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Every price gap is a magnet. Traders are the pull. Follow for one bonus braincell per scroll.",
+   "caption": "Every price gap|is a magnet.|Traders are the pull.|Follow for one|bonus braincell per scroll.",
+   "speed": 1.14,
+   "subject": "pull back to the Atlantic; ink circle around the gap; GAPS CLOSE ransom; disclaimer",
+   "explain": {
+    "understand": "the repeatable idea: gaps attract traders, and trading closes them",
+    "objects": "Atlantic map, both cities, ink circle",
+    "change": "camera pulls back, circle draws, ransom pops",
+    "cause": "summary of the mechanism above",
+    "text": [
+     "FIG. 09 The takeaway",
+     "GAPS CLOSE",
+     "Educational only, not financial advice."
+    ]
+   }
+  }
+ ]
+}
