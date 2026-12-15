@@ -936,6 +936,32 @@
    "ending_pattern": "number to repeat (Remember: 40 to 1.)",
    "environment": "studio3d",
    "narrator": "af_sarah"
+  },
+  {
+   "id": "BB-20261215-041",
+   "date": "2026-12-15",
+   "title": "What is arbitrage, and why does it keep prices honest?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "arbitrage",
+    "law of one price",
+    "price gap",
+    "New York Liverpool cotton",
+    "1866 transatlantic telegraph",
+    "Steinwender AER 2018",
+    "shipping and fees",
+    "latte not tradable"
+   ],
+   "mix_lane": "money",
+   "look": "vox",
+   "narrative_structure": "mystery_resolved_through_evidence",
+   "animation_approach": "COUNTERFACTUAL_MODEL",
+   "secondary_approach": "FOLLOW_THE_JOURNEY",
+   "cover_composition": "map_route (Atlantic map, NY CHEAPER / Liverpool PRICIER bales, ship on dashed route, FIG card question top, EASY PROFIT? ransom)",
+   "opener_pattern": "concrete scenario then question, EXP-11 control (Say cotton is cheaper in New York than in Liverpool. So why doesn't that easy profit last?)",
+   "ending_pattern": "image to remember (Every price gap is a magnet. Traders are the pull.)",
+   "environment": "vox_map",
+   "narrator": "af_sarah"
   }
  ]
 }
