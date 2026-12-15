@@ -1,0 +1,228 @@
+{
+  "workflow": "studio3d",
+  "title": "How does a Formula 1 car stick to the track?",
+  "series": "How Does That Even Work?",
+  "post_id": "BB-20261215-042",
+  "slot_date": "2026-12-15",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 96,
+    "peak_db": -30
+  },
+  "cover_title": "How does an F1 car *stick* to the track?",
+  "record": {
+    "question": "How does a Formula 1 car take corners so fast without sliding off?",
+    "audience_reason": "Most Americans have seen F1 (Netflix's Drive to Survive, the Las Vegas and Miami races) and wondered how the cars corner like that. The mechanism, faster air means lower pressure, is the same physics behind airplane wings and behind the drag that costs every driver fuel. So-what: a large roof box can cut a car's fuel economy by up to a quarter at interstate speeds (fueleconomy.gov). Repeatable insight: an F1 car's wings are airplane wings flipped upside down; air pushes it into the track, and that push is grip.",
+    "editorial_contribution": {
+      "type": "visual model + connection everyday <-> system",
+      "statement": "A code-built model of the whole chain: an airplane wing section flipped upside down with its arrow flipping from lift to downforce; streamlines with fast beads under the inverted wing and low/high pressure zones; a side cutaway of the floor as a second wing; glowing tire contact patches on the curve; a downforce column growing beside a car-weight column as speed counts to 93 mph (Mercedes figure for its pre-2026 car); the 2026 movable rear-wing flap trading drag for downforce; and a roof-box SUV paying the same drag bill at the pump."
+    },
+    "narrative_structure": "consequence_unfolding",
+    "animation_approach": "SYSTEM_CUTAWAY",
+    "secondary_approach": "SCALE_REVEAL",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). Stage H: generic open-wheel car (white body, blue sidepods, metal wings, dark tires, halo) driving around a circular track with a kerb. Stage W: a NACA 2412 wing section with a yellow arrow; it rolls 180 degrees so LIFT becomes DOWNFORCE; illustrative streamlines draw on, beads run faster under the inverted wing, a blue LOW zone below and orange HIGH zone above, the yellow arrow points down. Stage F: side cutaway of the car over the ground with air beads squeezing faster through the gap under the floor, a blue low-pressure slab and yellow arrows pulling the floor down. Back on stage H: yellow arrows over the wheels and glowing contact patches. Stage S: the car on a straight with streaming road stripes, a yellow DOWNFORCE column growing beside a white CAR WEIGHT column as the speed counts to 93 mph (Mercedes figure), then an orange drag arrow and the rear-wing flap opening flat (STRAIGHT MODE) and closing (CORNER MODE). Stage R: generic SUV with a roof box and an orange drag arrow, 'up to 25%' (fueleconomy.gov). Closing: car on the curve, camera pulls back.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question top (2-3 lines); F1 car large, low three-quarter front view on the curved track with yellow downforce arrows",
+      "environment": "studio3d",
+      "text_amount": "question (one starred word)",
+      "main_object": "Formula 1 car (generic)"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: wing and floor flows are qualitative illustrations (tagged ILLUSTRATIVE), not CFD; the car is a generic toy model with no team livery; the 93 mph = about 150 km/h figure is Mercedes-AMG F1's for its pre-2026 car (795 kg minimum-weight era) and is attributed on screen and in narration; 2026 active aero per F1.com (Jan 27 2026); roof-box range per fueleconomy.gov (DOE/EPA), with ORNL's 2014 study as second source.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). Generic car and SUV, no logos or liveries. No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261208-029 How do planes actually fly? (lift; this one is the inverted wing making downforce, plus tires, floor, drag and fuel cost)",
+      "BB-20261211-034 Why do hybrids get better mileage in city traffic? (cars and fuel; different mechanism: regenerative braking, not aerodynamics)",
+      "BB-20261214-039 How does a nuclear plant make electricity? (previous built-lane 3D; different structure build_up_from_parts)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "How does a Formula 1 car take corners this fast... without sliding off?",
+      "caption": "How does a Formula 1 car|take corners this fast...|without sliding off?",
+      "speed": 1.1,
+      "subject": "F1 car hero racing around a curve on a circular track; camera orbits low",
+      "explain": {
+        "understand": "the question: what holds an F1 car on the track in fast corners",
+        "objects": "F1 car (generic toy model), curved track, kerb",
+        "change": "car drives around the corner; camera orbits",
+        "cause": "(question)",
+        "text": [
+          "How does an F1 car *stick* to the track?",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "It's the air. Its wings are airplane wings, flipped upside down.",
+      "caption": "It's the air.|Its wings are airplane wings,|flipped upside down.",
+      "speed": 1.12,
+      "subject": "airliner-style wing section with a yellow LIFT arrow up, then the section rolls 180 degrees and the arrow points down",
+      "explain": {
+        "understand": "an F1 wing is an inverted airplane wing",
+        "objects": "wing section, arrow",
+        "change": "wing flips upside down; arrow flips from up (lift) to down",
+        "cause": "Racer: a race car wing is essentially an aircraft wing turned upside down; F1.com (McLaren): wings turned upside down to generate downforce instead of lift",
+        "text": [
+          "Wings, *upside down*",
+          "AIRPLANE: LIFT",
+          "F1: DOWNFORCE",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Air speeds up under the wing, so pressure there drops. Higher pressure on top pushes down. That's downforce.",
+      "caption": "Air speeds up under the wing,|so pressure there drops.|Higher pressure on top|pushes down.|That's downforce.",
+      "speed": 1.14,
+      "subject": "streamlines draw on around the inverted wing; fast beads underneath; blue LOW zone below, orange HIGH zone above, yellow arrow down",
+      "explain": {
+        "understand": "faster air under the wing means lower pressure below; higher pressure above pushes the wing down",
+        "objects": "inverted wing section, streamlines, beads, low/high pressure zones, yellow downforce arrow",
+        "change": "lines draw on, beads run faster below, zones pop, arrow grows down",
+        "cause": "Racer: low pressure underneath the wing, higher pressure above, a downward force; USC Illumin: the difference in airflow speeds changes air pressure",
+        "text": [
+          "*Downforce*",
+          "FASTER AIR",
+          "LOW PRESSURE",
+          "HIGH PRESSURE",
+          "DOWNFORCE",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The floor works the same way, sucking the car toward the track.",
+      "caption": "The floor works|the same way,|sucking the car|toward the track.",
+      "speed": 1.12,
+      "subject": "side cutaway of the car: air beads rush through the narrow gap under the floor, blue low-pressure slab under it, yellow arrows pull the floor down",
+      "explain": {
+        "understand": "the car's floor is a giant wing: fast air beneath it makes low pressure that pulls the car down",
+        "objects": "car side view, floor, air beads above and below, low-pressure slab, yellow arrows",
+        "change": "beads speed up under the floor; low zone appears; arrows pop down",
+        "cause": "Racer (ground effect): air through the gap under the car speeds up; low pressure pulls the car toward the track; USC Illumin: the increase in speed beneath the car decreases the pressure",
+        "text": [
+          "The *floor* is a wing too",
+          "FAST AIR UNDER THE FLOOR",
+          "LOW PRESSURE",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "That push presses the tires into the track. More grip... faster corners.",
+      "caption": "That push presses the tires|into the track.|More grip...|faster corners.",
+      "speed": 1.1,
+      "subject": "back on the curve: yellow arrows press down on the car, tire contact patches glow yellow, car keeps its line through the corner",
+      "explain": {
+        "understand": "downforce adds load on the tires, which adds grip for cornering",
+        "objects": "F1 car on the curve, yellow arrows above wheels, glowing contact patches",
+        "change": "arrows push down, patches glow, car holds the corner",
+        "cause": "Racer: downforce increases the tires' contact patch load, which increases the maximum grip available for cornering",
+        "text": [
+          "Push down = *grip*",
+          "MORE GRIP",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "It grows with speed. On Mercedes' pre-2026 car, at about 93 miles an hour, downforce roughly matched its weight.",
+      "caption": "It grows with speed.|On Mercedes' pre-2026 car,|at about 93 miles an hour,|downforce roughly matched|its weight.",
+      "speed": 1.24,
+      "subject": "car on a straight with road stripes streaming; a yellow downforce column grows beside a white car-weight column until they match",
+      "explain": {
+        "understand": "downforce rises with speed; on Mercedes' pre-2026 car, around 93 mph it roughly matched the car's weight",
+        "objects": "car, moving road stripes, yellow DOWNFORCE column, white CAR WEIGHT column, speed readout",
+        "change": "speed counts up to 93 mph; yellow column grows to match the white one",
+        "cause": "Mercedes-AMG F1: at around 150 km/h the car makes as much downforce as it weighs",
+        "text": [
+          "Faster = *more push*",
+          "DOWNFORCE",
+          "CAR WEIGHT",
+          "93 MPH",
+          "Mercedes-AMG F1, pre-2026 car: about 150 km/h (93 mph)",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The catch is drag, which slows you down. So 2026 cars open their wings on straights, then close them for corners.",
+      "caption": "The catch is drag,|which slows you down.|So 2026 cars open their wings|on straights,|then close them for corners.",
+      "speed": 1.2,
+      "subject": "orange drag arrow behind the car; the rear-wing flap opens flat (STRAIGHT MODE) and the drag arrow shrinks, then closes steep (CORNER MODE)",
+      "explain": {
+        "understand": "downforce costs drag; 2026 F1 cars move wing elements to trade between them",
+        "objects": "car, orange drag arrow, movable rear-wing flap",
+        "change": "flap opens flat, drag arrow shrinks; flap closes, arrow grows",
+        "cause": "F1.com (Jan 27 2026): movable front and rear wing elements; open = less drag and downforce (Straight Mode); closed = downforce for corners (Corner Mode)",
+        "text": [
+          "The catch: *drag*",
+          "DRAG",
+          "STRAIGHT MODE",
+          "CORNER MODE",
+          "2026 F1 rules",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Your car pays for drag too. A big roof box can cut fuel economy up to a quarter at interstate speeds.",
+      "caption": "Your car pays for drag too.|A big roof box|can cut fuel economy|up to a quarter|at interstate speeds.",
+      "speed": 1.18,
+      "subject": "generic SUV with a roof box on a moving road; orange drag arrow; big 'up to 25%' number",
+      "explain": {
+        "understand": "the same drag costs everyday drivers fuel",
+        "objects": "generic SUV, roof cargo box, orange drag arrow, road stripes",
+        "change": "roof box pops on, drag arrow grows, number pops",
+        "cause": "fueleconomy.gov (DOE/EPA): a large, blunt roof-top cargo box can reduce fuel economy 10%-25% at Interstate speeds (65-75 mph)",
+        "text": [
+          "Your car pays for *drag*",
+          "ROOF BOX",
+          "DRAG",
+          "up to 25%",
+          "less fuel economy at 65-75 mph · fueleconomy.gov",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Faster air, lower pressure, more grip. Follow for one bonus braincell per scroll.",
+      "caption": "Faster air, lower pressure,|more grip.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.08,
+      "subject": "car hero on the curve, yellow arrows pressing it down, camera pulls back",
+      "explain": {
+        "understand": "the image to remember: faster air -> lower pressure -> more grip",
+        "objects": "car on the curve, yellow arrows",
+        "change": "camera pulls back; three chain labels pop",
+        "cause": "recap of the sourced mechanism above",
+        "text": [
+          "Air → *grip*",
+          "FASTER AIR",
+          "LOWER PRESSURE",
+          "MORE GRIP",
+          "ILLUSTRATIVE"
+        ]
+      }
+    }
+  ]
+}

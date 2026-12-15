@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "How does a Formula 1 car stick to the track?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "140 narrated words"
+ ]
+}

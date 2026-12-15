@@ -962,6 +962,33 @@
    "ending_pattern": "image to remember (Every price gap is a magnet. Traders are the pull.)",
    "environment": "vox_map",
    "narrator": "af_sarah"
+  },
+  {
+   "id": "BB-20261215-042",
+   "date": "2026-12-15",
+   "title": "How does a Formula 1 car stick to the track?",
+   "series": "How Does That Even Work?",
+   "premise_keywords": [
+    "F1 downforce",
+    "inverted wing",
+    "faster air lower pressure",
+    "ground effect floor",
+    "tire grip cornering",
+    "Mercedes 150 km/h equals weight (pre-2026)",
+    "drag",
+    "2026 active aero Straight Mode Corner Mode",
+    "roof box fuel economy 10-25%"
+   ],
+   "mix_lane": "built",
+   "look": "studio3d",
+   "narrative_structure": "consequence_unfolding",
+   "animation_approach": "SYSTEM_CUTAWAY",
+   "secondary_approach": "SCALE_REVEAL",
+   "cover_composition": "object_hero_vehicle (F1 car on a curved track with yellow downforce arrows, question top)",
+   "opener_pattern": "question/tension, EXP-11 control (How does a Formula 1 car take corners this fast... without sliding off?)",
+   "ending_pattern": "image to remember (Faster air, lower pressure, more grip.)",
+   "environment": "studio3d",
+   "narrator": "am_fenrir"
   }
  ]
 }
