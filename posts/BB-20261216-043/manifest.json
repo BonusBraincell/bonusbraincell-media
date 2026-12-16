@@ -24,5 +24,23 @@
  "pinned_comment": "Ever been offered startup stock? Now you know why the percentage shrinks each round. What money mechanism should we explain next?",
  "is_ai_generated": true,
  "package_folder": "Published/2026-12-16_BB-20261216-043_series-a-b-c-funding",
- "published": null
+ "published": {
+  "instagram": {
+   "url": "https://www.instagram.com/reel/DhBDUnsBXpU/",
+   "external_id": "18430960219157209",
+   "timestamp": "2026-12-16T11:41-05:00",
+   "pinned_comment_id": "18392161828239935"
+  },
+  "tiktok": {
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7719942223499939085",
+   "external_id": "7719942223499939085",
+   "timestamp": "2026-12-16T11:41-05:00"
+  },
+  "youtube": {
+   "url": "https://www.youtube.com/watch?v=AXwdRFokzpk",
+   "external_id": "AXwdRFokzpk",
+   "timestamp": "2026-12-16T11:41-05:00",
+   "youtube_playlist": "pending_rob"
+  }
+ }
 }
