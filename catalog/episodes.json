@@ -1015,6 +1015,32 @@
    "ending_pattern": "consequence reveal + image to remember (employee pool edges past founders by Series C; Thinner slice, bigger pie.)",
    "environment": "studio3d",
    "narrator": "am_fenrir"
+  },
+  {
+   "id": "BB-20261216-044",
+   "date": "2026-12-16",
+   "title": "Prices fell in November. So why is inflation still 3.7%?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "November 2026 CPI -0.1% month",
+    "inflation 3.7% 12-month",
+    "year-over-year vs month-over-month",
+    "price level staircase",
+    "$100 basket -> $103.70 (BLS index)",
+    "gasoline -8.6% month +22.2% year",
+    "disinflation vs deflation",
+    "next CPI Jan 13 2027"
+   ],
+   "mix_lane": "news",
+   "look": "studio3d",
+   "narrative_structure": "myth_then_mechanism",
+   "animation_approach": "TWO_WORLDS",
+   "secondary_approach": "SCALE_REVEAL",
+   "cover_composition": "object_hero (12-step price staircase climbing to the right, yellow cart on the top step, orange dip step, question top)",
+   "opener_pattern": "payoff-first (EXP-11): The inflation rate measures a year, not a month. Here's why.",
+   "ending_pattern": "image to remember (One month is a step. Inflation is the staircase.)",
+   "environment": "studio3d",
+   "narrator": "af_nova"
   }
  ]
 }

@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Prices fell in November. So why is inflation still 3.7%?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "110 narrated words"
+ ]
+}
