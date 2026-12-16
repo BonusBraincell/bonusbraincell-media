@@ -1,0 +1,136 @@
+1
+00:00:00,620 --> 00:00:02,068
+Series A isn't a loan.
+
+2
+00:00:02,068 --> 00:00:04,081
+It's a slice. Here's how.
+
+3
+00:00:04,251 --> 00:00:05,250
+The founders start out
+
+4
+00:00:05,250 --> 00:00:06,363
+owning the whole pie.
+
+5
+00:00:06,533 --> 00:00:07,833
+At Series A, B and C,
+
+6
+00:00:07,833 --> 00:00:08,988
+investors pay cash
+
+7
+00:00:08,988 --> 00:00:10,438
+for brand-new shares.
+
+8
+00:00:10,608 --> 00:00:11,523
+The pie grows,
+
+9
+00:00:11,523 --> 00:00:13,261
+so every old slice gets thinner.
+
+10
+00:00:13,261 --> 00:00:14,417
+That's dilution.
+
+11
+00:00:14,587 --> 00:00:16,984
+Per Carta, the median founding team
+
+12
+00:00:16,984 --> 00:00:18,972
+owns about 56% after seed...
+
+13
+00:00:18,972 --> 00:00:20,818
+and 36% after Series A.
+
+14
+00:00:20,988 --> 00:00:21,785
+Why say yes?
+
+15
+00:00:21,785 --> 00:00:23,024
+Each round should come
+
+16
+00:00:23,024 --> 00:00:24,680
+at a higher price per share.
+
+17
+00:00:24,850 --> 00:00:25,576
+A thinner slice
+
+18
+00:00:25,576 --> 00:00:26,303
+of a bigger pie
+
+19
+00:00:26,303 --> 00:00:27,283
+can be worth more.
+
+20
+00:00:27,453 --> 00:00:28,599
+But if growth stalls,
+
+21
+00:00:28,599 --> 00:00:29,661
+the price can drop.
+
+22
+00:00:29,661 --> 00:00:30,915
+That's a down round.
+
+23
+00:00:31,085 --> 00:00:32,969
+In a law firm's example,
+
+24
+00:00:32,969 --> 00:00:34,539
+the same $5 million
+
+25
+00:00:34,539 --> 00:00:36,824
+leaves founders 25%, not 40.
+
+26
+00:00:36,994 --> 00:00:38,056
+Got startup stock?
+
+27
+00:00:38,056 --> 00:00:39,030
+This is the math
+
+28
+00:00:39,030 --> 00:00:40,242
+behind your slice.
+
+29
+00:00:40,412 --> 00:00:41,872
+By Series C, Carta finds
+
+30
+00:00:41,872 --> 00:00:43,868
+the median employee pool edges past
+
+31
+00:00:43,868 --> 00:00:45,576
+the founding team's stake.
+
+32
+00:00:45,746 --> 00:00:47,239
+Thinner slice, bigger pie.
+
+33
+00:00:47,239 --> 00:00:48,172
+Follow for one
+
+34
+00:00:48,172 --> 00:00:49,862
+bonus braincell per scroll.
+

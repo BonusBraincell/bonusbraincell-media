@@ -989,6 +989,32 @@
    "ending_pattern": "image to remember (Faster air, lower pressure, more grip.)",
    "environment": "studio3d",
    "narrator": "am_fenrir"
+  },
+  {
+   "id": "BB-20261216-043",
+   "date": "2026-12-16",
+   "title": "How do startups raise money in Series A, B and C?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "Series A B C",
+    "startup funding rounds",
+    "equity not debt",
+    "dilution",
+    "founder ownership Carta 56% 36%",
+    "price per share",
+    "down round DLA Piper example",
+    "employee option pool 16.8% vs founders 16.1%"
+   ],
+   "mix_lane": "money",
+   "look": "studio3d",
+   "narrative_structure": "build_up_from_parts",
+   "animation_approach": "DATA_STORY",
+   "secondary_approach": "TWO_WORLDS",
+   "cover_composition": "object_hero (company pie with a white slice lifted toward a green cash stack, payoff headline top)",
+   "opener_pattern": "payoff-first (EXP-11): Series A isn't a loan. It's a slice. Here's how.",
+   "ending_pattern": "consequence reveal + image to remember (employee pool edges past founders by Series C; Thinner slice, bigger pie.)",
+   "environment": "studio3d",
+   "narrator": "am_fenrir"
   }
  ]
 }
