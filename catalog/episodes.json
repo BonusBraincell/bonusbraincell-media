@@ -1041,6 +1041,33 @@
    "ending_pattern": "image to remember (One month is a step. Inflation is the staircase.)",
    "environment": "studio3d",
    "narrator": "af_nova"
+  },
+  {
+   "id": "BB-20261217-045",
+   "date": "2026-12-17",
+   "title": "What does a leveraged buyout actually do?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "leveraged buyout",
+    "LBO",
+    "private equity",
+    "60-90% debt (Kaplan & Stromberg 2009)",
+    "target company repays the debt (Banque de France)",
+    "median hold ~6 years",
+    "$100M example 30/70, paydown to 30 -> stake 70",
+    "fixed loan payments vs falling sales",
+    "EA $55B take-private, $20B debt financing (Aug 2026)"
+   ],
+   "mix_lane": "money",
+   "look": "studio3d",
+   "narrative_structure": "calculation_reveal",
+   "animation_approach": "FOLLOW_THE_JOURNEY",
+   "secondary_approach": "DATA_STORY",
+   "cover_composition": "object_hero (office building beside a 10-brick tower: 7 blue LOAN, 3 yellow FUND; question top)",
+   "opener_pattern": "tension/question, EXP-11 control (Private equity buys companies with mostly borrowed money. So who repays the loan?)",
+   "ending_pattern": "image to remember (Their money, the company's loan.)",
+   "environment": "studio3d",
+   "narrator": "af_nova"
   }
  ]
 }

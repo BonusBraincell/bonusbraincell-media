@@ -1,0 +1,240 @@
+{
+  "workflow": "studio3d",
+  "title": "What does a leveraged buyout actually do?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261217-045",
+  "slot_date": "2026-12-17",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "They borrowed to buy it. Who pays off the *loan*?",
+  "disclaimer": "Educational only, not financial advice.",
+  "record": {
+    "question": "What does a leveraged buyout actually do?",
+    "audience_reason": "Private-equity buyouts are in the news constantly (EA, the maker of Madden and EA Sports FC, went private in August 2026 in the largest PE-funded buyout ever) and own many brands, stores and employers people deal with. So-what: when a company you work for or buy from is bought this way, it carries the debt, and those payments don't shrink in a bad year. Repeatable insight: in an LBO the fund's money buys the company, but the company repays the loan.",
+    "editorial_contribution": {
+      "type": "labeled hypothetical",
+      "statement": "A to-scale 10-brick price tower ($10M a brick) for a labeled $100M buyout: 3 yellow fund bricks over 7 blue loan bricks (inside Kaplan & Strömberg's 60-90% debt range); the loan bricks land on the company's roof and are paid down by the company's own cash over the study's ~6-year median hold, then the same $100M sale turns the fund's $30M into $70M; a fixed orange payment arrow vs a shrinking sales arrow shows the risk; EA's real deal ($55B, $20B debt) as to-scale columns."
+    },
+    "narrative_structure": "calculation_reveal",
+    "animation_approach": "FOLLOW_THE_JOURNEY",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). Hero stage: a white office building with a window grid beside a price tower of 10 bricks (7 blue loan, 3 yellow fund). The blue bricks lift onto the building's roof (the company carries the loan); green coins stream up from the building and the roof bricks vanish one by one as a year counter runs to 6. Tower stage: 10 bricks drop in to scale ($10M each), a yellow bracket marks the 60-90% debt range, then four blue bricks turn yellow (loan $70M -> $30M, fund's stake $30M -> $70M at the same $100M price). Catch: a green sales arrow shrinks while the orange loan-payment arrow holds its size. EA stage: a generic controller and to-scale $55B vs $20B columns.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question headline top (3 lines); building with the blue loan-brick tower and yellow fund bricks large in frame",
+      "environment": "studio3d",
+      "text_amount": "headline (one starred word)",
+      "main_object": "company building + loan bricks"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: $100M / $30M / $70M and the paydown to $30M over six years are a labeled example (no interest, fees or value change modeled); 'same price' assumption shown on screen; brick tower is to scale ($10M per brick); building and arrows illustrative; EA columns to scale ($55B enterprise value, $20B committed debt financing).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic controller model (no brand marks, no logos); narration Kokoro af_nova (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261216-043 How do startups raise money in Series A, B and C? (equity rounds that dilute; this is debt-financed control of a mature company)",
+      "BB-20261214-040 What caused the 2008 financial crisis? (leverage in banks; this is leverage on one company)",
+      "BB-20261213-037 How does your bank make money off your deposits? (lending spread; different mechanism)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Private equity buys companies with mostly borrowed money. So who repays the loan?",
+      "caption": "Private equity buys companies|with mostly borrowed money.|So who repays the loan?",
+      "speed": 1.14,
+      "subject": "a white office building beside a price tower of 10 bricks: 7 blue (loan) under 3 yellow (fund)",
+      "explain": {
+        "understand": "the question: a buyout is paid for mostly with debt, so who repays it?",
+        "objects": "company building, brick tower (blue loan bricks, yellow fund bricks)",
+        "change": "camera drifts around the building and tower",
+        "cause": "Kaplan & Stromberg 2009: buyouts typically financed with 60 to 90 percent debt",
+        "text": [
+          "Who pays off the *loan*?",
+          "LOAN",
+          "FUND",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The company it bought. That's a leveraged buyout.",
+      "caption": "The company it bought.|That's a leveraged buyout.",
+      "speed": 1.1,
+      "subject": "the blue loan bricks lift off the tower and land on the building's roof; the yellow fund bricks step aside",
+      "explain": {
+        "understand": "in a leveraged buyout the bought company ends up repaying the borrowing",
+        "objects": "building, blue loan bricks, yellow fund bricks",
+        "change": "loan bricks move onto the company's roof",
+        "cause": "Banque de France (Nov 2025): the debt's costs are repaid by dividends paid out by the target company",
+        "text": [
+          "The *company* repays it",
+          "LEVERAGE = DEBT",
+          "LOAN",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Example: a 100 million dollar company. The fund puts in 30, lenders 70.",
+      "caption": "Example:|a 100 million dollar company.|The fund puts in 30,|lenders 70.",
+      "speed": 1.16,
+      "subject": "10 bricks drop into a tower, $10M each: 3 yellow (fund) then 7 blue (lenders)",
+      "explain": {
+        "understand": "labeled example: $100M price = $30M fund equity + $70M debt",
+        "objects": "10-brick tower to scale, $10M per brick",
+        "change": "bricks drop in: yellow 3, then blue 7",
+        "cause": "labeled hypothetical inside Kaplan & Stromberg's 60-90% debt range",
+        "text": [
+          "Example: a *$100M* buyout",
+          "FUND $30M",
+          "LENDERS $70M",
+          "EXAMPLE NUMBERS · $10M PER BRICK"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "A classic study says buyouts typically run 60 to 90 percent debt.",
+      "caption": "A classic study says|buyouts typically run|60 to 90 percent debt.",
+      "speed": 1.16,
+      "subject": "a yellow bracket spans bricks 6 to 9 of the tower; big 60-90% DEBT",
+      "explain": {
+        "understand": "real range: typical buyouts are 60 to 90 percent debt",
+        "objects": "brick tower, bracket from 60% to 90% height",
+        "change": "bracket grows over the debt bricks",
+        "cause": "Kaplan & Stromberg, Journal of Economic Perspectives 23(1), 2009: 'typically financed with 60 to 90 percent debt'",
+        "text": [
+          "Typically *60-90% debt*",
+          "60-90% DEBT",
+          "Kaplan & Strömberg, J. Econ. Perspectives, 2009"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Then the company's own cash pays that loan down, year after year.",
+      "caption": "Then the company's own cash|pays that loan down,|year after year.",
+      "speed": 1.16,
+      "subject": "green coins rise from the building to the roof bricks; bricks vanish one at a time; year counter ticks",
+      "explain": {
+        "understand": "the company's cash flow services and repays the debt over time",
+        "objects": "building, roof loan bricks, green coins, year counter",
+        "change": "coins flow up, loan bricks disappear one by one",
+        "cause": "Banque de France: repaid by the target's dividends; Chicago Booth Review: pressure to make regular interest and principal payments",
+        "text": [
+          "The company *pays it down*",
+          "CASH",
+          "LOAN",
+          "YEAR 1-6",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "In that study, the median hold was about six years.",
+      "caption": "In that study,|the median hold|was about six years.",
+      "speed": 1.12,
+      "subject": "counter reaches YEAR 6; three loan bricks remain on the roof",
+      "explain": {
+        "understand": "funds typically own the company for years, then sell",
+        "objects": "building, 3 remaining loan bricks, counter",
+        "change": "last brick vanishes, counter lands on 6",
+        "cause": "Kaplan & Stromberg 2009: median holding period roughly six years",
+        "text": [
+          "About *six years*",
+          "~6 YEARS",
+          "Kaplan & Strömberg, J. Econ. Perspectives, 2009"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Sell at the same 100 million with 30 still owed, and the fund's 30 is worth 70.",
+      "caption": "Sell at the same 100 million|with 30 still owed,|and the fund's 30|is worth 70.",
+      "speed": 1.16,
+      "subject": "back at the tower: 7 blue bricks turn into 4 more yellow; 3 blue stay; $30M -> $70M",
+      "explain": {
+        "understand": "paying down debt shifts value from lenders to the owner, even at the same sale price",
+        "objects": "10-brick tower, 3 blue + 7 yellow",
+        "change": "four blue bricks turn yellow, bottom to top",
+        "cause": "arithmetic of the labeled example: $100M - $30M debt = $70M equity",
+        "text": [
+          "Same price, *bigger stake*",
+          "$30M -> $70M",
+          "LOAN LEFT $30M",
+          "SAME $100M PRICE · EXAMPLE NUMBERS"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The catch? Loan payments don't shrink when sales do.",
+      "caption": "The catch?|Loan payments don't shrink|when sales do.",
+      "speed": 1.1,
+      "subject": "at the building: the green sales arrow shrinks; the orange loan-payment arrow stays the same size",
+      "explain": {
+        "understand": "debt payments stay due even in a bad year, which is the risk",
+        "objects": "building, green arrow in (sales), orange arrow out (loan payments)",
+        "change": "green arrow shrinks, orange arrow unchanged",
+        "cause": "Chicago Booth Review / Kaplan & Stromberg: managers must make regular interest and principal payments",
+        "text": [
+          "The *catch*",
+          "SALES",
+          "LOAN PAYMENTS",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "EA, the Madden maker, went private in a buyout in August: 55 billion dollars, 20 of it borrowed.",
+      "caption": "EA, the Madden maker,|went private in a buyout in August:|55 billion dollars,|20 of it borrowed.",
+      "speed": 1.18,
+      "subject": "a generic game controller on a plinth; to-scale columns: $55B deal (white) and $20B debt (blue)",
+      "explain": {
+        "understand": "a real, recent example: EA's take-private",
+        "objects": "generic game controller, two to-scale columns",
+        "change": "columns rise: $55B then $20B",
+        "cause": "EA release Sept 29 2025 ($55B enterprise value, $20B JPMorgan debt financing committed); EA Aug 4 2026 (closed); AP Aug 2026 (largest-ever for a buyout funded by private equity; $20B in debt financing)",
+        "text": [
+          "EA went *private*",
+          "$55B DEAL",
+          "$20B DEBT FINANCING",
+          "BIGGEST PE-FUNDED BUYOUT EVER (AP)",
+          "EA (Sept 29, 2025; Aug 4, 2026) · AP"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Their money, the company's loan. Follow for one bonus braincell per scroll.",
+      "caption": "Their money,|the company's loan.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.12,
+      "subject": "hero again: loan bricks on the roof, yellow fund bricks beside; camera pulls back",
+      "explain": {
+        "understand": "image to remember: the fund's money, the company's loan",
+        "objects": "building, roof loan bricks, fund bricks",
+        "change": "camera pulls back",
+        "cause": "recap",
+        "text": [
+          "Their money. *The company's loan.*",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}
