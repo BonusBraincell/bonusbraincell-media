@@ -23,6 +23,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-14 | What caused the 2008 financial crisis? | https://www.instagram.com/reel/Dg8oxy7uFQ-/ | posted (link pending) | https://www.youtube.com/watch?v=fn7_vN10hJo |
 | 2026-12-15 | What is arbitrage, and why does it keep prices honest? | https://www.instagram.com/reel/Dg-bk8wRTC9/ | https://www.tiktok.com/@bonusbraincell/video/7719564598344453389 | https://www.youtube.com/watch?v=N57GKsjW8E4 |
 | 2026-12-16 | How do startups raise money in Series A, B and C? | https://www.instagram.com/reel/DhBDUnsBXpU/ | https://www.tiktok.com/@bonusbraincell/video/7719942223499939085 | https://www.youtube.com/watch?v=AXwdRFokzpk |
+| 2026-12-16 | Prices fell in November. So why is inflation still 3.7%? | https://www.instagram.com/reel/DhB2rI0xPuq/ | https://www.tiktok.com/@bonusbraincell/video/7720057765313498382 | https://www.youtube.com/watch?v=LPH0OeYH5B4 |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |
