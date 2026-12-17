@@ -1,0 +1,120 @@
+1
+00:00:00,600 --> 00:00:02,107
+Every light you switch on
+
+2
+00:00:02,107 --> 00:00:03,322
+needs a power plant
+
+3
+00:00:03,322 --> 00:00:04,537
+to make a bit more.
+
+4
+00:00:04,537 --> 00:00:06,183
+How does the grid keep up?
+
+5
+00:00:06,333 --> 00:00:07,820
+It watches one number:
+
+6
+00:00:07,820 --> 00:00:09,148
+60 cycles a second.
+
+7
+00:00:09,148 --> 00:00:10,902
+Generators spin in lockstep
+
+8
+00:00:10,902 --> 00:00:11,895
+to hold it.
+
+9
+00:00:12,045 --> 00:00:13,780
+Use more than plants make,
+
+10
+00:00:13,780 --> 00:00:15,081
+and the gap drains
+
+11
+00:00:15,081 --> 00:00:16,707
+those spinning machines.
+
+12
+00:00:16,707 --> 00:00:18,749
+They slow... the 60 dips.
+
+13
+00:00:18,899 --> 00:00:20,582
+So grid operators add power
+
+14
+00:00:20,582 --> 00:00:22,487
+or cut demand to pull it back.
+
+15
+00:00:22,637 --> 00:00:23,860
+February 2021:
+
+16
+00:00:23,860 --> 00:00:25,570
+a winter storm knocked
+
+17
+00:00:25,570 --> 00:00:28,075
+almost half of Texas's power supply
+
+18
+00:00:28,075 --> 00:00:29,021
+offline.
+
+19
+00:00:29,171 --> 00:00:31,378
+The 60 sank. Within minutes,
+
+20
+00:00:31,378 --> 00:00:33,336
+more plants would trip off.
+
+21
+00:00:33,486 --> 00:00:35,902
+So operators cut power on purpose:
+
+22
+00:00:35,902 --> 00:00:37,352
+rolling blackouts,
+
+23
+00:00:37,352 --> 00:00:39,495
+the biggest in U.S. history.
+
+24
+00:00:39,645 --> 00:00:40,828
+Millions went dark,
+
+25
+00:00:40,828 --> 00:00:41,775
+some for days.
+
+26
+00:00:41,775 --> 00:00:42,958
+But a full collapse
+
+27
+00:00:42,958 --> 00:00:44,515
+is far harder to restart.
+
+28
+00:00:44,665 --> 00:00:45,890
+Rolling blackouts
+
+29
+00:00:45,890 --> 00:00:48,072
+protect the 60. Follow for one
+
+30
+00:00:48,072 --> 00:00:49,919
+bonus braincell per scroll.
+

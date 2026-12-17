@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "How does the power grid keep your lights on?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "127 narrated words"
+ ]
+}
