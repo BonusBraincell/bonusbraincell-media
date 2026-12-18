@@ -1,0 +1,224 @@
+{
+ "workflow": "vox",
+ "title": "Why was AOL-Time Warner such a disaster?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261218-047",
+ "slot_date": "2026-12-18",
+ "slot": "A",
+ "scene_module": "vox_scenes.py",
+ "design_system": "vox",
+ "environment": "vox_desk",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "tense",
+  "bpm": 90,
+  "peak_db": -30
+ },
+ "disclaimer": "Educational only, not financial advice.",
+ "record": {
+  "question": "Why was AOL-Time Warner such a disaster?",
+  "audience_reason": "Most adults have heard AOL-Time Warner called the worst merger ever but not how it went wrong. So-what: companies still buy each other with their own stock; if you own the buyer's shares (directly or through a fund), your slice is part of the price, and a high stock price can hide what a deal really costs. Repeatable insight: pay with high-priced shares and the bill can arrive later as a write-down.",
+  "editorial_contribution": {
+   "type": "visual model + resolved contradiction",
+   "statement": "We trace one paper trail on a Vox desk: the Jan 2000 deal paid in AOL shares, to-scale market values ($163B vs $83B) that gave AOL's owners 55%, a labeled model of goodwill as the extra paid above the assets, the 2002 Form 10-K's $98.696B net loss line, and the 2009 spin-off; then we connect it to the viewer as a shareholder whose slice pays in a stock deal."
+  },
+  "narrative_structure": "countdown_or_timeline",
+  "animation_approach": "VISUAL_CASE_FILE",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "Vox desk paper trail: AOL and TIME WARNER name cards with stock certificates sliding between them; to-scale market-value bars; a 55/45 split bar; a price bar where the yellow GOODWILL block sits above grey ASSETS; a WRITTEN DOWN rubber stamp crushes the goodwill; a typed Form 10-K page with the real net-loss line highlighted; a dashed cut splits the joined card in 2009; the viewer's pie slice thins as new shares print and certificates flip into a bill.",
+  "cover_composition": {
+   "type": "document_still_life",
+   "layout": "FIG card question top; AOL card handing a certificate stack to a TIME WARNER card middle; ransom $98.7 BILLION LOSS bottom",
+   "environment": "vox_desk",
+   "text_amount": "question + one ransom phrase",
+   "main_object": "two company cards and stock certificates"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the goodwill/assets bar, shares-as-money tag and pie slice are illustrative (labeled ILLUSTRATIVE); market-value bars are to scale from CNN Money (>$163B, $83B); 55/45 from CNN Money and History.com; 'almost $100 billion' not used; loss figure from the 10-K.",
+  "asset_provenance": "All visuals code-drawn with templates/vox (Source Serif 4, Courier Prime, Anton SIL OFL 1.1; Special Elite Apache 2.0); no map layer used. Company names as plain type, no logos. Narration Kokoro am_michael (Apache-2.0). Music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261210-032 Why did the Tesla-SpaceX merger talks fall apart? (a deal that didn't happen; special committee and exchange ratio; this one is a completed deal's aftermath: goodwill and write-down)",
+   "BB-20261214-040 What caused the 2008 financial crisis? (history lane; leverage, not merger accounting)",
+   "BB-20261217-045 What does a leveraged buyout actually do? (debt-funded buyout; this one is stock-funded)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "AOL bought Time Warner with stock, not cash. Here's how that backfired.",
+   "caption": "AOL bought Time Warner|with stock, not cash.|Here's how|that backfired.",
+   "speed": 1.18,
+   "subject": "desk: AOL card hands a stack of stock certificates across to a TIME WARNER card",
+   "explain": {
+    "understand": "the deal was paid in shares, and it went badly",
+    "objects": "AOL and TIME WARNER name cards, stock certificate stack",
+    "change": "certificates slide from AOL to Time Warner; BACKFIRED ransom",
+    "cause": "payoff-first hook (EXP-11)",
+    "text": [
+     "FIG. 01 Paid in stock",
+     "AOL",
+     "TIME WARNER",
+     "STOCK, NOT CASH"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "In 2000, AOL agreed to buy Time Warner for about 165 billion dollars in stock.",
+   "caption": "In 2000,|AOL agreed to buy|Time Warner|for about 165 billion dollars|in stock.",
+   "speed": 1.22,
+   "subject": "deal memo typed on the desk: JAN 10, 2000; $165 BILLION ransom; certificates fan out",
+   "explain": {
+    "understand": "the size and form of the deal",
+    "objects": "deal memo card, certificates",
+    "change": "date types on, price ransom pops, certificates fan",
+    "cause": "CNN Money Jan 10 2000: $164.75B equity value, stock deal",
+    "text": [
+     "FIG. 02 The deal",
+     "JAN. 10, 2000",
+     "$165 BILLION",
+     "IN STOCK"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "AOL was worth about twice as much on paper, so its owners kept the bigger share: 55 percent.",
+   "caption": "AOL was worth|about twice as much on paper,|so its owners kept the bigger share:|55 percent.",
+   "speed": 1.18,
+   "subject": "two to-scale paper bars: AOL market value $163B vs Time Warner $83B; then a 55/45 split bar",
+   "explain": {
+    "understand": "AOL's high stock price gave its owners the bigger share",
+    "objects": "two to-scale bars, ownership split bar",
+    "change": "bars grow to scale; split bar fills 55 yellow / 45 grey",
+    "cause": "CNN Money: AOL market value >$163B, TW $83B; 55/45 ownership",
+    "text": [
+     "FIG. 03 Worth on paper",
+     "AOL $163B",
+     "TIME WARNER $83B",
+     "55%",
+     "45%",
+     "MARKET VALUE, JAN. 2000"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "In a stock deal, shares are the money. Priced high, they buy a lot.",
+   "caption": "In a stock deal,|shares are the money.|Priced high,|they buy a lot.",
+   "speed": 1.18,
+   "subject": "a stock certificate printed as a banknote-like voucher; a price tag inflates and the stack buys a bigger pile",
+   "explain": {
+    "understand": "stock works like a currency for the buyer",
+    "objects": "certificate, price tag, Time Warner building cutout",
+    "change": "tag swells, fewer certificates buy the whole building",
+    "cause": "mechanism of a stock-for-stock deal (exchange ratio)",
+    "text": [
+     "FIG. 04 Shares as money",
+     "SHARES = MONEY",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "The extra paid above the assets' value was booked as goodwill.",
+   "caption": "The extra paid|above the assets' value|was booked|as goodwill.",
+   "speed": 1.18,
+   "subject": "a price bar split into ASSETS (grey) and the yellow extra on top labeled GOODWILL",
+   "explain": {
+    "understand": "goodwill = price paid minus fair value of net assets",
+    "objects": "price bar, assets block, yellow goodwill block, ledger card",
+    "change": "yellow block slides in on top and gets a GOODWILL tag",
+    "cause": "AOL Time Warner FY2002 10-K: excess of purchase price over fair values of net assets recorded as goodwill",
+    "text": [
+     "FIG. 05 Goodwill",
+     "PRICE PAID",
+     "ASSETS",
+     "GOODWILL",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Then the online ad market kept falling, AOL fell short, and the goodwill was written down.",
+   "caption": "Then the online ad market|kept falling, AOL fell short,|and the goodwill|was written down.",
+   "speed": 1.18,
+   "subject": "a falling ad-sales arrow; WRITTEN DOWN stamp crushes the yellow goodwill block",
+   "explain": {
+    "understand": "when the bought business is worth less, goodwill is cut",
+    "objects": "arrow, goodwill block, rubber stamp",
+    "change": "arrow drops, stamp lands, block shrinks",
+    "cause": "10-K: AOL charge reflects lower than expected performance incl. decline in online advertising; PwC: impairment when fair value < carrying amount",
+    "text": [
+     "FIG. 06 Written down",
+     "ONLINE ADS",
+     "WRITTEN DOWN"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "In 2002, the company lost 98.7 billion dollars, a U.S. record at the time.",
+   "caption": "In 2002, the company lost|98.7 billion dollars,|a U.S. record|at the time.",
+   "speed": 1.22,
+   "subject": "the 2002 Form 10-K on the desk with the net-loss line highlighted; $98.7 BILLION ransom",
+   "explain": {
+    "understand": "the write-downs produced a record annual loss",
+    "objects": "10-K document card, highlighter, ransom number",
+    "change": "camera pushes into the highlighted line, ransom pops",
+    "cause": "10-K: net loss of $98.696 billion in 2002; CNN Money / PBS: biggest annual loss by a U.S. company",
+    "text": [
+     "FIG. 07 The bill",
+     "FORM 10-K \u00b7 2002",
+     "NET LOSS $98.696 BILLION",
+     "$98.7 BILLION LOSS",
+     "RECORD AT THE TIME"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "In 2009, Time Warner spun AOL off.",
+   "caption": "In 2009,|Time Warner spun AOL off.",
+   "speed": 1.12,
+   "subject": "a dashed scissors line cuts the joined AOL TIME WARNER card in two; 2009 tag",
+   "explain": {
+    "understand": "the merger was undone",
+    "objects": "joined name card, dashed cut line",
+    "change": "card splits apart along the dashes",
+    "cause": "AT&T IR (Time Warner): AOL spin-off distributed Dec 9 2009",
+    "text": [
+     "FIG. 08 Split",
+     "DEC. 2009",
+     "AOL",
+     "TIME WARNER"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Own a buyer's stock? Your slice helps pay... and the bill can come later. Follow for one bonus braincell per scroll.",
+   "caption": "Own a buyer's stock?|Your slice helps pay...|and the bill|can come later.|Follow for one|bonus braincell per scroll.",
+   "speed": 1.18,
+   "subject": "a shareholder's pie slice is cut thinner as new shares are printed; certificates turn into a bill with a yellow stamp; disclaimer",
+   "explain": {
+    "understand": "a stock-paid deal is paid by the buyer's owners; a high stock price can hide the true cost",
+    "objects": "pie, certificates, bill card",
+    "change": "slice thins; certificates flip into an invoice",
+    "cause": "dilution: new shares issued to the seller's owners (55/45 split)",
+    "text": [
+     "FIG. 09 Who pays",
+     "YOUR SLICE",
+     "THE BILL",
+     "Educational only, not financial advice."
+    ]
+   }
+  }
+ ]
+}

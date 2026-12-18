@@ -1,0 +1,11 @@
+{
+ "spec": "spec.json",
+ "title": "Why was AOL-Time Warner such a disaster?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "128 narrated words",
+  "possible similar episodes: BB-20261118-004 Why does the U.S. have time zones? (shared: time); BB-20261203-021 Why are clocks dropping the leap second? (shared: time)"
+ ]
+}
