@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Why are most top chips made in Taiwan?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "126 narrated words"
+ ]
+}

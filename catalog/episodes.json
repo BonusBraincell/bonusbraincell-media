@@ -1121,6 +1121,32 @@
       "ending_pattern": "consequence reveal + image to remember (Own a buyer's stock? Your slice helps pay... and the bill can come later.)",
       "environment": "vox_desk",
       "narrator": "am_michael"
+    },
+    {
+      "id": "BB-20261218-048",
+      "date": "2026-12-18",
+      "title": "Why are most top chips made in Taiwan?",
+      "series": "The Fine Print",
+      "premise_keywords": [
+        "Taiwan chips",
+        "TSMC",
+        "foundry model",
+        "fabless design",
+        "74% foundry share 3Q26",
+        "TSMC Texas fab $22.6B",
+        "newest nodes stay in Taiwan by 2030",
+        "chip supply chain"
+      ],
+      "mix_lane": "news",
+      "look": "vox",
+      "narrative_structure": "journey",
+      "animation_approach": "FOLLOW_THE_JOURNEY",
+      "secondary_approach": "DATA_STORY",
+      "cover_composition": "map_route (East Asia map, mustard Taiwan with factory and chips fanning out; question FIG card top; ONE ISLAND ransom)",
+      "opener_pattern": "payoff-first (EXP-11): Most top chips are made in Taiwan. + news hook (TSMC Texas factory)",
+      "ending_pattern": "repeatable line + image to remember (Designed everywhere... built mostly in Taiwan.)",
+      "environment": "vox_map",
+      "narrator": "af_sarah"
     }
   ]
 }

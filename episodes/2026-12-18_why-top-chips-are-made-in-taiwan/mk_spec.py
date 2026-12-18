@@ -1,0 +1,56 @@
+import json, os
+H = os.path.dirname(os.path.abspath(__file__))
+S = [
+ ("Most top chips are made in Taiwan.", "Most top chips|are made in Taiwan.", 1.14,
+  "payoff map: Taiwan highlighted in mustard, chip cutouts fanning out from it along dashed lines",
+  {"understand": "the answer up front: advanced chipmaking is concentrated in Taiwan", "objects": "East Asia map, Taiwan highlight, chip cutouts, dashed routes", "change": "chips fly out of Taiwan to the frame edges", "cause": "payoff-first hook (EXP-11); SIA/BCG 2024: over 70% of advanced-node manufacturing in Taiwan", "text": ["FIG. 01 Made in Taiwan", "TAIWAN", "MOST TOP CHIPS"]}),
+ ("TSMC just announced a Texas factory. So why does Taiwan still lead?", "TSMC just announced|a Texas factory.|So why does Taiwan|still lead?", 1.2,
+  "camera flies to the U.S.; a paper factory cutout drops on Texas with a dated tag",
+  {"understand": "the news hook: a new U.S. fab, yet Taiwan leads", "objects": "U.S. map, Texas tag, factory cutout, date tag", "change": "camera moves to Texas, factory drops in, WHY TAIWAN? ransom", "cause": "TSMC press release Dec 17, 2026", "text": ["FIG. 02 This week", "TEXAS", "TSMC PLAN · DEC. 17, 2026", "WHY TAIWAN?"]}),
+ ("Follow one chip. A U.S. company often designs it... with no factory.", "Follow one chip.|A U.S. company|often designs it...|with no factory.", 1.18,
+  "a blueprint cutout over California; NO FACTORY stamp",
+  {"understand": "many chip companies only design (fabless)", "objects": "blueprint cutout, California tag, stamp", "change": "blueprint appears, DESIGN tag, NO FACTORY stamp lands", "cause": "SIA/BCG 2024: U.S. firms hold 51% of the design market; fabless companies use foundries", "text": ["FIG. 03 Step 1: design", "DESIGN", "NO FACTORY", "U.S.-BASED FIRMS: 51% OF ALL CHIP DESIGN · SIA/BCG 2024"]}),
+ ("It goes to a foundry, a factory that builds chips for others.", "It goes|to a foundry,|a factory that builds|chips for others.", 1.18,
+  "the blueprint slides west across the frame and lands on Taiwan, where a factory cutout stands",
+  {"understand": "definition of a foundry", "objects": "blueprint, East Asia map, factory cutout on Taiwan, FOUNDRY tag", "change": "blueprint travels to Taiwan, factory pops, chips come out", "cause": "TSMC company profile: pure-play foundry, manufactures customers' products", "text": ["FIG. 04 Step 2: build", "FOUNDRY", "MAKES CHIPS FOR OTHERS"]}),
+ ("The giant: Taiwan's TSMC, with a record 74 percent of foundry sales last quarter.", "The giant:|Taiwan's TSMC,|with a record 74 percent|of foundry sales|last quarter.", 1.2,
+  "paper bar card: to-scale shares TSMC 74%, Samsung 5.4%, all others",
+  {"understand": "one company dominates contract chipmaking", "objects": "to-scale 100% bar split TSMC 74 / Samsung 5.4 / all others 20.6, source line", "change": "bar fills to 74% in mustard, 74% ransom", "cause": "TrendForce Dec 10, 2026 (top-10 foundries, 3Q26)", "text": ["FIG. 05 One giant", "TSMC 74%", "SAMSUNG 5.4%", "FOUNDRY MARKET SHARE · 3Q 2026 · TRENDFORCE"]}),
+ ("Why one place? Top factories cost billions. TSMC's Texas site: about 22.6 billion dollars.", "Why one place?|Top factories|cost billions.|TSMC's Texas site:|about 22.6 billion dollars.", 1.2,
+  "back on Texas: the factory cutout with stacks of paper money rising beside it",
+  {"understand": "a leading-edge fab is enormously expensive", "objects": "Texas map, factory cutout, money stacks (illustrative), price tag", "change": "money stacks rise, $22.6 BILLION ransom", "cause": "TSMC Dec 17, 2026: capex about $22.6B; SIA/BCG: heavy capital requirements", "text": ["FIG. 06 The price", "$22.6 BILLION", "TSMC ESTIMATE · TEXAS SITE", "MONEY STACKS ILLUSTRATIVE"]}),
+ ("So designers share a few giant factories. TSMC had 534 customers last year.", "So designers share|a few|giant factories.|TSMC had 534 customers|last year.", 1.2,
+  "many small blueprint cutouts stream into Taiwan from every edge; a counter runs to 534",
+  {"understand": "pooling many customers' orders makes the giant factories pay", "objects": "East Asia map, many blueprints, Taiwan factory, counter", "change": "blueprints converge on Taiwan, counter climbs to 534", "cause": "TSMC company profile: 534 customers in 2025; SIA/BCG: Taiwan the go-to foundry partner for fabless companies", "text": ["FIG. 07 Everyone's factory", "534 CUSTOMERS", "TSMC, 2025"]}),
+ ("Arizona makes chips now. But Taiwan's minister says the newest stay only in Taiwan by 2030.", "Arizona|makes chips now.|But Taiwan's minister|says the newest|stay only in Taiwan|by 2030.", 1.2,
+  "wide world map: Arizona and Taiwan tagged at opposite sides, a NEWEST tag on Taiwan",
+  {"understand": "overseas fabs exist, but the newest processes start and stay in Taiwan for now", "objects": "world map, Arizona tag, Taiwan highlight, minister note", "change": "camera pulls back to the world, ARIZONA tag then TAIWAN: NEWEST tag", "cause": "Axios Jan 16, 2025 (Arizona 4nm volume late 2024); Focus Taiwan Dec 16, 2026 (minister: 1.6/1.4nm only in Taiwan by 2030)", "text": ["FIG. 08 The newest", "ARIZONA: 4NM SINCE LATE 2024", "TAIWAN: NEWEST", "1.6 & 1.4NM IN TAIWAN ONLY BY 2030 · ECONOMY MINISTER, DEC. 16, 2026", "BY 2030"]}),
+ ("New iPhones and AI chips drove that record. Your gadgets ride this route.", "New iPhones|and AI chips|drove that record.|Your gadgets|ride this route.", 1.18,
+  "a phone cutout and a server cutout; chips travel from Taiwan to both",
+  {"understand": "so-what: the phone and AI services people use depend on these factories", "objects": "Taiwan map, phone cutout, server cutout, dashed routes", "change": "chips travel from Taiwan to the phone and the server", "cause": "TrendForce Dec 10, 2026: new iPhone launches and AI GPU/xPU ramp drove TSMC's growth", "text": ["FIG. 09 Why you care", "NEW IPHONES", "AI CHIPS", "TRENDFORCE, 3Q 2026"]}),
+ ("Designed everywhere... built mostly in Taiwan. Follow for one bonus braincell per scroll.", "Designed everywhere...|built mostly in Taiwan.|Follow for one|bonus braincell per scroll.", 1.16,
+  "push in on Taiwan with an ink circle; BUILT IN TAIWAN ransom",
+  {"understand": "the repeatable line", "objects": "Taiwan highlight, ink circle", "change": "camera pushes in, circle draws, ransom", "cause": "summary", "text": ["FIG. 10 The takeaway", "BUILT IN TAIWAN", "AS OF DEC. 18, 2026", "ADVANCED CHIPMAKING: OVER 70% IN TAIWAN · SIA/BCG 2024"]}),
+]
+scenes = [{"visual": "custom", "tts": t, "caption": c, "speed": sp, "subject": sub, "explain": ex} for t, c, sp, sub, ex in S]
+spec = {
+ "workflow": "vox", "title": "Why are most top chips made in Taiwan?", "series": "The Fine Print",
+ "post_id": "BB-20261218-048", "slot_date": "2026-12-18", "slot": "B", "scene_module": "vox_scenes.py",
+ "design_system": "vox", "environment": "vox_map", "opening": "motion", "duration_range": [30, 55],
+ "music": {"mood": "curious", "bpm": 96, "peak_db": -30},
+ "record": {
+  "question": "Why are most of the world's top chips made in Taiwan, even as TSMC builds in Texas?",
+  "audience_reason": "Everyone owns a phone and hears 'Taiwan' and 'chips' in the news; TSMC announced a $22.6B Texas fab on Dec 17, 2026. So-what: the phone in your pocket and the AI tools you use run on chips that mostly come out of one company's factories in Taiwan. Repeatable insight: designed everywhere, built mostly in Taiwan.",
+  "editorial_contribution": {"type": "connection everyday <-> system + visual model", "statement": "We follow one chip on the map: designed by a U.S. firm with no factory, sent to a foundry in Taiwan, then show why it ends up there (a to-scale 74% foundry-share bar from TrendForce, the $22.6B price of one new fab, 534 customers sharing TSMC's factories) and why the new Arizona/Texas fabs don't change the picture yet (the newest processes stay in Taiwan, per its economy minister), ending on the iPhones and AI chips that drove TSMC's record quarter."},
+  "narrative_structure": "journey",
+  "animation_approach": "FOLLOW_THE_JOURNEY",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "Vox map journey: a paper blueprint cutout starts over California (DESIGN, NO FACTORY stamp), slides west off the frame and arrives over a mustard Taiwan where a paper factory cutout stands (FOUNDRY); a to-scale paper bar card shows TSMC 74% vs Samsung 5.4% vs the rest; on Texas the new factory cutout gets paper money stacks and a $22.6 BILLION ransom; dozens of small blueprints stream into Taiwan while a counter climbs to 534; a wide world map tags Arizona (4NM SINCE LATE 2024) and Taiwan (NEWEST); chips fly from Taiwan to a phone and a server.",
+  "cover_composition": {"type": "map_route", "layout": "FIG card question top; East Asia map with mustard Taiwan, factory cutout and chips fanning out middle; ransom 74% bottom", "environment": "vox_map", "text_amount": "question + one ransom phrase", "main_object": "Taiwan highlighted with chip cutouts"},
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: 'top chips' = advanced-node (<10 nm) chips, per SIA/BCG 2024 (over 70% of advanced-node manufacturing in Taiwan); 74% is TSMC's share of top-10 foundry revenue in 3Q26 (TrendForce), not of all chips; $22.6B is TSMC's capex estimate for the Texas project; money stacks are illustrative; the blueprint journey is a generic example, not a specific company.",
+  "asset_provenance": "All visuals code-drawn with templates/vox (Natural Earth 1:50m public domain; Source Serif 4, Courier Prime, Anton SIL OFL 1.1; Special Elite Apache 2.0). Narration Kokoro af_sarah (Apache-2.0). Music bed and sound effects synthesized (templates/sfx.py). No photos, stock, logos or image models.",
+  "similar_recent_episodes": ["BB-20261217-046 How does the power grid keep your lights on? (infrastructure system, no geography or trade)", "BB-20261215-041 What is arbitrage? (Vox map of a trade route; prices, not manufacturing concentration)", "BB-20261210-032 Why did the Tesla-SpaceX merger talks fall apart? (company news, not supply chain)"],
+  "render_review_status": "draft"},
+ "scenes": scenes}
+json.dump(spec, open(os.path.join(H, "spec.json"), "w"), indent=1)
+w = sum(len(s["tts"].split()) for s in scenes); print("words", w)
