@@ -26,6 +26,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-16 | Prices fell in November. So why is inflation still 3.7%? | https://www.instagram.com/reel/DhB2rI0xPuq/ | https://www.tiktok.com/@bonusbraincell/video/7720057765313498382 | https://www.youtube.com/watch?v=LPH0OeYH5B4 |
 | 2026-12-17 | What does a leveraged buyout actually do? | https://www.instagram.com/reel/DhDnxrGK21k/ | https://www.tiktok.com/@bonusbraincell/video/7720312571156237581 | https://www.youtube.com/watch?v=dBjPH53K7HU |
 | 2026-12-18 | Why was AOL-Time Warner such a disaster? | https://www.instagram.com/reel/DhGJydpzkID/ | https://www.tiktok.com/@bonusbraincell/video/7720677138386488589 | https://www.youtube.com/watch?v=-sWLoO0Ca9s |
+| 2026-12-19 | Why is a $60M jackpot only $25.3M in cash? | https://www.instagram.com/reel/DhIxbN8viEu/ | https://www.tiktok.com/@bonusbraincell/video/7721054852415032589 | https://www.youtube.com/watch?v=cHDlembPlKI |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |

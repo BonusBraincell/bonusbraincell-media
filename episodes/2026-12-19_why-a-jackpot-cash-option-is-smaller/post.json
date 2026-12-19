@@ -1,0 +1,148 @@
+{
+ "post_id": "BB-20261219-049",
+ "candidate_id": "CHARTER-20261219A",
+ "slot_date": "2026-12-19",
+ "slot": "A",
+ "mode": "CALENDAR",
+ "title": "Why is a $60M jackpot only $25.3M in cash?",
+ "series": "Follow the Money",
+ "lane": "money",
+ "narrator": "af_sarah",
+ "look": "studio3d",
+ "look_reason": "Money mechanism with no geography: to-scale money stacks, a securities box and 30 payment columns make the time value of money physical (S3D routing: business/money without a map -> objects as metaphors).",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "status": "published",
+ "duration_s": 50.37,
+ "caption_instagram": "TL;DR: The cash option is what it costs today to fund the advertised jackpot, which is paid out over 29 years.\n\nOne-liner: \"60 million later and 25.3 million now are the same prize.\"\n\nKnowledge pearl: The $128 million Powerball jackpot won in Oregon on Dec. 9, 2026 had a cash value of $53.9 million, per Powerball.\n\nFigures are Powerball estimates for the Dec. 19, 2026 drawing, before taxes. Educational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #powerball #lottery #timevalueofmoney #explained",
+ "caption_tiktok": "TL;DR: The cash option is what it costs today to fund the advertised jackpot, which is paid out over 29 years.\n\nOne-liner: \"60 million later and 25.3 million now are the same prize.\"\n\nKnowledge pearl: The $128 million Powerball jackpot won in Oregon on Dec. 9, 2026 had a cash value of $53.9 million, per Powerball.\n\nFigures are Powerball estimates for the Dec. 19, 2026 drawing, before taxes. Educational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #powerball #lottery #timevalueofmoney #explained",
+ "youtube_title": "Lottery cash option: why $60M is only $25.3M",
+ "youtube_description": "A lottery's cash option is smaller than the advertised jackpot because the jackpot is money paid later, and the cash is what that future money costs today.\n\nFor the Dec. 19, 2026 drawing, Powerball estimates a $60 million jackpot with a $25.3 million cash value. Per Powerball, the cash value is the money needed in the prize pool on drawing day to fund the annuity: it buys interest-paying securities that fund one payment now plus 29 yearly payments, each 5% bigger. That's the time value of money: cash in hand can earn interest. It's also why, if interest rates rise, the same cash supports a bigger advertised jackpot. Our math from Powerball's rules: payments run from about $0.90M to about $3.72M.\n\nKey moments:\n0:00 Why is a $60M jackpot only $25.3M cash?\n0:16 The cash buys interest-paying securities\n0:20 30 payments, each 5% bigger\n0:29 Example: $100 today, $104 next year\n0:36 If interest rates rise\n\nSources:\n- Powerball.com, estimated jackpot and cash value for Sat, Dec 19, 2026: https://www.powerball.com/\n- Powerball FAQs (annuity, cash value, interest rates): https://powerball.com/faqs\n- Powerball, \"Powerball celebrates 9th jackpot win of 2026 in Oregon\" (Dec. 10, 2026): https://www.powerball.com/powerball-celebrates-9th-jackpot-win-of-2026-in-oregon\n- OpenStax, Principles of Finance 2e, ch. 7 (time value of money): https://openstax.org/books/principles-finance-2e/pages/7-why-it-matters\n- OpenStax, Principles of Finance 2e, 7.4 Applications of TVM in Finance: https://openstax.org/books/principles-finance-2e/pages/7-4-applications-of-tvm-in-finance\n- CNN Business (Nov. 5, 2022), on rates and jackpot size: https://amp.cnn.com/cnn/2022/11/05/investing/powerball-record-prize-fed-interest-rates-ctrp\n\nFigures are estimates, before taxes. The 4% example and the rates-up stretch are illustrations. Educational only, not financial advice.\n\nMore in this series: Follow the Money | Markets & Economics Explained\n\nNarration uses a synthetic (AI) voice. Graphics are original.\n\n#shorts #lottery #timevalueofmoney",
+ "youtube_tags": [
+  "lottery cash option",
+  "lump sum vs annuity",
+  "why is the lottery cash option smaller",
+  "powerball cash value",
+  "time value of money",
+  "present value explained",
+  "how does the lottery annuity work",
+  "Follow the Money",
+  "explained",
+  "powerball jackpot"
+ ],
+ "pinned_comment": "$25.3M now or $60M over 29 years: which number surprised you more? And what money question should we explain next?",
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "editorial_gate": "PASS (0 warnings, 127 narrated words)",
+  "retention_gates": "met (question 'Where'd the rest go?' by 0:05, answered 0:08 'Nowhere. Same prize, counted at different times'; second open question (how?) answered 0:16-0:24; cover question, line 1 and YouTube title make the same $60M vs $25.3M promise)",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 2,
+   "claims_checked": 33,
+   "swaps": [
+    "angle within D's row: car-loan/mortgage example -> tonight's Powerball cash option (same question; mortgage covered Dec 23)"
+   ],
+   "checker": "fresh general-purpose agent, WebFetch only (7 sources re-opened, arithmetic re-run); round 1 FAIL on 2 placeholders only (0 factual errors in 26 claims), fixed; optional applied (line 8 wording, 'estimate' source line, pinned comment, ledger #11); round 2 PASS (7 items)"
+  },
+  "frames_checked": [
+   0.1,
+   0.7,
+   3.5,
+   8,
+   12,
+   16,
+   19.5,
+   22,
+   24,
+   28,
+   33,
+   37,
+   40.2,
+   41,
+   42.5,
+   44,
+   47.5,
+   49.8
+  ],
+  "qa_report": {
+   "workflow": "studio3d",
+   "kit": "templates/studio3d v1",
+   "duration_s": 50.37,
+   "duration_range": [
+    30,
+    55
+   ],
+   "duration_ok": true,
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "first_frame": "cover",
+   "narrator": "af_sarah",
+   "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -43.4
+   },
+   "scenes": 10,
+   "pass_": true
+  }
+ },
+ "record": {
+  "question": "Why is a dollar today worth more than a dollar next year? (Why is tonight's $60M Powerball jackpot only $25.3M in cash?)",
+  "audience_reason": "Almost every American has seen a giant jackpot sign and the much smaller 'cash value' and wondered where the money went. The answer is the time value of money, the mechanism behind interest on savings, bond prices and any money-now-versus-more-later offer. So-what: a promised future amount is always worth less today, and rising interest rates widen that gap. Repeatable insight: 60 later and 25.3 now are the same prize.",
+  "editorial_contribution": {
+   "type": "comparison/calculation from verified inputs",
+   "statement": "Tonight's real Powerball numbers (Powerball.com: $60M estimated jackpot, $25.3M cash) as to-scale money stacks ($1M per bundle); the cash slides into a securities box and comes out as 30 to-scale payment columns built from Powerball's own rules (one payment now plus 29 yearly, each 5% bigger), our arithmetic giving ~$0.90M rising to ~$3.72M; a labeled 4% example shows growing forward ($100 -> $104) and discounting back; rates-up stretches the columns with the same cash (Powerball FAQ)."
+  },
+  "narrative_structure": "mystery_resolved_through_evidence",
+  "animation_approach": "DATA_STORY",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). Hero stage: two to-scale stacks of green money bundles ($1M each) on a white plinth: 60 bundles (JACKPOT) and 25.3 bundles in yellow (CASH). The cash stack slides into a navy securities box, green interest coins drip in, and 30 green payment columns rise along a timeline, each 5% taller than the last (to scale, $0.90M to $3.72M), while a counter totals $60M. Coin stage: a labeled 4% example, 100 coins grow to 104 and an arrow discounts back. Rates-up: the same cash, the columns stretch taller (illustrative). Recap: the two stacks with an equals sign.",
+  "cover_composition": {
+   "type": "scale_contrast",
+   "layout": "question headline top (3 lines); tall green jackpot stack beside short yellow cash stack, large in frame",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred phrase) + two stack labels",
+   "main_object": "two to-scale money stacks"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: payment schedule computed by us from Powerball's rules (30 payments, +5% a year, summing to the $60M estimate), before taxes; jackpot and cash value are Powerball's estimates for the Dec 19, 2026 drawing and change with sales; 4% example and rates-up stretch are labeled illustrations; no tax, inflation or implied-rate figures shown.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic money bundles, coins, box, piggy bank and certificate (no lottery logos or marks); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261216-044 Prices fell in November. So why is inflation still 3.7%? (inflation measurement; this is discounting future money with interest, no inflation figures)",
+   "BB-20261213-037 How does your bank make money off your deposits? (lending spread; this is present value of a payment stream)",
+   "BB-20261211-033 The Fed raised rates. Why does your credit card care? (Fed pass-through; this is the time value of money via a lottery annuity)"
+  ],
+  "render_review_status": "published"
+ },
+ "platforms": {
+  "instagram": {
+   "status": "published",
+   "url": "https://www.instagram.com/reel/DhIxbN8viEu/",
+   "external_id": "17917420302481894",
+   "timestamp": "2026-12-19T11:39-05:00",
+   "ai_label": true,
+   "comment_id": "17876671083645291",
+   "comment_pinned": "pending_rob"
+  },
+  "tiktok": {
+   "status": "published",
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7721054852415032589",
+   "external_id": "7721054852415032589",
+   "timestamp": "2026-12-19T11:39-05:00",
+   "ai_label": true
+  },
+  "youtube": {
+   "status": "published",
+   "url": "https://www.youtube.com/watch?v=cHDlembPlKI",
+   "external_id": "cHDlembPlKI",
+   "timestamp": "2026-12-19T11:39-05:00",
+   "privacy": "public",
+   "thumbnail_image_id": "a9eb0545-4586-45f5-8c82-bc656cf0fdea",
+   "youtube_playlist": "pending_rob"
+  }
+ },
+ "vidiq_post_id": "8706ef33-ae12-43e9-89e4-601cb084d12d",
+ "package_folder": "Published/2026-12-19_BB-20261219-049_why-a-jackpot-cash-option-is-smaller"
+}
