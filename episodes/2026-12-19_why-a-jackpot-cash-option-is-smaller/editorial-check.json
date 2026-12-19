@@ -1,0 +1,11 @@
+{
+ "spec": "spec.json",
+ "title": "Why is a $60M jackpot only $25.3M in cash?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "127 narrated words",
+  "possible similar episodes: BB-20261207-027 How do armored-truck companies make money? (shared: cash)"
+ ]
+}
