@@ -1,0 +1,239 @@
+{
+  "workflow": "studio3d",
+  "title": "Why is a $60M jackpot only $25.3M in cash?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261219-049",
+  "slot_date": "2026-12-19",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "curious",
+    "bpm": 92,
+    "peak_db": -30
+  },
+  "cover_title": "Why is a $60M jackpot only *$25.3M* cash?",
+  "disclaimer": "Educational only, not financial advice.",
+  "record": {
+    "question": "Why is a dollar today worth more than a dollar next year? (Why is tonight's $60M Powerball jackpot only $25.3M in cash?)",
+    "audience_reason": "Almost every American has seen a giant jackpot sign and the much smaller 'cash value' and wondered where the money went. The answer is the time value of money, the mechanism behind interest on savings, bond prices and any money-now-versus-more-later offer. So-what: a promised future amount is always worth less today, and rising interest rates widen that gap. Repeatable insight: 60 later and 25.3 now are the same prize.",
+    "editorial_contribution": {
+      "type": "comparison/calculation from verified inputs",
+      "statement": "Tonight's real Powerball numbers (Powerball.com: $60M estimated jackpot, $25.3M cash) as to-scale money stacks ($1M per bundle); the cash slides into a securities box and comes out as 30 to-scale payment columns built from Powerball's own rules (one payment now plus 29 yearly, each 5% bigger), our arithmetic giving ~$0.90M rising to ~$3.72M; a labeled 4% example shows growing forward ($100 -> $104) and discounting back; rates-up stretches the columns with the same cash (Powerball FAQ)."
+    },
+    "narrative_structure": "mystery_resolved_through_evidence",
+    "animation_approach": "DATA_STORY",
+    "secondary_approach": "FOLLOW_THE_JOURNEY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). Hero stage: two to-scale stacks of green money bundles ($1M each) on a white plinth: 60 bundles (JACKPOT) and 25.3 bundles in yellow (CASH). The cash stack slides into a navy securities box, green interest coins drip in, and 30 green payment columns rise along a timeline, each 5% taller than the last (to scale, $0.90M to $3.72M), while a counter totals $60M. Coin stage: a labeled 4% example, 100 coins grow to 104 and an arrow discounts back. Rates-up: the same cash, the columns stretch taller (illustrative). Recap: the two stacks with an equals sign.",
+    "cover_composition": {
+      "type": "scale_contrast",
+      "layout": "question headline top (3 lines); tall green jackpot stack beside short yellow cash stack, large in frame",
+      "environment": "studio3d",
+      "text_amount": "headline (one starred phrase) + two stack labels",
+      "main_object": "two to-scale money stacks"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: payment schedule computed by us from Powerball's rules (30 payments, +5% a year, summing to the $60M estimate), before taxes; jackpot and cash value are Powerball's estimates for the Dec 19, 2026 drawing and change with sales; 4% example and rates-up stretch are labeled illustrations; no tax, inflation or implied-rate figures shown.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic money bundles, coins, box, piggy bank and certificate (no lottery logos or marks); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261216-044 Prices fell in November. So why is inflation still 3.7%? (inflation measurement; this is discounting future money with interest, no inflation figures)",
+      "BB-20261213-037 How does your bank make money off your deposits? (lending spread; this is present value of a payment stream)",
+      "BB-20261211-033 The Fed raised rates. Why does your credit card care? (Fed pass-through; this is the time value of money via a lottery annuity)"
+    ],
+    "render_review_status": "draft"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Tonight's Powerball jackpot is an estimated 60 million dollars. Take cash, and it's 25.3 million. Where'd the rest go?",
+      "caption": "Tonight's Powerball jackpot|is an estimated 60 million dollars.|Take cash,|and it's 25.3 million.|Where'd the rest go?",
+      "speed": 1.18,
+      "subject": "two to-scale green money stacks ($1M per bundle): a tall 60-bundle JACKPOT stack and a short yellow 25.3-bundle CASH stack",
+      "explain": {
+        "understand": "the puzzle: the advertised jackpot is $60M but the cash option is $25.3M",
+        "objects": "two to-scale money stacks, $1M per bundle",
+        "change": "camera drifts; the cash stack is highlighted",
+        "cause": "Powerball.com: Dec 19 2026 estimated jackpot $60 Million, cash value $25.3 Million",
+        "text": [
+          "Why is a $60M jackpot only *$25.3M* cash?",
+          "JACKPOT $60M",
+          "CASH $25.3M",
+          "TO SCALE · $1M PER BUNDLE",
+          "Powerball.com estimate, Dec. 19, 2026 · before taxes"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Nowhere. Same prize... counted at different times.",
+      "caption": "Nowhere.|Same prize...|counted at different times.",
+      "speed": 1.14,
+      "subject": "a clock face pops between the stacks: NOW over the cash stack, LATER over the jackpot stack",
+      "explain": {
+        "understand": "both numbers describe one prize, measured at two different times",
+        "objects": "two stacks, NOW and LATER tags, a clock",
+        "change": "NOW/LATER tags pop on",
+        "cause": "Powerball FAQ: cash value is the money needed to fund the annuity",
+        "text": [
+          "Same prize, *two clocks*",
+          "NOW",
+          "LATER"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The 25.3 million is what the lottery needs on hand tonight.",
+      "caption": "The 25.3 million|is what the lottery needs|on hand tonight.",
+      "speed": 1.18,
+      "subject": "the yellow cash stack slides forward alone, the jackpot stack dims back",
+      "explain": {
+        "understand": "the cash value is the money the prize pool must hold on drawing day",
+        "objects": "yellow cash stack",
+        "change": "cash stack moves forward; jackpot stack recedes",
+        "cause": "Powerball FAQ: 'the amount of money required to be in the jackpot prize pool, on the day of the drawing, to fund the estimated jackpot annuity prize'",
+        "text": [
+          "The *cash* is what's in the pool",
+          "$25.3M ON HAND"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Pick the annuity, and that cash buys interest-paying securities.",
+      "caption": "Pick the annuity,|and that cash buys|interest-paying securities.",
+      "speed": 1.18,
+      "subject": "the cash stack slides into a navy SECURITIES vault box; green interest coins start dripping in",
+      "explain": {
+        "understand": "the annuity is funded by buying securities that pay interest",
+        "objects": "cash stack, navy securities box, green coins",
+        "change": "cash goes into the box; coins (interest) flow in",
+        "cause": "Powerball FAQ: 'the annuity factor is made up of interest rates for securities purchased to fund prize payments'",
+        "text": [
+          "Cash buys *securities*",
+          "SECURITIES",
+          "INTEREST",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "They fund 30 payments over 29 years, each 5 percent bigger. Total: 60 million.",
+      "caption": "They fund 30 payments|over 29 years,|each 5 percent bigger.|Total: 60 million.",
+      "speed": 1.18,
+      "subject": "30 green payment columns rise left to right along a timeline, to scale ($0.90M to $3.72M); total counter runs to $60M",
+      "explain": {
+        "understand": "the annuity is one payment now plus 29 yearly payments, each 5% larger, summing to the advertised jackpot",
+        "objects": "securities box, 30 to-scale payment columns, YEAR 0 and YEAR 29 marks, total counter",
+        "change": "columns rise one by one; counter climbs to $60M",
+        "cause": "Powerball FAQ: one immediate payment followed by 29 annual payments that increase by 5% each year; our arithmetic: first ~$0.90M, last ~$3.72M",
+        "text": [
+          "30 payments, *+5% a year*",
+          "YEAR 0 ~$0.90M",
+          "YEAR 29 ~$3.72M",
+          "TOTAL $60M",
+          "TO SCALE · OUR MATH FROM POWERBALL'S RULES"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "That's the time value of money: cash in hand can earn interest right away.",
+      "caption": "That's the time value of money:|cash in hand|can earn interest right away.",
+      "speed": 1.18,
+      "subject": "one yellow coin stack labeled TODAY; small green coins land on it one by one",
+      "explain": {
+        "understand": "the time value of money: money now can earn a return, so it is worth more than the same amount later",
+        "objects": "coin stack TODAY, green interest coins",
+        "change": "interest coins land on the stack",
+        "cause": "OpenStax Principles of Finance 2e ch. 7: money received now can be saved or invested and earn interest",
+        "text": [
+          "The *time value* of money",
+          "TODAY",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Example: at 4 percent, 100 dollars today is 104 next year. So 104 next year is worth 100 now.",
+      "caption": "Example: at 4 percent,|100 dollars today|is 104 next year.|So 104 next year|is worth 100 now.",
+      "speed": 1.2,
+      "subject": "two coin stacks: 100 coins TODAY grows into 104 NEXT YEAR; then an arrow runs back from 104 to 100",
+      "explain": {
+        "understand": "labeled example of growing forward and discounting back",
+        "objects": "coin stacks, forward green arrow, backward yellow arrow",
+        "change": "4 coins added going forward; arrow back shows discounting",
+        "cause": "arithmetic of a labeled 4% example; OpenStax: discount the future value back to the current period",
+        "text": [
+          "Example: *4%* a year",
+          "$100 TODAY",
+          "$104 NEXT YEAR",
+          "EXAMPLE NUMBERS"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "And if interest rates rise, the same cash supports a bigger advertised jackpot.",
+      "caption": "And if interest rates rise,|the same cash supports|a bigger advertised jackpot.",
+      "speed": 1.18,
+      "subject": "back at the timeline: an orange RATES arrow points up; the same cash stack, payment columns grow taller",
+      "explain": {
+        "understand": "with higher interest rates, the same cash funds a bigger advertised annuity",
+        "objects": "securities box, payment columns, orange RATES arrow",
+        "change": "columns stretch taller while the cash stays the same",
+        "cause": "Powerball FAQ: 'The higher the interest rates, the higher the advertised Grand Prize.'",
+        "text": [
+          "Rates up, *jackpot up*",
+          "INTEREST RATES UP",
+          "SAME CASH INSIDE",
+          "BIGGER PAYMENTS",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Savings and bonds run on the same math.",
+      "caption": "Savings and bonds|run on the same math.",
+      "speed": 1.14,
+      "subject": "a piggy bank and a bond certificate slide in beside the coin stacks",
+      "explain": {
+        "understand": "the same growing/discounting math prices savings and bonds",
+        "objects": "piggy bank, bond certificate, coin stacks",
+        "change": "objects slide in",
+        "cause": "OpenStax ch. 7 (4% compound savings example; savings bond priced by present value)",
+        "text": [
+          "Same math: *savings, bonds*",
+          "SAVINGS",
+          "BONDS",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "60 later, 25.3 now... same prize. Follow for one bonus braincell per scroll.",
+      "caption": "60 later, 25.3 now...|same prize.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.14,
+      "subject": "hero again: the jackpot stack and the cash stack with an equals sign between them",
+      "explain": {
+        "understand": "number to repeat: 60 later equals 25.3 now",
+        "objects": "two stacks, equals sign",
+        "change": "equals sign pops; camera pulls back",
+        "cause": "recap",
+        "text": [
+          "60 later = *25.3 now*",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}

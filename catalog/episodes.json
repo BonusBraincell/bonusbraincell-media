@@ -1147,6 +1147,31 @@
       "ending_pattern": "repeatable line + image to remember (Designed everywhere... built mostly in Taiwan.)",
       "environment": "vox_map",
       "narrator": "af_sarah"
+    },
+    {
+      "id": "BB-20261219-049",
+      "date": "2026-12-19",
+      "title": "Why is a $60M jackpot only $25.3M in cash?",
+      "series": "Follow the Money",
+      "premise_keywords": [
+        "time value of money",
+        "lottery cash option vs annuity",
+        "Powerball Dec 19 2026 $60M / $25.3M",
+        "present value",
+        "30 payments +5% a year",
+        "interest rates raise advertised jackpot",
+        "discounting $104 -> $100"
+      ],
+      "mix_lane": "money",
+      "look": "studio3d",
+      "narrative_structure": "mystery_resolved_through_evidence",
+      "animation_approach": "DATA_STORY",
+      "secondary_approach": "FOLLOW_THE_JOURNEY",
+      "cover_composition": "scale_contrast (to-scale money stacks: tall green $60M jackpot vs short yellow $25.3M cash; question top)",
+      "opener_pattern": "tension + question, EXP-11 control (Tonight's Powerball jackpot is an estimated 60 million dollars. Take cash, and it's 25.3 million. Where'd the rest go?)",
+      "ending_pattern": "number to repeat (60 later, 25.3 now... same prize.)",
+      "environment": "studio3d",
+      "narrator": "af_sarah"
     }
   ]
 }
