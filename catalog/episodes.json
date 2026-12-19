@@ -1172,6 +1172,32 @@
       "ending_pattern": "number to repeat (60 later, 25.3 now... same prize.)",
       "environment": "studio3d",
       "narrator": "af_sarah"
+    },
+    {
+      "id": "BB-20261219-050",
+      "date": "2026-12-19",
+      "title": "Why does the world use one box?",
+      "series": "How Does That Even Work?",
+      "premise_keywords": [
+        "shipping container",
+        "intermodal: ship to truck to train unopened",
+        "break-bulk vs containers",
+        "Ideal X 1956 58 boxes",
+        "loading cost $5.83 vs 16 cents a ton",
+        "TEU twenty-foot unit",
+        "24,000+ TEU ships",
+        "containerization and world trade"
+      ],
+      "mix_lane": "built",
+      "look": "studio3d",
+      "narrative_structure": "build_up_from_parts",
+      "animation_approach": "MINIATURE_WORLD",
+      "secondary_approach": "FOLLOW_THE_JOURNEY",
+      "cover_composition": "object_hero (miniature port: ship, gantry crane, truck, train; yellow box labeled SAME BOX; question top)",
+      "opener_pattern": "tension + question, EXP-11 control (That steel box on a truck? It also rides trains and giant ships. Why does the world use one box?)",
+      "ending_pattern": "image to remember (One box... never unpacked.)",
+      "environment": "studio3d",
+      "narrator": "am_fenrir"
     }
   ]
 }

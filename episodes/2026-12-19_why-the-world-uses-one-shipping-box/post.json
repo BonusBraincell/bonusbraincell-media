@@ -1,0 +1,80 @@
+{
+ "post_id": "BB-20261219-050",
+ "candidate_id": "CHARTER-20261219B",
+ "slot_date": "2026-12-19",
+ "slot": "B",
+ "mode": "AUTOPILOT",
+ "title": "Why does the world use one box?",
+ "series": "How Does That Even Work?",
+ "lane": "built",
+ "narrator": "am_fenrir",
+ "look": "studio3d",
+ "look_reason": "The answer is a physical mechanism (one standard box lifted whole between ship, truck and train by cranes), not geography; 3D shows the crane hand-offs and the break-bulk contrast as objects (S3D routing for machines/flows). The weekly review had pencilled Vox map; routes are secondary to the box itself.",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "status": "ready_to_upload",
+ "duration_s": 47.68,
+ "caption_instagram": "TL;DR: Containers move whole between ships, trucks and trains, so cargo isn't unpacked on the way. Loading costs collapsed.\n\nOne-liner: \"One box, not unpacked on the way, took loading from almost $6 a ton to about 16 cents (McLean's estimate).\"\n\nKnowledge pearl: When the first container ship, the Ideal X, was loaded in 1956, a crane placed a container on deck every seven minutes, per the Port Authority of NY & NJ.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #shippingcontainer #supplychain #logistics #explained",
+ "caption_tiktok": "TL;DR: Containers move whole between ships, trucks and trains, so cargo isn't unpacked on the way. Loading costs collapsed.\n\nOne-liner: \"One box, not unpacked on the way, took loading from almost $6 a ton to about 16 cents (McLean's estimate).\"\n\nKnowledge pearl: When the first container ship, the Ideal X, was loaded in 1956, a crane placed a container on deck every seven minutes, per the Port Authority of NY & NJ.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #shippingcontainer #supplychain #logistics #explained",
+ "youtube_title": "Shipping containers: why the world uses one box",
+ "youtube_description": "The world ships in one standard steel box because nobody has to unpack it on the way: a crane lifts the whole container from ship to truck to train, and the cargo stays inside.\n\nBefore containers, dockworkers packed loose cargo into ships' holds by hand. In April 1956, trucking magnate Malcom McLean sent the Ideal X from Port Newark to Houston with 58 containers on deck. By McLean's own 1956 estimate, loading fell from about $5.83 a ton the conventional way to under 16 cents with containers (roughly 97% less, our math). Today boxes come in standard sizes counted in twenty-foot units (TEU; a 40-foot box is 2), and the biggest ships hold over 24,000 of them. Economists find containerization helped drive the boom in world trade, and ships of all kinds now move over 80% of the world's merchandise trade (UNCTAD).\n\nKey moments:\n0:00 Why does the world use one box?\n0:12 1956: the Ideal X\n0:19 Ship to truck to train\n0:25 Loading cost per ton\n\nSources:\n- Association of American Railroads, Freight rail intermodal: https://www.aar.org/issue/freight-rail-intermodal/\n- Port Authority of NY & NJ, The World in a Box (2015): https://portfolio.panynj.gov/2015/06/23/the-world-in-a-box-a-quick-story-about-shipping/\n- J.-P. Rodrigue, The Geography of Transport Systems, First Containership, Ideal-X, 1956: https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/\n- Statistics Netherlands (CBS), TEU definition: https://www.cbs.nl/en-gb/our-services/methods/definitions/teu--twenty-foot-equivalent-unit--\n- gCaptain (Mar 16, 2023), MSC Irina, 24,346 TEU: https://gcaptain.com/chinese-shipyard-delivers-worlds-largest-containership-at-24346-teus\n- Bernhofen, El-Sahli & Kneller, Estimating the effects of the container revolution on world trade, J. Int. Econ. (2016): https://econpapers.repec.org/RePEc:eee:inecon:v:98:y:2016:i:c:p:36-50\n- UNCTAD, Review of Maritime Transport 2025 press release (Sep 24, 2025): https://unctad.org/system/files/press-material/pr25010_rmt25_en.pdf\n\nThe port, ships, cranes, truck, train and box yard are illustrative models; the loading-cost bars are to scale.\n\nMore in this series: How Does That Even Work? | Everyday Systems Explained\n\nNarration uses a synthetic (AI) voice. Graphics are original.\n\n#shorts #shippingcontainer #supplychain",
+ "youtube_tags": [
+  "how shipping containers work",
+  "why shipping containers are standard",
+  "container ship explained",
+  "intermodal shipping",
+  "Malcom McLean Ideal X",
+  "what is a TEU",
+  "history of the shipping container",
+  "How Does That Even Work?",
+  "explained",
+  "supply chain explained"
+ ],
+ "pinned_comment": "Next stop for the box: should we explain how giant cranes unload a ship, how a box finds its truck, or how customs checks what's inside?",
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "qa_report": "qa-report.json pass_ true, 47.68 s, 1080x1920 30 fps, cover first, narrator am_fenrir",
+  "editorial_gate": "PASS, 0 warnings, 135 words",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 2,
+   "claims_checked": 27,
+   "swaps": 0,
+   "checker": "fresh general-purpose agent (WebFetch only) + desk pass"
+  }
+ },
+ "platforms": {
+  "instagram": null,
+  "tiktok": null,
+  "youtube": null
+ },
+ "youtube_playlist": "pending_rob",
+ "record": {
+  "question": "How does a container ship move what you buy? (Why does the world use one steel box?)",
+  "audience_reason": "Everyone has seen the same steel box on trucks, trains and ships. The mechanism (a standard sealed box moved whole between vehicles) is why loading cost collapsed and why goods made an ocean away can be moved cheaply. So-what: cheaper handling for every box means cheaper trips for the things you buy, and economists link the box to the post-war boom in world trade. Repeatable insight: one box, never unpacked on the way.",
+  "editorial_contribution": {
+   "type": "visual model",
+   "statement": "A code-built port shows one yellow box moving whole from ship to truck to train under two gantry cranes (the cargo never handled), contrasted with a break-bulk ship loaded piece by piece; McLean's own 1956 estimate as to-scale bars (almost $6 vs about 16 cents a ton), the Ideal X's 58 boxes counted onto deck, and the TEU unit (20 ft = 1, 40 ft = 2) leading to today's 24,000+ unit ships."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "MINIATURE_WORLD",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "3D studio port (Blender Workbench, code-built models): a container ship at a quay with ~150 colored boxes and one yellow box; a gantry crane lifts the yellow box onto a truck chassis, the truck drives down the quay to a second gantry that sets the box on a train flatcar; the cargo stays packed inside throughout. Contrast stage: a break-bulk ship with an open hold, a boom lowering crates, sacks and barrels one by one. Ideal X stage: a tanker with 58 boxes popping on. Cost stage: to-scale bars. Unit stage: 20 ft vs 40 ft box, then the hero ship wide with 24,000+. End: doors open on product boxes, a yard of stacks multiplying.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question headline top (2-3 lines); container ship, gantry crane, truck and train large in frame, yellow box highlighted",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred phrase) + 3 mode labels",
+   "main_object": "container ship at a quay with truck and train"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: cost figures are McLean's own 1956 estimate as reported by the Port Authority of NY & NJ ($5.86) and Rodrigue's Geography of Transport Systems ($5.83; 'less than $0.16'), so the script says 'almost six dollars' and 'about 16 cents'; ~97% is our arithmetic; models, ship size, Ideal X deck layout and the trade-boom yard are illustrative; 'over 24,000' from MSC Irina's 24,346 TEU (2023), true whether or not a larger ship exists.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic ships, cranes, trucks, trains and boxes with no company logos or liveries; narration Kokoro (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261218-048 Why are most top chips made in Taiwan? (Vox map, chip supply; this is the shipping box mechanism, 3D)",
+   "BB-20261217-046 How does the power grid keep your lights on? (built lane, 3D system; different industry)",
+   "BB-20261128 Hormuz gas price (shipping chokepoint and oil prices; this is container handling, not routes or oil)"
+  ],
+  "render_review_status": "qa_passed"
+ }
+}
