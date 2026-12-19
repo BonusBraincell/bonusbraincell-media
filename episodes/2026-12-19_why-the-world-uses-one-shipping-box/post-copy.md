@@ -25,7 +25,7 @@ Before containers, dockworkers packed loose cargo into ships' holds by hand. In 
 Key moments:
 0:00 Why does the world use one box?
 0:12 1956: the Ideal X
-0:19 Ship to truck to train
+0:20 Ship to truck to train
 0:25 Loading cost per ton
 
 Sources:

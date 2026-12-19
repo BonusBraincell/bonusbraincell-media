@@ -50,6 +50,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-14 | How does a nuclear power plant make electricity? | https://www.instagram.com/reel/Dg761UqvUsP/ | https://www.tiktok.com/@bonusbraincell/video/7719202547054939406 | https://www.youtube.com/watch?v=RdW_heUA9H4 |
 | 2026-12-15 | How does a Formula 1 car stick to the track? | https://www.instagram.com/reel/Dg_OsWIxj-B/ | https://www.tiktok.com/@bonusbraincell/video/7719679606785133854 | https://www.youtube.com/watch?v=piFAT4glm7w |
 | 2026-12-17 | How does the power grid keep your lights on? | https://www.instagram.com/reel/DhEXvqbBOZ_/ | https://www.tiktok.com/@bonusbraincell/video/7720420569707007245 | https://www.youtube.com/watch?v=aZ7S_miOeCA |
+| 2026-12-19 | Why does the world use one box? | https://www.instagram.com/reel/DhJhqNmNgpQ/ | https://www.tiktok.com/@bonusbraincell/video/7721163275932617997 | https://www.youtube.com/watch?v=sN22nBN3PlA |
 
 ## The Fine Print · YouTube playlist: https://www.youtube.com/playlist?list=PLMZBO_ORWou4
 | Date | Episode | Instagram | TikTok | YouTube |
