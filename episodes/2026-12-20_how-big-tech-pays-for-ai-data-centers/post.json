@@ -1,0 +1,99 @@
+{
+ "post_id": "BB-20261220-051",
+ "candidate_id": "NEWS-20261220A",
+ "slot_date": "2026-12-20",
+ "slot": "A",
+ "mode": "CALENDAR",
+ "title": "How does Big Tech pay for AI data centers?",
+ "series": "Follow the Money",
+ "lane": "news",
+ "narrator": "am_fenrir",
+ "look": "studio3d",
+ "look_reason": "Business/finance deal with no geography: the ownership, debt and rent flows work best as physical objects (campus on an 80/20 joint-venture pedestal, bond certificates, rent coins, to-scale bars); S3D routing for money without a map.",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "status": "ready_to_upload",
+ "duration_s": 50.9,
+ "caption_instagram": "TL;DR: Big Tech can pay for AI data centers with outside investors and debt, then rent the buildings back.\n\nOne-liner: \"Meta will rent its new AI campus from a company it owns just 20% of.\"\n\nKnowledge pearl: The Fed's Nov. 2026 report says Big Tech's leases that haven't started yet top $1 trillion, undiscounted.\n\nEducational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #AI #datacenters #bonds #explained",
+ "caption_tiktok": "TL;DR: Big Tech can pay for AI data centers with outside investors and debt, then rent the buildings back.\n\nOne-liner: \"Meta will rent its new AI campus from a company it owns just 20% of.\"\n\nKnowledge pearl: The Fed's Nov. 2026 report says Big Tech's leases that haven't started yet top $1 trillion, undiscounted.\n\nEducational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #AI #datacenters #bonds #explained",
+ "youtube_title": "How Big Tech pays for AI data centers (Meta's $27B deal)",
+ "youtube_description": "Big Tech can pay for AI data centers with outside investors and borrowed money, then rent the buildings back.\n\nMeta's Hyperion campus in Louisiana (about $27 billion) is owned by a joint venture: funds managed by Blue Owl own 80%, Meta 20%, and part of Blue Owl's money was borrowed from bond investors such as PIMCO. Meta signed leases with a four-year initial term and options to extend, plus a capped residual value guarantee covering the first 16 years. The Fed says AI-related debt issuance topped $680 billion by October 2026, up from $130 billion in 2023, and reports on Dec. 17, 2026 (CNBC, TokenPost) said lenders are getting more selective, with data-center bond (ABS) spreads up from Q1.\n\nKey moments\n0:00 Meta won't own most of its AI campus\n0:12 Who owns it: 80/20\n0:26 The AI borrowing boom and who holds the debt\n\nSources:\n- Meta, \"Meta Announces Joint Venture with Funds Managed by Blue Owl Capital to Develop Hyperion Data Center\" (Oct. 21, 2025): https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center/default.aspx\n- Federal Reserve, Financial Stability Report (Nov. 2026), Box 2.2: https://www.federalreserve.gov/publications/2026-november-financial-stability-report-borrowing-by-businesses-and-households.htm\n- CNBC, \"Wall Street is growing wary of AI debt\" (Dec. 17, 2026): https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html\n- TokenPost, \"Lenders Tighten Terms for AI Data Center Financing\" (Dec. 17, 2026): https://www.tokenpost.com/news/business/77116\nFigures as of Dec. 17-20, 2026.\n\nEducational only, not financial advice.\nMore in this series: Follow the Money playlist on our channel.\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #AI #finance",
+ "youtube_tags": [
+  "how big tech pays for ai data centers",
+  "ai data center financing",
+  "meta hyperion blue owl",
+  "ai debt",
+  "data center bonds",
+  "joint venture explained",
+  "ai bubble debt",
+  "Follow the Money",
+  "explained",
+  "who holds ai debt"
+ ],
+ "pinned_comment": "Should the next one explain how a bond \"spread\" works, the number lenders just raised?",
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "qa_report": {
+   "workflow": "studio3d",
+   "kit": "templates/studio3d v1",
+   "duration_s": 50.9,
+   "duration_range": [
+    30,
+    55
+   ],
+   "duration_ok": true,
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "first_frame": "cover",
+   "narrator": "am_fenrir",
+   "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -43.3
+   },
+   "scenes": 11,
+   "pass_": true
+  },
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 2,
+   "claims_checked": 33,
+   "swaps": 0,
+   "checker": "fresh general-purpose agent (WebFetch only); round 1 FAIL with 4 must-fix (Fed attribution of 'not just Big Tech's problem', 'this week' timing of spreads, 'built on borrowed money' overstatement, CNBC credit), all fixed; round 2 PASS"
+  },
+  "editorial_gate": "PASS (0 warnings)"
+ },
+ "record": {
+  "question": "How do tech giants pay for AI data centers, and why are investors nervous?",
+  "audience_reason": "AI, Meta and 'AI bubble' worries are in the news every day, and this week (Dec 17, 2026) lenders got more selective about financing data centers. Most viewers assume Big Tech simply pays cash. So-what: a big share of the AI build-out is financed with debt that the Fed says reaches insurers, bond funds and banks, so an AI slowdown would not stay inside tech companies. Repeatable insight: Meta will rent its AI campus from a company it owns 20% of, funded partly by bond investors.",
+  "editorial_contribution": {
+   "type": "visual model",
+   "statement": "Meta's Hyperion deal (Meta release, Oct 21 2025) built as a physical model: 27 to-scale $1B bundles, a joint-venture pedestal split to scale 80/20, bond certificates flowing into the Blue Owl side, rent coins flowing from tenant Meta through the venture to lenders, and a to-scale year bar for the 4-year lease vs the 16-year residual value guarantee; then the Fed's Nov 2026 figures as to-scale bars ($130B in 2023 vs $680B+ by Oct 2026), this week's lender pullback (data-center bond spreads 1.95 -> 2.57 points) and the Fed's map of who holds the debt."
+  },
+  "narrative_structure": "consequence_unfolding",
+  "animation_approach": "SYSTEM_CUTAWAY",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). Hero: a white AI data-center campus (two long halls with vent stripes, rooftop fan cylinders, a substation) on a plinth. The campus lifts and a navy JOINT VENTURE pedestal rises beneath it; the pedestal splits to scale into an 80% navy BLUE OWL FUNDS block and a 20% yellow META block. Bond certificates fly from a BOND INVESTORS stack into the 80% side, adding a yellow borrowed layer. A white META tower pays green rent coins into the venture, which pass on to the bond investors. A to-scale timeline shows the 4-year initial lease against the 16-year guarantee and a capped payment stack. Data stage: to-scale $130B vs $680B+ bars, a red arrow for this week's higher bond spreads. Network stage: yellow tubes from a debt stack to INSURERS, BOND FUNDS and BANKS. Ending: the campus on its debt layer.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question headline top (3 lines); campus model large on the 80/20 ownership pedestal, META 20% label",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred phrase) + two labels",
+   "main_object": "AI data-center campus on an ownership pedestal"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the debt share inside the Blue Owl side is not disclosed, so its size on screen is labeled ILLUSTRATIVE; the rent and payment flows are illustrative (no rent figures shown); the campus model is generic, not Hyperion's real layout (labeled ILLUSTRATIVE); $680B is the Fed's 'advanced computing-related debt issuance' through October 2026 vs $130B in all of 2023; spreads are five-year single-A data-center ABS averages (CNBC/TokenPost, Dec 17, 2026). No predictions.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic buildings, money bundles, certificates and coins (no company logos or marks); narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261217-045 What does a leveraged buyout actually do? (borrowed money to buy a company; this is project financing and leasing of data centers, plus who holds AI debt)",
+   "BB-20261218-048 Why are most top chips made in Taiwan? (AI hardware supply; this is how the buildings are financed)",
+   "BB-20261210-032 Why did the Tesla-SpaceX merger talks fall apart? (big-tech deal news; different mechanism)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "platforms": {},
+ "vidiq_post_id": null,
+ "package_folder": "Ready to Upload/2026-12-20_BB-20261220-051_how-big-tech-pays-for-ai-data-centers"
+}

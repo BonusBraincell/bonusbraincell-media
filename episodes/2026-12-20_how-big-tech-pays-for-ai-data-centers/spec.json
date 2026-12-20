@@ -1,0 +1,258 @@
+{
+  "workflow": "studio3d",
+  "title": "How does Big Tech pay for AI data centers?",
+  "series": "Follow the Money",
+  "post_id": "BB-20261220-051",
+  "slot_date": "2026-12-20",
+  "slot": "A",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "How does Big Tech pay for *AI data centers*?",
+  "disclaimer": "Educational only, not financial advice.",
+  "record": {
+    "question": "How do tech giants pay for AI data centers, and why are investors nervous?",
+    "audience_reason": "AI, Meta and 'AI bubble' worries are in the news every day, and this week (Dec 17, 2026) lenders got more selective about financing data centers. Most viewers assume Big Tech simply pays cash. So-what: a big share of the AI build-out is financed with debt that the Fed says reaches insurers, bond funds and banks, so an AI slowdown would not stay inside tech companies. Repeatable insight: Meta will rent its AI campus from a company it owns 20% of, funded partly by bond investors.",
+    "editorial_contribution": {
+      "type": "visual model",
+      "statement": "Meta's Hyperion deal (Meta release, Oct 21 2025) built as a physical model: 27 to-scale $1B bundles, a joint-venture pedestal split to scale 80/20, bond certificates flowing into the Blue Owl side, rent coins flowing from tenant Meta through the venture to lenders, and a to-scale year bar for the 4-year lease vs the 16-year residual value guarantee; then the Fed's Nov 2026 figures as to-scale bars ($130B in 2023 vs $680B+ by Oct 2026), this week's lender pullback (data-center bond spreads 1.95 -> 2.57 points) and the Fed's map of who holds the debt."
+    },
+    "narrative_structure": "consequence_unfolding",
+    "animation_approach": "SYSTEM_CUTAWAY",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). Hero: a white AI data-center campus (two long halls with vent stripes, rooftop fan cylinders, a substation) on a plinth. The campus lifts and a navy JOINT VENTURE pedestal rises beneath it; the pedestal splits to scale into an 80% navy BLUE OWL FUNDS block and a 20% yellow META block. Bond certificates fly from a BOND INVESTORS stack into the 80% side, adding a yellow borrowed layer. A white META tower pays green rent coins into the venture, which pass on to the bond investors. A to-scale timeline shows the 4-year initial lease against the 16-year guarantee and a capped payment stack. Data stage: to-scale $130B vs $680B+ bars, a red arrow for this week's higher bond spreads. Network stage: yellow tubes from a debt stack to INSURERS, BOND FUNDS and BANKS. Ending: the campus on its debt layer.",
+    "cover_composition": {
+      "type": "object_hero",
+      "layout": "question headline top (3 lines); campus model large on the 80/20 ownership pedestal, META 20% label",
+      "environment": "studio3d",
+      "text_amount": "headline (one starred phrase) + two labels",
+      "main_object": "AI data-center campus on an ownership pedestal"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the debt share inside the Blue Owl side is not disclosed, so its size on screen is labeled ILLUSTRATIVE; the rent and payment flows are illustrative (no rent figures shown); the campus model is generic, not Hyperion's real layout (labeled ILLUSTRATIVE); $680B is the Fed's 'advanced computing-related debt issuance' through October 2026 vs $130B in all of 2023; spreads are five-year single-A data-center ABS averages (CNBC/TokenPost, Dec 17, 2026). No predictions.",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic buildings, money bundles, certificates and coins (no company logos or marks); narration Kokoro am_fenrir (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261217-045 What does a leveraged buyout actually do? (borrowed money to buy a company; this is project financing and leasing of data centers, plus who holds AI debt)",
+      "BB-20261218-048 Why are most top chips made in Taiwan? (AI hardware supply; this is how the buildings are financed)",
+      "BB-20261210-032 Why did the Tesla-SpaceX merger talks fall apart? (big-tech deal news; different mechanism)"
+    ],
+    "render_review_status": "qa_passed"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Meta won't own most of its new AI campus. Here's how.",
+      "caption": "Meta won't own most|of its new AI campus.|Here's how.",
+      "speed": 1.16,
+      "subject": "hero: a white AI data-center campus (two long halls, rooftop fans, substation) on a plinth; a to-scale ownership base under it: navy 80% block, white 20% META block",
+      "explain": {
+        "understand": "payoff first: Meta owns only a 20% stake in the joint venture that will own its Hyperion campus",
+        "objects": "data-center campus model, ownership base split 80/20",
+        "change": "camera drifts; META 20% label pops",
+        "cause": "Meta release Oct 21, 2025: Blue Owl funds own 80%, Meta 20%",
+        "text": [
+          "How does Big Tech pay for *AI data centers*?",
+          "META OWNS 20%",
+          "HYPERION CAMPUS · LOUISIANA"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Hyperion, in Louisiana, costs about 27 billion dollars. So who pays?",
+      "caption": "Hyperion, in Louisiana,|costs about 27 billion dollars.|So who pays?",
+      "speed": 1.16,
+      "subject": "27 green money bundles ($1B each) drop into a 9x3 grid beside the campus; a big $27B counts up",
+      "explain": {
+        "understand": "the scale of the project: about $27 billion in total development costs",
+        "objects": "campus, 27 money bundles ($1B each)",
+        "change": "bundles drop in one by one, counter climbs to $27B",
+        "cause": "Meta release: total development costs of approximately $27 billion",
+        "text": [
+          "*$27 billion* to build",
+          "1 BUNDLE = $1B",
+          "ABOUT $27B"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Meta formed a joint venture: a separate company that owns it.",
+      "caption": "Meta formed a joint venture:|a separate company|that owns it.",
+      "speed": 1.17,
+      "subject": "the campus lifts; a navy JOINT VENTURE pedestal rises under it, the money bundles slide into the pedestal",
+      "explain": {
+        "understand": "a joint venture is a separate company; it, not Meta, owns the campus",
+        "objects": "campus, JOINT VENTURE pedestal",
+        "change": "pedestal rises under the campus, money moves into it",
+        "cause": "Meta release: joint venture with funds managed by Blue Owl Capital to develop and own the campus",
+        "text": [
+          "A *separate company* owns it",
+          "JOINT VENTURE",
+          "OWNS THE CAMPUS"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Funds managed by Blue Owl own 80 percent. Meta keeps 20.",
+      "caption": "Funds managed by Blue Owl|own 80 percent.|Meta keeps 20.",
+      "speed": 1.17,
+      "subject": "the pedestal splits to scale: a wide navy 80% block (BLUE OWL FUNDS) and a narrow white 20% block (META)",
+      "explain": {
+        "understand": "the ownership split of the joint venture",
+        "objects": "pedestal split into 80% and 20% blocks",
+        "change": "blocks separate and grow labels",
+        "cause": "Meta release: Blue Owl funds 80%, Meta 20%",
+        "text": [
+          "Who owns it: *80 / 20*",
+          "BLUE OWL FUNDS 80%",
+          "META 20%",
+          "TO SCALE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Part of Blue Owl's share is borrowed from bond investors.",
+      "caption": "Part of Blue Owl's share|is borrowed|from bond investors.",
+      "speed": 1.16,
+      "subject": "a stack of white bond certificates (BOND INVESTORS) on the left; certificates fly into the navy 80% block, which gains a yellow BORROWED layer",
+      "explain": {
+        "understand": "some of the money is debt, borrowed from bond investors",
+        "objects": "bond-investor stack, certificates, 80% block",
+        "change": "certificates fly from investors into the 80% block",
+        "cause": "Meta release: a portion funded through debt issued to PIMCO and other bond investors in a private securities offering",
+        "text": [
+          "Part of it is *borrowed*",
+          "BOND INVESTORS",
+          "BORROWED",
+          "SHARE ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Once built, Meta rents it, on leases starting at four years.",
+      "caption": "Once built,|Meta rents it,|on leases|starting at four years.",
+      "speed": 1.16,
+      "subject": "a white META tower in front; green rent coins flow from META into the joint venture, then on to the bond investors",
+      "explain": {
+        "understand": "Meta becomes the tenant; its rent flows to the joint venture, which pays its lenders",
+        "objects": "META tower, campus on pedestal, green coins, bond-investor stack",
+        "change": "coins stream META -> joint venture -> investors",
+        "cause": "Meta release: Meta has entered into operating leases with an initial lease term of four years with options to extend",
+        "text": [
+          "Meta pays *rent*",
+          "META = TENANT",
+          "RENT",
+          "4-YR FIRST TERM, CAN EXTEND"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "If Meta leaves in the first 16 years, it may owe a capped payment.",
+      "caption": "If Meta leaves|in the first 16 years,|it may owe|a capped payment.",
+      "speed": 1.17,
+      "subject": "timeline stage: a to-scale bar of years: a short white 4-year lease segment, then a yellow 16-year guarantee bar grows; a capped coin stack with a lid",
+      "explain": {
+        "understand": "Meta's residual value guarantee: if it doesn't renew or ends a lease in the first 16 years (conditions apply), it makes a capped payment",
+        "objects": "year timeline, 4-year lease bar, 16-year guarantee bar, capped payment stack",
+        "change": "guarantee bar grows from year 0 to 16; payment stack appears with a lid",
+        "cause": "Meta release: residual value guarantee for the first 16 years of operations; capped cash payment if a lease is not renewed or is terminated and conditions are met",
+        "text": [
+          "The *16-year* safety net",
+          "FIRST LEASE: 4 YRS",
+          "GUARANTEE: FIRST 16 YRS",
+          "CAPPED PAYMENT",
+          "TO SCALE (YEARS)"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The Fed says AI-related debt issuance topped 680 billion dollars by October, up from 130 billion in 2023.",
+      "caption": "The Fed says AI-related debt issuance|topped 680 billion dollars|by October,|up from 130 billion in 2023.",
+      "speed": 1.18,
+      "subject": "data stage: two to-scale bars: navy 2023 $130B, yellow 2026 (to Oct.) $680B+ grows fivefold",
+      "explain": {
+        "understand": "borrowing for AI computing has grown about fivefold",
+        "objects": "two to-scale bars",
+        "change": "2023 bar, then the 2026 bar grows past it",
+        "cause": "Federal Reserve Financial Stability Report, Nov 2026, Box 2.2: more than $680 billion by October 2026, about fivefold from $130 billion in all of 2023",
+        "text": [
+          "AI borrowing: *about 5x*",
+          "2023: $130B",
+          "BY OCT. 2026: $680B+",
+          "TO SCALE",
+          "Federal Reserve, Financial Stability Report, Nov. 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "This week, reports said lenders are getting pickier... and charging more.",
+      "caption": "This week, reports said|lenders are getting pickier...|and charging more.",
+      "speed": 1.16,
+      "subject": "same stage: a red arrow rises beside a bond certificate; a small gate closes partly in front of the bars",
+      "explain": {
+        "understand": "news: lenders are more selective about data-center financing and spreads on data-center bonds rose",
+        "objects": "bond certificate, red up arrow",
+        "change": "arrow rises",
+        "cause": "CNBC Dec 17, 2026 (via Morningbeat) and TokenPost Dec 17, 2026: lenders more selective; five-year single-A data center ABS averaged 257 bp over Treasurys in the three months through early Dec, up from 195 bp in Q1",
+        "text": [
+          "Lenders get *pickier*",
+          "DATA-CENTER ABS SPREADS: 1.95 -> 2.57 PTS",
+          "AS OF DEC. 17, 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The Fed says that debt reaches insurers, bond funds and banks, and it's watching those links closely.",
+      "caption": "The Fed says that debt reaches|insurers, bond funds and banks,|and it's watching|those links closely.",
+      "speed": 1.16,
+      "subject": "network stage: a yellow debt stack in the middle; yellow tubes grow out to three buildings: INSURERS, BOND FUNDS, BANKS",
+      "explain": {
+        "understand": "so-what: the debt behind AI data centers is held across the financial system, not only by tech firms",
+        "objects": "debt stack, three holder buildings, connecting tubes",
+        "change": "tubes grow to each holder",
+        "cause": "Fed FSR Nov 2026 Box 2.2: riskier SPE tranches go to high-yield funds, life insurers, BDCs and private debt vehicles; largest U.S. banks have close to $1 trillion of exposure to tech firms, data center developers, SPEs, private credit and utilities",
+        "text": [
+          "Who holds the *debt*",
+          "INSURERS",
+          "BOND FUNDS",
+          "BANKS",
+          "Federal Reserve, Nov. 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "The AI boom runs on chips... and more and more borrowed money. Follow for one bonus braincell per scroll.",
+      "caption": "The AI boom runs on chips...|and more and more borrowed money.|Follow for one|bonus braincell per scroll.",
+      "speed": 1.16,
+      "subject": "hero again, wide: the campus on its 80/20 pedestal with the yellow borrowed layer underneath",
+      "explain": {
+        "understand": "image to remember: the campus sits on borrowed money",
+        "objects": "campus, pedestal, debt layer",
+        "change": "camera pulls back; debt layer highlights",
+        "cause": "recap",
+        "text": [
+          "More *borrowed money*",
+          "Educational only, not financial advice."
+        ]
+      }
+    }
+  ]
+}
