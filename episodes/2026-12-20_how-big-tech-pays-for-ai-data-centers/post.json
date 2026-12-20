@@ -12,7 +12,7 @@
  "look_reason": "Business/finance deal with no geography: the ownership, debt and rent flows work best as physical objects (campus on an 80/20 joint-venture pedestal, bond certificates, rent coins, to-scale bars); S3D routing for money without a map.",
  "design_system": "studio3d",
  "workflow": "studio3d",
- "status": "ready_to_upload",
+ "status": "published",
  "duration_s": 50.9,
  "caption_instagram": "TL;DR: Big Tech can pay for AI data centers with outside investors and debt, then rent the buildings back.\n\nOne-liner: \"Meta will rent its new AI campus from a company it owns just 20% of.\"\n\nKnowledge pearl: The Fed's Nov. 2026 report says Big Tech's leases that haven't started yet top $1 trillion, undiscounted.\n\nEducational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #AI #datacenters #bonds #explained",
  "caption_tiktok": "TL;DR: Big Tech can pay for AI data centers with outside investors and debt, then rent the buildings back.\n\nOne-liner: \"Meta will rent its new AI campus from a company it owns just 20% of.\"\n\nKnowledge pearl: The Fed's Nov. 2026 report says Big Tech's leases that haven't started yet top $1 trillion, undiscounted.\n\nEducational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #AI #datacenters #bonds #explained",
@@ -91,9 +91,30 @@
    "BB-20261218-048 Why are most top chips made in Taiwan? (AI hardware supply; this is how the buildings are financed)",
    "BB-20261210-032 Why did the Tesla-SpaceX merger talks fall apart? (big-tech deal news; different mechanism)"
   ],
-  "render_review_status": "qa_passed"
+  "render_review_status": "published"
  },
- "platforms": {},
- "vidiq_post_id": null,
- "package_folder": "Ready to Upload/2026-12-20_BB-20261220-051_how-big-tech-pays-for-ai-data-centers"
+ "platforms": {
+  "instagram": {
+   "status": "published",
+   "url": "https://www.instagram.com/reel/DhLoQTuBgnv/",
+   "external_id": "18143000095656624",
+   "timestamp": "2026-12-20T19:16:42Z",
+   "pinned_comment_id": "18394790374224455"
+  },
+  "tiktok": {
+   "status": "published",
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7721466326904032526",
+   "external_id": "7721466326904032526",
+   "timestamp": "2026-12-20T19:16:42Z"
+  },
+  "youtube": {
+   "status": "published",
+   "url": "https://www.youtube.com/watch?v=o1eEgBDyv-0",
+   "external_id": "o1eEgBDyv-0",
+   "timestamp": "2026-12-20T19:16:42Z",
+   "youtube_playlist": "pending_rob"
+  }
+ },
+ "vidiq_post_id": "a6aa56ee-b224-4b90-8d08-b8438c3f919a",
+ "package_folder": "Published/2026-12-20_BB-20261220-051_how-big-tech-pays-for-ai-data-centers"
 }
