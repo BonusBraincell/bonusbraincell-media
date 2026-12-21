@@ -1,0 +1,242 @@
+{
+ "workflow": "vox",
+ "title": "How did railroads build modern business?",
+ "series": "Follow the Money",
+ "post_id": "BB-20261221-052",
+ "slot_date": "2026-12-21",
+ "slot": "A",
+ "scene_module": "vox_scenes.py",
+ "design_system": "vox",
+ "environment": "vox_map",
+ "opening": "motion",
+ "duration_range": [
+  30,
+  55
+ ],
+ "music": {
+  "mood": "curious",
+  "bpm": 88,
+  "peak_db": -30
+ },
+ "record": {
+  "question": "How did railroads build modern American business, the stock market and the company you work for?",
+  "audience_reason": "Everyone knows railroads, a boss with a boss, and the stock market; most people don't know these grew up together. News hook: Union Pacific's proposed purchase of Norfolk Southern is still under federal review (12 support statements withdrawn, reported Dec 21, 2026). So-what: the org chart you report up and the shares in a retirement account follow a template the railroads set. Repeatable insight: railroads laid the track and drew the org chart.",
+  "editorial_contribution": {
+   "type": "connection everyday <-> system + visual model",
+   "statement": "We connect two things viewers live with (a boss's boss and the stock market) to one cause on a map: railroads needed more money than any American business had raised, so they sold stocks and bonds to investors from New York to Britain and Germany (Wall Street grew on them), and scattered owners needed hired managers, which produced the 1855 Erie org chart and the Pennsylvania Railroad's 1,000+ managers. We then relabel the 1800s chart into the viewer's own company chart and close on this week's UP-Norfolk Southern merger review."
+  },
+  "narrative_structure": "journey",
+  "animation_approach": "FOLLOW_THE_JOURNEY",
+  "secondary_approach": "MINIATURE_WORLD",
+  "custom_scene": "Vox map: simplified 1800s lines ink across the U.S.; the 1869 transcontinental line draws west with paper money piling up (illustrative); STOCK and BOND certificates fly from London and Berlin to New York, where certificate piles labeled RAILROADS grow on Wall Street; owner dots scatter while a locomotive runs and a MANAGERS tag rides with it; a paper org-chart tree draws itself (our sketch after the 1855 Erie diagram), widens to 50,000+ workers and a yellow 1,000+ manager layer, then relabels into SHAREHOLDERS / MANAGERS / YOU; finally UP's western and NS's eastern networks (simplified) join under an UNDER REVIEW stamp.",
+  "cover_composition": {
+   "type": "map_route",
+   "layout": "FIG card question top; U.S. map with yellow rail lines and a paper org-chart cutout pinned over the Midwest middle; ransom YOUR BOSS'S BOSS bottom",
+   "environment": "vox_map",
+   "text_amount": "question + one ransom phrase",
+   "main_object": "rail map + org-chart cutout"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: 'biggest group on the NYSE' = HBS 'highest percentage of listed stocks and bonds until WWI', consistent with Frydman/Hilt/Mostrom (railroads outnumbered other listed firms until ~1905); 'shaped by' is our summary of Chandler/Perrow (via HBS and Cambridge); rail lines, money stacks, owner dots and certificate pile heights are illustrative; UP/NS networks are simplified sketches, not route maps; the org chart is our own sketch, not a copy of the 1855 diagram.",
+  "asset_provenance": "All visuals code-drawn with templates/vox (Natural Earth 1:50m public domain; Source Serif 4, Courier Prime, Anton SIL OFL 1.1; Special Elite Apache 2.0). Narration Kokoro af_nova (Apache-2.0). Music bed and sound effects synthesized (templates/sfx.py). No photos, stock, logos or image models; the 1855 chart is not reproduced.",
+  "similar_recent_episodes": [
+   "BB-20261218-047 Why was AOL-Time Warner such a disaster? (history lane, a stock deal, not how companies are organized)",
+   "BB-20261219-050 Why does the world use one box? (freight logistics, trains appear only as carriers; not business history)",
+   "Nov 18 time-zones episode (railroads and clocks; this one is money and management, explicitly not time zones)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "scenes": [
+  {
+   "visual": "custom",
+   "tts": "Your boss's boss and the stock market were both shaped by railroads.",
+   "caption": "Your boss's boss|and the stock market|were both shaped|by railroads.",
+   "speed": 1.2,
+   "subject": "U.S. map: simplified 1800s rail lines ink on; an org-chart cutout and a stock certificate cutout pop beside them",
+   "explain": {
+    "understand": "the payoff up front: the modern company and the stock market grew out of the railroads",
+    "objects": "U.S. map, simplified rail lines, org-chart cutout, certificate cutout",
+    "change": "lines draw across the map, chart and certificate pop in, RAILROADS ransom",
+    "cause": "HBS Baker Library (railroads: first big business; finance; management); Perrow via HBS",
+    "text": [
+     "FIG. 01 Your boss's boss?",
+     "RAILROADS",
+     "SELECTED LINES, SIMPLIFIED"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Railroads needed more money than American businesses had ever raised.",
+   "caption": "Railroads needed more money|than American businesses|had ever raised.",
+   "speed": 1.2,
+   "subject": "camera along the 1869 transcontinental line; paper money stacks pile up beside the track (illustrative)",
+   "explain": {
+    "understand": "the cause: railroads needed unprecedented capital",
+    "objects": "transcontinental line (simplified), Promontory note, money stacks (illustrative)",
+    "change": "line draws west, stacks pile up, NEVER BEFORE ransom",
+    "cause": "Encyclopedia.com (Dictionary of American History, Railroads: Finance): more capital than American businesses had ever raised; HBS: extraordinary amount of capital",
+    "text": [
+     "FIG. 02 Huge bills",
+     "1869 \u00b7 FIRST TRANSCONTINENTAL \u00b7 NPS",
+     "NEVER BEFORE",
+     "MONEY STACKS ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "So they sold stocks, slices of ownership, and bonds, loans with interest, to investors as far away as Europe.",
+   "caption": "So they sold stocks,|slices of ownership,|and bonds,|loans with interest,|to investors|as far away as Europe.",
+   "speed": 1.22,
+   "subject": "two paper certificates (STOCK = a slice, BOND = a loan + interest), then camera flies across the Atlantic; certificates travel along dashed routes from London and Berlin to New York",
+   "explain": {
+    "understand": "definitions of stock and bond; capital came from Europe too",
+    "objects": "STOCK and BOND certificate cutouts, pie slice, coin, Atlantic map, London/Berlin/New York dots, dashed routes",
+    "change": "certificates appear with their definitions, then fly over the Atlantic",
+    "cause": "HBS: investment banks sold railroad stock and underwrote securities; German and British investors; Investor.gov definitions",
+    "text": [
+     "FIG. 03 Selling slices",
+     "STOCK = A SLICE OF OWNERSHIP",
+     "BOND = A LOAN + INTEREST",
+     "BRITAIN",
+     "GERMANY",
+     "NEW YORK"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "For decades, railroads led the New York Stock Exchange.",
+   "caption": "For decades,|railroads led|the New York Stock Exchange.",
+   "speed": 1.2,
+   "subject": "close on New York: a stack of certificates grows; RAILROADS label on the tallest pile",
+   "explain": {
+    "understand": "railroad securities built the stock market",
+    "objects": "New York map, certificate piles labeled RAILROADS and OTHERS (illustrative heights), source note",
+    "change": "camera pushes into New York, piles grow, WALL STREET ransom",
+    "cause": "HBS: until WWI railroads the highest percentage of NYSE-listed stocks and bonds; Frydman, Hilt & Mostrom: industrials surpassed railroads in number of listings by 1905; HBS: stock market grew from a few shares in the 1830s to millions by the mid-1860s",
+    "text": [
+     "FIG. 04 Wall Street",
+     "WALL STREET",
+     "RAILROADS",
+     "PILES ILLUSTRATIVE",
+     "BIGGEST SHARE OF NYSE STOCKS & BONDS UNTIL WWI \u00b7 HBS"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "But scattered owners couldn't run trains. Hired managers did.",
+   "caption": "But scattered owners|couldn't run trains.|Hired managers did.",
+   "speed": 1.2,
+   "subject": "wide U.S. map: tiny owner dots scattered across two continents' edges; a locomotive cutout runs along a line; MANAGERS tag rides with it",
+   "explain": {
+    "understand": "separation of ownership and management",
+    "objects": "U.S. map, scattered owner dots (illustrative), locomotive cutout, OWNERS and MANAGERS tags",
+    "change": "owner dots scatter, train runs, HIRED MANAGERS ransom",
+    "cause": "Vanderbilt course outline: separation of ownership and management; HBS management page: middle and top managers in a hierarchy",
+    "text": [
+     "FIG. 05 Who runs it?",
+     "OWNERS",
+     "HIRED MANAGERS",
+     "ILLUSTRATIVE"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "In 1855, the Erie Railroad drew what's often called the first org chart.",
+   "caption": "In 1855,|the Erie Railroad drew|what's often called|the first org chart.",
+   "speed": 1.22,
+   "subject": "paper veil over the map; a branching org-chart tree draws itself from a GENERAL SUPERINTENDENT box",
+   "explain": {
+    "understand": "railroads invented the formal org chart",
+    "objects": "hand-drawn tree of boxes (our sketch), 1855 ransom, LOC credit note",
+    "change": "boxes and branches draw from the top down",
+    "cause": "Library of Congress item 2017586274 (D. C. McCallum, 1855); Slate 2014: generally recognized as the first formal organizational chart",
+    "text": [
+     "FIG. 06 The first org chart",
+     "1855",
+     "OUR SKETCH \u00b7 ORIGINAL: LIBRARY OF CONGRESS",
+     "GEN'L SUPT."
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "By the early 1870s, the Pennsylvania Railroad had over 50,000 workers and over 1,000 managers.",
+   "caption": "By the early 1870s,|the Pennsylvania Railroad|had over 50,000 workers|and over 1,000 managers.",
+   "speed": 1.24,
+   "subject": "the tree grows wide: many small worker boxes fill the bottom, a yellow manager layer in the middle; counters",
+   "explain": {
+    "understand": "the scale that made layered management necessary",
+    "objects": "org tree, worker row, manager layer in yellow, counters 50,000+ and 1,000+",
+    "change": "rows multiply, counters climb",
+    "cause": "Encyclopedia.com (Railroads: Finance): Pennsylvania RR in the 1870s employed more than 50,000 workers and needed over 1,000 managers; HBS: over 110,000 workers by 1891",
+    "text": [
+     "FIG. 07 Layers",
+     "50,000+ WORKERS",
+     "1,000+ MANAGERS",
+     "PENNSYLVANIA RR \u00b7 EARLY 1870s"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Sound familiar? Shareholders own it, managers run it, you report up.",
+   "caption": "Sound familiar?|Shareholders own it,|managers run it,|you report up.",
+   "speed": 1.2,
+   "subject": "the 1800s tree re-labels into a modern company chart: SHAREHOLDERS, BOARD, MANAGERS, YOU (yellow)",
+   "explain": {
+    "understand": "so-what: the viewer's own workplace and 401(k) shares follow this template",
+    "objects": "modern org chart boxes, YOU box in yellow, share certificate",
+    "change": "labels flip from 1800s titles to modern ones, YOU box lights",
+    "cause": "Perrow (Organizing America, via HBS): railroads set organizational forms that dominated industry for the next century",
+    "text": [
+     "FIG. 08 Sound familiar?",
+     "SHAREHOLDERS",
+     "MANAGERS",
+     "YOU"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Now Union Pacific wants to buy Norfolk Southern. Regulators are still reviewing it.",
+   "caption": "Now Union Pacific|wants to buy|Norfolk Southern.|Regulators are still|reviewing it.",
+   "speed": 1.22,
+   "subject": "U.S. map: a simplified western network (UNION PACIFIC) and eastern network (NORFOLK SOUTHERN) join at Chicago and St. Louis; UNDER REVIEW stamp, dated tag",
+   "explain": {
+    "understand": "the story is still live: the biggest proposed rail merger is under federal review",
+    "objects": "U.S. map, two simplified networks, join points, date tag, stamp",
+    "change": "west network draws, east network draws, they join in yellow, UNDER REVIEW stamp",
+    "cause": "Union Pacific 10-Q (Q3 2026): merger agreement July 28, 2025, STB review, expected close 2H 2027; The Loadstar Dec 21, 2026: review ongoing, 12 support statements withdrawn",
+    "text": [
+     "FIG. 09 Still news",
+     "UNION PACIFIC",
+     "NORFOLK SOUTHERN",
+     "UNDER REVIEW",
+     "AS OF DEC. 21, 2026 \u00b7 STB",
+     "ROUTES SIMPLIFIED"
+    ]
+   }
+  },
+  {
+   "visual": "custom",
+   "tts": "Railroads laid the track, and drew the org chart. Follow for one bonus braincell per scroll.",
+   "caption": "Railroads laid the track,|and drew the org chart.|Follow for one|bonus braincell per scroll.",
+   "speed": 1.2,
+   "subject": "push in: the rail map with the org chart cutout pinned over it; ink circle",
+   "explain": {
+    "understand": "the repeatable line",
+    "objects": "rail map, org-chart cutout, ink circle",
+    "change": "camera pushes in, circle draws, ransom",
+    "cause": "summary of scenes 2-8",
+    "text": [
+     "FIG. 10 The takeaway",
+     "TRACK + ORG CHART"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "workflow": "vox",
+  "kit": "templates/vox v1",
+  "duration_s": 51.78,
+  "duration_range": [
+    30,
+    55
+  ],
+  "duration_ok": true,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "first_frame": "cover",
+  "narrator": "af_nova",
+  "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -42.8
+  },
+  "scenes": 10,
+  "pass_": true
+}

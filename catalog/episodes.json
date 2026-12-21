@@ -1224,6 +1224,32 @@
    "ending_pattern": "image to remember (The AI boom runs on chips... and more and more borrowed money.)",
    "environment": "studio3d",
    "narrator": "am_fenrir"
+  },
+  {
+   "id": "BB-20261221-052",
+   "date": "2026-12-21",
+   "title": "How did railroads build modern business?",
+   "series": "Follow the Money",
+   "premise_keywords": [
+    "railroads and modern business",
+    "capital: more than U.S. businesses had ever raised",
+    "stocks and bonds sold to European investors",
+    "railroads biggest share of NYSE stocks/bonds until WWI",
+    "separation of ownership and management",
+    "1855 Erie org chart (McCallum)",
+    "Pennsylvania RR 50,000+ workers, 1,000+ managers early 1870s",
+    "UP-Norfolk Southern merger under STB review Dec 2026"
+   ],
+   "mix_lane": "history",
+   "look": "vox",
+   "narrative_structure": "journey",
+   "animation_approach": "FOLLOW_THE_JOURNEY",
+   "secondary_approach": "MINIATURE_WORLD",
+   "cover_composition": "map_route (U.S. rail lines in yellow + org-chart card + stock certificate; question top; ransom YOUR BOSS'S BOSS)",
+   "opener_pattern": "payoff/tension (Your boss's boss and the stock market were both shaped by railroads.)",
+   "ending_pattern": "image to remember (Railroads laid the track, and drew the org chart.)",
+   "environment": "vox_map",
+   "narrator": "af_nova"
   }
  ]
 }
