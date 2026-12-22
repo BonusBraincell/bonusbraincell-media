@@ -12,7 +12,7 @@
  "look_reason": "A machine with inner workings and two air flows: a 3D cutaway shows the fan, core, shaft and bypass air in motion (S3D routing: machines -> 3D studio); no geography.",
  "design_system": "studio3d",
  "workflow": "studio3d",
- "status": "ready_to_upload",
+ "status": "published",
  "duration_s": 49.72,
  "caption_instagram": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
  "caption_tiktok": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
@@ -108,7 +108,30 @@
    "BB-20261209-030 How do rockets work in space? (action-reaction with carried oxidizer; this is an air-breathing fan engine and bypass air)",
    "BB-20261212-035 How do airlines decide what your seat costs? (fare buckets; this uses fuel's cost share only as the so-what)"
   ],
-  "render_review_status": "qa_passed"
+  "render_review_status": "published"
  },
- "platforms": {}
+ "platforms": {
+  "instagram": {
+   "status": "published",
+   "url": "https://www.instagram.com/reel/DhQgu-7hspK/",
+   "external_id": "18133949776884314",
+   "timestamp": "2026-12-22T16:50Z",
+   "comment_id": "18062616971814806"
+  },
+  "tiktok": {
+   "status": "published",
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7722170136823647501",
+   "external_id": "7722170136823647501",
+   "timestamp": "2026-12-22T16:50Z"
+  },
+  "youtube": {
+   "status": "published",
+   "url": "https://www.youtube.com/watch?v=WLP_BelGT2E",
+   "external_id": "WLP_BelGT2E",
+   "timestamp": "2026-12-22T16:50Z",
+   "youtube_playlist": "pending_rob",
+   "thumbnail_image_id": "7cdf4c7c-6be5-4f73-8979-920cbc1d1756"
+  },
+  "vidiq_post_id": "c0b0be69-79e4-4e2a-ac30-9a7892e4c47b"
+ }
 }
