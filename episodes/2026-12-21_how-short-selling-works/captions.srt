@@ -1,0 +1,124 @@
+1
+00:00:00,600 --> 00:00:01,805
+How do you make money
+
+2
+00:00:01,805 --> 00:00:02,921
+when a stock falls?
+
+3
+00:00:02,921 --> 00:00:03,904
+You sell a share
+
+4
+00:00:03,904 --> 00:00:04,886
+you don't own.
+
+5
+00:00:05,036 --> 00:00:06,510
+First, you borrow a share,
+
+6
+00:00:06,510 --> 00:00:08,028
+usually from your broker.
+
+7
+00:00:08,178 --> 00:00:09,610
+You sell it right away,
+
+8
+00:00:09,610 --> 00:00:10,934
+say for 60 dollars.
+
+9
+00:00:11,084 --> 00:00:12,774
+Now you owe one share back.
+
+10
+00:00:12,924 --> 00:00:14,373
+If the price drops to 40,
+
+11
+00:00:14,373 --> 00:00:15,961
+buy it back, return it,
+
+12
+00:00:15,961 --> 00:00:16,705
+keep 20.
+
+13
+00:00:16,855 --> 00:00:18,294
+If it climbs to 80,
+
+14
+00:00:18,294 --> 00:00:19,420
+you lose 20.
+
+15
+00:00:19,570 --> 00:00:20,537
+The catch?
+
+16
+00:00:20,537 --> 00:00:22,835
+A price can only fall to zero...
+
+17
+00:00:22,835 --> 00:00:24,709
+but it can keep climbing.
+
+18
+00:00:24,709 --> 00:00:26,855
+So your loss has no ceiling.
+
+19
+00:00:27,005 --> 00:00:29,134
+Meanwhile, you pay interest on the loan,
+
+20
+00:00:29,134 --> 00:00:30,380
+plus any dividends.
+
+21
+00:00:30,530 --> 00:00:32,194
+And when many short sellers
+
+22
+00:00:32,194 --> 00:00:33,353
+buy back at once,
+
+23
+00:00:33,353 --> 00:00:35,218
+the price can jump even higher.
+
+24
+00:00:35,218 --> 00:00:36,769
+That's a short squeeze.
+
+25
+00:00:36,919 --> 00:00:38,602
+Brokers report short positions
+
+26
+00:00:38,602 --> 00:00:39,537
+twice a month,
+
+27
+00:00:39,537 --> 00:00:40,940
+and FINRA publishes them
+
+28
+00:00:40,940 --> 00:00:42,385
+for every listed stock.
+
+29
+00:00:42,535 --> 00:00:44,362
+Sell first, buy later...
+
+30
+00:00:44,362 --> 00:00:46,677
+gain capped, loss uncapped.
+
+31
+00:00:46,677 --> 00:00:49,690
+Follow for one bonus braincell per scroll.
+

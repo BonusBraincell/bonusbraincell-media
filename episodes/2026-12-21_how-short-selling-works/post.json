@@ -1,0 +1,119 @@
+{
+ "post_id": "BB-20261221-053",
+ "candidate_id": "CHARTER-20261221B",
+ "slot_date": "2026-12-21",
+ "slot": "B",
+ "mode": "AUTOPILOT",
+ "title": "How does short selling work?",
+ "series": "Follow the Money",
+ "lane": "money",
+ "narrator": "am_michael",
+ "look": "studio3d",
+ "look_reason": "Money mechanism with no geography: a borrowed share, coins and a price pillar make the asymmetry physical (S3D routing: business/money without a map -> objects as metaphors).",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "status": "ready_to_upload",
+ "duration_s": 49.74,
+ "caption_instagram": "TL;DR: Short sellers borrow a share, sell it, and hope to buy it back cheaper. The gain is capped; the loss isn't.\n\nOne-liner: \"Sell first, buy later: gain capped, loss uncapped.\"\n\nKnowledge pearl: Not every short is a bet. Market makers also short sell to supply shares when buyers show up unexpectedly, per the SEC's Investor.gov.\n\nExample numbers from Investor.gov, per share, before costs. Educational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #shortselling #stockmarket #investing #explained",
+ "caption_tiktok": "TL;DR: Short sellers borrow a share, sell it, and hope to buy it back cheaper. The gain is capped; the loss isn't.\n\nOne-liner: \"Sell first, buy later: gain capped, loss uncapped.\"\n\nKnowledge pearl: Not every short is a bet. Market makers also short sell to supply shares when buyers show up unexpectedly, per the SEC's Investor.gov.\n\nExample numbers from Investor.gov, per share, before costs. Educational only, not financial advice.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFollowTheMoney #shortselling #stockmarket #investing #explained",
+ "youtube_title": "Short selling: how you profit when a stock falls",
+ "youtube_description": "Short selling means selling a share you don't own: you borrow it (usually from your broker), sell it, and later buy it back to return it. If the price falls, you keep the difference; if it rises, you lose.\n\nUsing Investor.gov's example: sell a borrowed share at $60. If it drops to $40, buy it back, return it and keep $20 (before costs). If it climbs to $80, you lose $20 (plus costs). A price can only fall to zero, but it can keep rising, so a short's loss has no ceiling. While the position is open you pay interest on the loan and owe any dividends to the lender. When many short sellers buy back at once, they can push the price even higher: a short squeeze. Brokers report short positions to FINRA twice a month, and FINRA publishes short interest for exchange-listed and OTC stocks.\n\nKey moments:\n0:00 How do you profit when a stock falls?\n0:08 Borrow a share, sell it at $60\n0:12 Price falls to $40, or climbs to $80\n0:19 Why the loss has no ceiling\n0:30 The short squeeze\n0:36 Where short positions are published\n\nSources:\n- SEC Investor.gov, Investor Bulletin: An Introduction to Short Sales: https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-introduction-short-sales\n- SEC Investor.gov, Stock Purchases and Sales: Long and Short: https://investor.gov/introduction-investing/basics/how-market-works/stock-purchases-sales-long-short\n- FINRA, Short Interest: What It Is, What It Is Not: https://finra.org/investors/insights/short-interest\n- FINRA, Equity Short Interest data: https://finra.org/finra-data/browse-catalog/equity-short-interest\n- Charles Schwab, Short it: answers about short selling: https://www.schwab.com/learn/story/short-it-answers-about-short-selling\n\n$10 coins, the interest drip, the squeeze and the report graphic are illustrations. Max gain of $60 is our arithmetic (stock to $0, before costs). Educational only, not financial advice.\n\nMore in this series: Follow the Money | Markets & Economics Explained\n\nNarration uses a synthetic (AI) voice. Graphics are original.\n\n#shorts #shortselling #stockmarket",
+ "youtube_tags": [
+  "short selling",
+  "how does short selling work",
+  "short selling explained",
+  "what is shorting a stock",
+  "short squeeze",
+  "short interest",
+  "unlimited loss short",
+  "borrow shares",
+  "Follow the Money",
+  "explained"
+ ],
+ "pinned_comment": "Gain capped, loss uncapped. Which surprised you more: the no-ceiling loss, or owing the dividends? What market move should we explain next?",
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "editorial_gate": "PASS (0 warnings, 140 narrated words)",
+  "retention_gates": "met (question in first 2 s, answer 'sell a share you don't own' by ~0:04; open question 'Now you owe one share back' ~0:11 answered by the $40/$80 beats; cover headline, line 1 and YouTube title make the same promise)",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 1,
+   "claims_checked": 16,
+   "swaps": [],
+   "checker": "fresh general-purpose agent, WebFetch only (6 sources re-opened); PASS with optional wording suggestions, all applied (narration lines 8-9 re-voiced before the final render)"
+  },
+  "frames_checked": [
+   0.1,
+   0.7,
+   2.5,
+   5.5,
+   8,
+   11.5,
+   14,
+   16.5,
+   19,
+   22.5,
+   25,
+   27,
+   30,
+   33,
+   36.5,
+   39,
+   42,
+   45,
+   48.5
+  ],
+  "qa_report": {
+   "workflow": "studio3d",
+   "kit": "templates/studio3d v1",
+   "duration_s": 49.74,
+   "duration_range": [
+    30,
+    55
+   ],
+   "duration_ok": true,
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "first_frame": "cover",
+   "narrator": "am_michael",
+   "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -42.6
+   },
+   "scenes": 11,
+   "pass_": true
+  }
+ },
+ "record": {
+  "question": "How does short selling work, and why can a short seller lose more than they make?",
+  "audience_reason": "Short sellers come up in every big market story and many viewers hold stocks in a 401(k) or app; few know a short means borrowing and selling a share you must later buy back. So-what: anyone can look up how heavily a stock they own is shorted (FINRA publishes short interest twice a month), and the mechanism explains why heavily shorted stocks can jump in a squeeze. Repeatable insight: gain capped, loss uncapped.",
+  "editorial_contribution": {
+   "type": "visual model",
+   "statement": "One borrowed share followed through the full trade on a three-party stage (broker, you, buyer) with to-scale $10 coins: borrow, sell for $60, owe a share, buy back at $40 (+$20) or $80 (-$20) using Investor.gov's own example numbers; then a to-scale price pillar shows the asymmetry (floor at $0, no ceiling), the carrying costs drip back to the broker, and the squeeze is shown as short sellers' own buy-backs pushing the pillar up; ends on where viewers can see short interest (FINRA, twice a month)."
+  },
+  "narrative_structure": "calculation_reveal",
+  "animation_approach": "COUNTERFACTUAL_MODEL",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). Hero row: a navy BROKER building, YOU (a figure on a pedestal) and a BUYER figure. A yellow share certificate travels broker -> you -> buyer while six green $10 coins come back; a red debt line marks the share owed. Two outcomes on the same row: price $40 (four coins out, share returned, two coins kept) and price $80 (all six coins plus two red ones out). Pillar stage: a to-scale price pillar on a $0 floor shrinks to zero then rises out of frame (no ceiling); five small short sellers fire BUY arrows into it (squeeze). Report stage: a FINRA-style short-interest sheet with a two-mark calendar.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question headline top (3 lines); big yellow share certificate over the YOU figure with a red down arrow, broker and buyer either side",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred word) + 3 small labels",
+   "main_object": "share certificate + red down arrow"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: $60/$40/$80 are Investor.gov's worked example, per share, before transaction costs; coins are $10 each; max gain $60 is our arithmetic (stock to $0, before costs); squeeze, interest drip and report bars are labeled illustrations; no real tickers, no short-interest figures shown.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic certificate, coins, figures, building and report sheet (no logos or marks; FINRA named only as a source); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261215-041 What is arbitrage, and why does it keep prices honest? (trading mechanism; this is borrowing shares to bet on a fall, asymmetric risk)",
+   "BB-20261213-038 Stocks now trade 23 hours a day. What changes? (market hours; this is short-sale mechanics)",
+   "BB-20261217-045 What does a leveraged buyout actually do? (borrowed money to buy a company; this is borrowed shares sold first)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "platforms": {}
+}

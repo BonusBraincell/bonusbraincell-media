@@ -1,0 +1,11 @@
+{
+ "spec": "spec.json",
+ "title": "How does short selling work?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "140 narrated words",
+  "possible similar episodes: BB-20261209-030 How do rockets work in space? (shared: work)"
+ ]
+}
