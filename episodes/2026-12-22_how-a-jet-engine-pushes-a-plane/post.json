@@ -1,0 +1,114 @@
+{
+ "post_id": "BB-20261222-054",
+ "candidate_id": "CHARTER-20261217B",
+ "slot_date": "2026-12-22",
+ "slot": "A",
+ "mode": "AUTOPILOT",
+ "title": "How does a jet engine push a plane?",
+ "series": "How Does That Even Work?",
+ "lane": "built",
+ "narrator": "am_michael",
+ "look": "studio3d",
+ "look_reason": "A machine with inner workings and two air flows: a 3D cutaway shows the fan, core, shaft and bypass air in motion (S3D routing: machines -> 3D studio); no geography.",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "status": "ready_to_upload",
+ "duration_s": 49.72,
+ "caption_instagram": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
+ "caption_tiktok": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
+ "youtube_title": "How a jet engine pushes a plane (it's mostly the fan)",
+ "youtube_description": "A jetliner's engine is a turbofan: a giant fan at the front, driven by a smaller core engine inside. The core squeezes air with compressor blades, burns fuel in it, and the hot gas spins a turbine. That turbine turns the fan through a shaft.\n\nThe trick: most of the air the fan moves never touches the fire. According to the National Academies, 80-90% of it flows around the core and out the fan nozzle, and that air provides most of the engine's thrust. Pushing air backward pushes the plane forward (action and reaction). Pushing lots of air a little gets more thrust for nearly the same fuel, per NASA. And fuel matters: it was 16.8% of U.S. airlines' 2025 operating costs, about 1 in every 6 dollars (Bureau of Transportation Statistics).\n\nKey moments:\n0:00 Is it the fire that pushes a jet?\n0:09 Inside the core: squeeze, burn, spin\n0:18 Most of the air goes around the core\n0:35 Fuel: about 1 in 6 airline dollars\n\nSources:\n- NASA Glenn, Turbofan Engine: https://www.grc.nasa.gov/www/K-12/airplane/aturbf.html\n- NASA Glenn, Turbofan Thrust: https://www.grc.nasa.gov/www/K-12/airplane/turbfan.html\n- NASA Glenn, Engines 101 (UEET): https://www.grc.nasa.gov/www/K-12/UEET/StudentSite/engines.html\n- NASA Glenn, Newton's Third Law: https://www.grc.nasa.gov/www/k-12/BGP/newton3.html\n- National Academies, Commercial Aircraft Propulsion and Energy Systems Research (2016), ch. 3: https://www.nationalacademies.org/read/23490/chapter/6\n- Bureau of Transportation Statistics, 2025 airline financial data (May 12, 2026): https://www.bts.gov/newsroom/us-airlines-profited-60-billion-2025-decrease-over-2024\n- Aerospace Global News, May 13, 2026 (BTS figures): https://aerospaceglobalnews.com/news/us-airlines-protitability-drop-2025-bts-report/\n\nThe engine model is simplified and not to scale; the air dots and bills are illustrations. \"1 in 6\" is our rounding of 16.8%.\n\nMore in this series: How Does That Even Work? | Everyday Systems Explained\n\nNarration uses a synthetic (AI) voice. Graphics are original.\n\n#shorts #jetengine #aviation",
+ "youtube_tags": [
+  "how does a jet engine work",
+  "jet engine explained",
+  "turbofan",
+  "bypass air",
+  "how jet engines push planes",
+  "jet engine thrust",
+  "airplane engine",
+  "airline fuel costs",
+  "How Does That Even Work",
+  "explained"
+ ],
+ "pinned_comment": "A jet engine is mostly a fan. Did you think the fire did the pushing? What machine should we open up next?",
+ "is_ai_generated": true,
+ "qa": {
+  "qa_passed": true,
+  "editorial_gate": "PASS (0 warnings, 138 narrated words)",
+  "retention_gates": "met (question in first 2 s, 'Mostly... no' + 'the fan' by ~0:08; open question 'Why build it this way?' ~0:29 answered by the next line; cover headline, line 1 and YouTube title make the same fire-vs-fan promise)",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 2,
+   "claims_checked": 17,
+   "swaps": [],
+   "checker": "fresh general-purpose agent, WebFetch only (8 sources re-opened); round 1 one must-fix (SAME FUEL -> NEARLY SAME FUEL) applied; round 2 PASS"
+  },
+  "frames_checked": [
+   0.1,
+   0.7,
+   3.5,
+   7.2,
+   11,
+   16,
+   20,
+   25,
+   29,
+   33,
+   37,
+   40,
+   44,
+   48.5
+  ],
+  "qa_report": {
+   "workflow": "studio3d",
+   "kit": "templates/studio3d v1",
+   "duration_s": 49.72,
+   "duration_range": [
+    30,
+    55
+   ],
+   "duration_ok": true,
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "first_frame": "cover",
+   "narrator": "am_michael",
+   "audio": {
+    "longest_digital_zero_s": 0.0,
+    "floor_dbfs_p5": -43.9
+   },
+   "scenes": 10,
+   "pass_": true
+  }
+ },
+ "record": {
+  "question": "How does a jet engine actually push a plane, and is it the fire that does the pushing?",
+  "audience_reason": "Almost every adult has flown or looked into a jet engine at the gate, and most assume the hot exhaust does the pushing. So-what: fuel was 16.8% of U.S. airlines' 2025 operating costs (BTS), so how an engine turns fuel into thrust is a big part of the economics of every flight. Repeatable insight: a jet engine is a giant fan with a fire inside to spin it.",
+  "editorial_contribution": {
+   "type": "visual model / misconception",
+   "statement": "A code-built turbofan under a wing that opens into a cutaway and follows the air: a thin core stream gets squeezed, burned and spins the turbine, which turns the fan by a shaft, while a thick bypass stream (80-90%, National Academies) flows around the core and makes most of the thrust; resolves the 'the fire pushes the plane' misconception and ties it to airline costs with BTS's 2025 fuel share (16.8%, about 1 in 6 dollars)."
+  },
+  "narrative_structure": "build_up_from_parts",
+  "animation_approach": "SYSTEM_CUTAWAY",
+  "secondary_approach": "FOLLOW_THE_JOURNEY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). A turbofan nacelle hangs from a pylon under a wing section; the yellow fan spins. The front half of the casing slides away to reveal the core: blue compressor stages, an orange burner ring, red turbine stages and a shaft running forward to the fan. Air dots follow two paths in a side section: a few go through the core and turn orange after the burner; many flow around the core (bypass). White exhaust arrows point back while a yellow thrust arrow points forward and grows. A second stage shows six dollar bills with one turned yellow for fuel's 16.8% share of 2025 U.S. airline operating costs.",
+  "cover_composition": {
+   "type": "object_hero",
+   "layout": "question headline top (2-3 lines); engine under a wing in 3/4 front view, yellow fan filling the lower middle",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred word) + 2 labels",
+   "main_object": "turbofan engine with yellow fan"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the model is simplified and not to scale (one compressor, one burner ring, one turbine group shown; real engines have two or three shafts); air-dot ratio is illustrative of the 80-90% bypass share; '1 in 6' is our rounding of BTS's 16.8%; the bill graphic is illustrative.",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); generic engine, wing and bills (no manufacturer, airline or currency artwork); narration Kokoro am_michael (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261208-029 How do planes actually fly? (wing lift; this is the engine and thrust, a different machine and force)",
+   "BB-20261209-030 How do rockets work in space? (action-reaction with carried oxidizer; this is an air-breathing fan engine and bypass air)",
+   "BB-20261212-035 How do airlines decide what your seat costs? (fare buckets; this uses fuel's cost share only as the so-what)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "platforms": {}
+}

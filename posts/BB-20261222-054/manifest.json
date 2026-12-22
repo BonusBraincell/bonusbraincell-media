@@ -1,0 +1,28 @@
+{
+ "post_id": "BB-20261222-054",
+ "slot_date": "2026-12-22",
+ "slot": "A",
+ "series": "How Does That Even Work?",
+ "narrator": "am_michael",
+ "look": "studio3d",
+ "caption": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
+ "tiktok_caption": "TL;DR: Most of a jetliner engine's push comes from its giant front fan. The fire inside powers that fan.\n\nOne-liner: \"A jet engine is a giant fan with a fire inside to spin it.\"\n\nKnowledge pearl: High-bypass turbofans are nearly as fuel efficient as propeller-driven turboprops, per NASA. That's a big reason most modern airliners use them.\n\nSimplified model, not to scale.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBHowItWorks #jetengine #aviation #engineering #explained",
+ "youtube_title": "How a jet engine pushes a plane (it's mostly the fan)",
+ "youtube_description": "A jetliner's engine is a turbofan: a giant fan at the front, driven by a smaller core engine inside. The core squeezes air with compressor blades, burns fuel in it, and the hot gas spins a turbine. That turbine turns the fan through a shaft.\n\nThe trick: most of the air the fan moves never touches the fire. According to the National Academies, 80-90% of it flows around the core and out the fan nozzle, and that air provides most of the engine's thrust. Pushing air backward pushes the plane forward (action and reaction). Pushing lots of air a little gets more thrust for nearly the same fuel, per NASA. And fuel matters: it was 16.8% of U.S. airlines' 2025 operating costs, about 1 in every 6 dollars (Bureau of Transportation Statistics).\n\nKey moments:\n0:00 Is it the fire that pushes a jet?\n0:09 Inside the core: squeeze, burn, spin\n0:18 Most of the air goes around the core\n0:35 Fuel: about 1 in 6 airline dollars\n\nSources:\n- NASA Glenn, Turbofan Engine: https://www.grc.nasa.gov/www/K-12/airplane/aturbf.html\n- NASA Glenn, Turbofan Thrust: https://www.grc.nasa.gov/www/K-12/airplane/turbfan.html\n- NASA Glenn, Engines 101 (UEET): https://www.grc.nasa.gov/www/K-12/UEET/StudentSite/engines.html\n- NASA Glenn, Newton's Third Law: https://www.grc.nasa.gov/www/k-12/BGP/newton3.html\n- National Academies, Commercial Aircraft Propulsion and Energy Systems Research (2016), ch. 3: https://www.nationalacademies.org/read/23490/chapter/6\n- Bureau of Transportation Statistics, 2025 airline financial data (May 12, 2026): https://www.bts.gov/newsroom/us-airlines-profited-60-billion-2025-decrease-over-2024\n- Aerospace Global News, May 13, 2026 (BTS figures): https://aerospaceglobalnews.com/news/us-airlines-protitability-drop-2025-bts-report/\n\nThe engine model is simplified and not to scale; the air dots and bills are illustrations. \"1 in 6\" is our rounding of 16.8%.\n\nMore in this series: How Does That Even Work? | Everyday Systems Explained\n\nNarration uses a synthetic (AI) voice. Graphics are original.\n\n#shorts #jetengine #aviation",
+ "youtube_tags": [
+  "how does a jet engine work",
+  "jet engine explained",
+  "turbofan",
+  "bypass air",
+  "how jet engines push planes",
+  "jet engine thrust",
+  "airplane engine",
+  "airline fuel costs",
+  "How Does That Even Work",
+  "explained"
+ ],
+ "pinned_comment": "A jet engine is mostly a fan. Did you think the fire did the pushing? What machine should we open up next?",
+ "is_ai_generated": true,
+ "package_folder": "Ready to Upload/2026-12-22_BB-20261222-054_how-a-jet-engine-pushes-a-plane",
+ "published": null
+}

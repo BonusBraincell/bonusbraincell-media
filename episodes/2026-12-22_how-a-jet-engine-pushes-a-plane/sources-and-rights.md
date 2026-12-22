@@ -1,0 +1,27 @@
+# BB-20261222-054 · How does a jet engine push a plane? · sources and rights
+
+## Claim ledger (all sources opened 2026-12-22 in this run)
+| # | Claim (script / screen) | Source | Publisher, date | Supporting passage / figure |
+|---|---|---|---|---|
+| 1 | Airliners use turbofans (the engine shown: a big fan in front of a core) | https://www.grc.nasa.gov/www/K-12/airplane/aturbf.html | NASA Glenn, Beginner's Guide to Aeronautics, "Turbofan Engine" | "Most modern airliners use turbofan engines because of their high thrust and good fuel efficiency." |
+| 2 | The fan is at the front; behind it is the core | NASA "Turbofan Engine" (row 1); NASA "Turbofan Thrust" https://www.grc.nasa.gov/www/K-12/airplane/turbfan.html | NASA Glenn | "the core engine is surrounded by a fan in the front and an additional turbine at the rear" |
+| 3 | Blades squeeze the air (compressor), fuel burns in it, hot gas spins a turbine | NASA UEET "Engines 101" https://www.grc.nasa.gov/www/K-12/UEET/StudentSite/engines.html; NASA "Turbofan Thrust" (row 2) | NASA Glenn | compressor squeezes incoming air into smaller spaces; fuel sprayed into the compressed air and ignited; hot gas makes the turbine blades spin. NASA turbfan: "into the burner, where it is mixed with fuel and combustion occurs" |
+| 4 | The turbine turns the fan through a shaft | NASA "Turbofan Thrust" (row 2); NASA UEET (row 3) | NASA Glenn | fan and fan turbine "connected by an additional shaft"; UEET: turbine linked by a shaft that turns the compressor and the intake fan |
+| 5 | Most of the air never touches the fire; it flows around the core (80-90% on screen) | National Academies, *Commercial Aircraft Propulsion and Energy Systems Research* (2016), ch. 3 https://www.nationalacademies.org/read/23490/chapter/6 ; NASA "Turbofan Engine" (row 1); NASA UEET (row 3) | NASEM 2016; NASA | "80-90 percent of which is exhausted through the fan nozzle"; NASA: "The rest of the incoming air passes through the fan and bypasses, or goes around the engine"; UEET: most of the air flows around the outside of the engine |
+| 6 | Pushing air backward pushes the plane forward (action/reaction) | NASA "Newton's Third Law" https://www.grc.nasa.gov/www/k-12/BGP/newton3.html; NASA UEET (row 3) | NASA Glenn | "A jet engine also produces thrust through action and reaction." UEET: "every action there is an equal and opposite reaction" |
+| 7 | The fan's (bypass) air makes most of the thrust | National Academies 2016 (row 5); 2nd: NASA UEET (row 3) | NASEM; NASA | "to provide most of the thrust produced by the engine"; NASA UEET: bypassed air "produces much of the force that propels the airplane forward" |
+| 8 | Pushing lots of air a little gets more thrust from nearly the same fuel | NASA "Turbofan Thrust" (row 2); NASA "Turbofan Thrust" article https://nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust ; NASEM 2016 (row 5) | NASA; NASEM | fan air velocity "slightly increased from free stream"; "a turbofan generates more thrust for nearly the same amount of fuel used by the core"; NASEM: "Improving propulsive efficiency requires dropping the fan exhaust velocity" |
+| 9 | Fuel = 16.8% of U.S. airlines' 2025 operating costs, about 1 in 6 dollars | BTS release 26-43 https://www.bts.gov/newsroom/us-airlines-profited-60-billion-2025-decrease-over-2024 ; 2nd: Aerospace Global News, May 13 2026 https://aerospaceglobalnews.com/news/us-airlines-protitability-drop-2025-bts-report/ | Bureau of Transportation Statistics, May 12 2026 | total 2025 operating expenses $241.2B; fuel $40.4B (BTS line mislabeled "Fares"; domestic $27.4B + international $13.0B = $40.4B); AGN: "Fuel costs accounted for $40.4 billion, representing 16.8% of operating expenses". 16.8% ≈ 1/6 (16.7%) is our rounding |
+| 10 | Knowledge pearl: high-bypass turbofans are nearly as fuel efficient as turboprops | NASA "Turbofan Engine" (row 1) | NASA Glenn | "high bypass ratio turbofans are nearly as fuel efficient as turboprops" |
+
+Illustrations (labeled on screen): engine model simplified and not to scale (one compressor group, one burner ring, one turbine group; real engines have two or more shafts); air-dot ratio; thrust arrow growth; six-bill graphic (exact share 16.8% stated beside it).
+Considered and not used: GE Aerospace LEAP "15 percent improvement in fuel efficiency" (maker claim, no baseline on the product page; GE Reports 2019 says vs CFM56) — cut for length, not needed for the mechanism. LEAP bypass ratio ~11:1 (single maker-side source) not used.
+
+## Fact-check
+VERDICT: PASS (2 rounds). Pass 1 (desk, before scripting): core mechanism (NASA x4, National Academies 2016) and fuel share (BTS + Aerospace Global News). Pass 2: fresh general-purpose agent, WebFetch only, 8 sources re-opened, 17 claims. Round 1 FAIL on one must-fix: on-screen label "SAME FUEL" -> "NEARLY SAME FUEL" (applied). Optional applied: TL;DR "mainly powers" -> "powers"; scene 6 note credits "most thrust" to National Academies; Aerospace Global News added to YouTube sources; scene 6 narration "that air makes most of the thrust"; spec explain text synced. Round 2: PASS, no must-fix. Swaps: 0.
+
+## Asset provenance
+- All 3D models and graphics code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; rendered output ours); type Inter (SIL OFL 1.1). Generic engine, wing and bills: no manufacturer, airline or currency artwork.
+- Narration: Kokoro am_michael, Apache-2.0 (synthetic AI voice).
+- Sound effects and music: synthesized (templates/sfx.py).
+- No photos, stock, logos or image-model output.

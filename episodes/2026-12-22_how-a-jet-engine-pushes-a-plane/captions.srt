@@ -1,0 +1,112 @@
+1
+00:00:00,600 --> 00:00:03,219
+Is it the fire inside a jet engine
+
+2
+00:00:03,219 --> 00:00:05,053
+that pushes the plane?
+
+3
+00:00:05,053 --> 00:00:06,387
+Mostly... no.
+
+4
+00:00:06,537 --> 00:00:07,753
+The real workhorse
+
+5
+00:00:07,753 --> 00:00:09,464
+is the giant fan up front.
+
+6
+00:00:09,614 --> 00:00:11,368
+Behind it sits the core.
+
+7
+00:00:11,518 --> 00:00:12,873
+Blades squeeze the air,
+
+8
+00:00:12,873 --> 00:00:13,947
+fuel burns in it,
+
+9
+00:00:13,947 --> 00:00:14,928
+and the hot gas
+
+10
+00:00:14,928 --> 00:00:16,045
+spins a turbine.
+
+11
+00:00:16,195 --> 00:00:17,801
+And that turbine turns the fan,
+
+12
+00:00:17,801 --> 00:00:18,845
+through a shaft.
+
+13
+00:00:18,995 --> 00:00:19,783
+The trick:
+
+14
+00:00:19,783 --> 00:00:21,997
+most of the air never touches the fire.
+
+15
+00:00:21,997 --> 00:00:23,613
+It flows around the core.
+
+16
+00:00:23,763 --> 00:00:25,306
+Throwing that air backward
+
+17
+00:00:25,306 --> 00:00:26,897
+pushes the plane forward...
+
+18
+00:00:26,897 --> 00:00:29,108
+and that air makes most of the thrust.
+
+19
+00:00:29,258 --> 00:00:30,687
+Why build it this way?
+
+20
+00:00:30,687 --> 00:00:32,422
+Pushing lots of air a little
+
+21
+00:00:32,422 --> 00:00:33,545
+gets more thrust
+
+22
+00:00:33,545 --> 00:00:35,268
+from nearly the same fuel.
+
+23
+00:00:35,418 --> 00:00:37,327
+Fuel is a big bill:
+
+24
+00:00:37,327 --> 00:00:39,312
+about 1 in 6 dollars
+
+25
+00:00:39,312 --> 00:00:41,998
+U.S. airlines spent in 2025.
+
+26
+00:00:42,148 --> 00:00:44,376
+A jet engine is a giant fan...
+
+27
+00:00:44,376 --> 00:00:46,605
+with a fire inside to spin it.
+
+28
+00:00:46,605 --> 00:00:49,665
+Follow for one bonus braincell per scroll.
+
