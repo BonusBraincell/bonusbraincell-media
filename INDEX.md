@@ -29,6 +29,7 @@ One row per episode, grouped by series. The daily task appends each new episode 
 | 2026-12-19 | Why is a $60M jackpot only $25.3M in cash? | https://www.instagram.com/reel/DhIxbN8viEu/ | https://www.tiktok.com/@bonusbraincell/video/7721054852415032589 | https://www.youtube.com/watch?v=cHDlembPlKI |
 | 2026-12-20 | How does Big Tech pay for AI data centers? | https://www.instagram.com/reel/DhLoQTuBgnv/ | https://www.tiktok.com/@bonusbraincell/video/7721466326904032526 | https://www.youtube.com/watch?v=o1eEgBDyv-0 |
 | 2026-12-21 | How did railroads build modern business? | https://www.instagram.com/reel/DhNnZKmz65J/ | https://www.tiktok.com/@bonusbraincell/video/7721752873142373645 | https://www.youtube.com/watch?v=B5yAfgGIs4Y |
+| 2026-12-21 | How does short selling work? | https://www.instagram.com/reel/DhO6pLWy-RE/ | https://www.tiktok.com/@bonusbraincell/video/7721940360066256158 | https://www.youtube.com/watch?v=1ZV01MQOhj0 |
 
 ## How Does That Even Work? · YouTube playlist: https://www.youtube.com/playlist?list=PLU-eG_SEs3ZY
 | Date | Episode | Instagram | TikTok | YouTube |
