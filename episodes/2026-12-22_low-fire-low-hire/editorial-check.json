@@ -1,0 +1,10 @@
+{
+ "spec": "spec.json",
+ "title": "Jobless claims at a 1969 low, but jobs fell. Why?",
+ "verdict": "PASS",
+ "fails": [],
+ "warnings": [],
+ "notes": [
+  "123 narrated words"
+ ]
+}

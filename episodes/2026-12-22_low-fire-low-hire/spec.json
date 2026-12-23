@@ -1,0 +1,230 @@
+{
+  "workflow": "studio3d",
+  "title": "Jobless claims at a 1969 low, but jobs fell. Why?",
+  "series": "The Fine Print",
+  "post_id": "BB-20261222-055",
+  "slot_date": "2026-12-22",
+  "slot": "B",
+  "scene_module": "scenes3d.py",
+  "design_system": "studio3d",
+  "environment": "studio3d",
+  "opening": "motion",
+  "duration_range": [
+    30,
+    55
+  ],
+  "music": {
+    "mood": "tense",
+    "bpm": 90,
+    "peak_db": -30
+  },
+  "cover_title": "Jobless claims at a 1969 low. So why did jobs *fall*?",
+  "record": {
+    "question": "Jobless claims hit their lowest since 1969, but U.S. payrolls fell in November. How can both be true?",
+    "audience_reason": "Everyone hears the jobs numbers, and this week they seem to contradict each other. So-what: the same mechanism decides how safe your current job is and how long it takes to find a new one (28% of the unemployed have been out of work 27+ weeks, BLS). Repeatable insight: low fire, low hire.",
+    "editorial_contribution": {
+      "type": "resolved contradiction / visual model",
+      "statement": "A code-built bathtub model of the job market: hiring is the faucet, layoffs and quits are the drain, and jobless claims only count the laid-off drops. With BLS JOLTS October flows to scale (hires 5.4M in, separations 5.2M out) it resolves why record-low claims (181,000, DOL; lowest since 1969, AP) and a November payroll dip (-6,000, BLS) are both true, plus the cyberattack caveat."
+    },
+    "narrative_structure": "mystery_resolved_through_evidence",
+    "animation_approach": "MINIATURE_WORLD",
+    "secondary_approach": "DATA_STORY",
+    "custom_scene": "3D studio (Blender Workbench, code-built models). A white bathtub of blue water sits on a studio floor with a faucet on the left and a drain pipe running out under the tub on the right. Blue drops fall from the faucet (hiring); white drops (quits) and yellow drops (layoffs) run out through the drain, and the yellow ones peel off into a small CLAIMS box. The yellow stream thins to a trickle (181,000 claims), the faucet stream thins too, two to-scale bars show October's 5.4M hires vs 5.2M separations, a yellow waterline ring holds level (-6,000), a queue of figures waits by the faucet (28% long-term unemployed), and the claims box flickers red for the cyberattack caveat.",
+    "cover_composition": {
+      "type": "miniature_world",
+      "layout": "question headline top (3 lines); tub in 3/4 view filling the lower middle with faucet and drain visible",
+      "environment": "studio3d",
+      "text_amount": "headline (one starred word) + 2 labels",
+      "main_object": "bathtub job market"
+    },
+    "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the tub is a simplified model (labeled ILLUSTRATIVE); drop counts are illustrative; JOLTS (Oct) and payrolls (Nov) are different surveys and months, labeled; claims include only people who file (not all layoffs).",
+    "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+    "similar_recent_episodes": [
+      "BB-20261216-044 Prices fell in November. So why is inflation still 3.7%? (news, data paradox; this is labor flows, not prices)",
+      "BB-20261217-046 How does the power grid keep your lights on? (supply/demand balance; this applies in/out flows to jobs with a tub model)"
+    ],
+    "render_review_status": "draft"
+  },
+  "scenes": [
+    {
+      "visual": "custom",
+      "tts": "Jobless claims just hit their lowest since 1969. But U.S. payrolls fell. How?",
+      "caption": "Jobless claims just hit|their lowest since 1969.|But U.S. payrolls fell.|How?",
+      "speed": 1.14,
+      "subject": "a bathtub of blue water with a faucet and a drain; the question: claims at a 1969 low, yet jobs fell",
+      "explain": {
+        "understand": "the paradox: very few new jobless claims, yet the economy lost jobs in November",
+        "objects": "bathtub with blue water, faucet, drain pipe, yellow layoff drops",
+        "change": "water ripples, drops fall in and out; camera drifts",
+        "cause": "AP (Dec 17): 181,000 claims, lowest since 1969; BLS (Dec 4): November payrolls -6,000",
+        "text": [
+          "Jobless claims at a 1969 low. So why did jobs *fall*?",
+          "CLAIMS: 1969 LOW",
+          "JOBS: −6,000"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Picture jobs as water in a tub. It drains when people are laid off or quit.",
+      "caption": "Picture jobs as water in a tub.|It drains when people|are laid off or quit.",
+      "speed": 1.16,
+      "subject": "camera settles on the tub; the water is labeled JOBS; the drain opens and drops run out through the pipe below",
+      "explain": {
+        "understand": "model: the number of jobs is a level; it falls when people leave jobs (layoffs, quits)",
+        "objects": "tub, blue water labeled JOBS, drain pipe with white (quit) and yellow (layoff) drops",
+        "change": "drain stream starts",
+        "cause": "BLS JOLTS: separations = quits + layoffs and discharges + other separations",
+        "text": [
+          "Jobs = water in a *tub*",
+          "JOBS",
+          "OUT: LAID OFF OR QUIT",
+          "ILLUSTRATIVE"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Jobless claims count laid-off people filing for benefits.",
+      "caption": "Jobless claims count laid-off people|filing for benefits.",
+      "speed": 1.14,
+      "subject": "close on the drain pipe: yellow drops (layoffs) peel off into a small box labeled CLAIMS",
+      "explain": {
+        "understand": "weekly jobless claims count newly laid-off people who file for unemployment benefits; they measure layoffs, not hiring",
+        "objects": "drain pipe, yellow drops, claims box",
+        "change": "yellow drops drop into the claims box",
+        "cause": "DOL weekly release: initial claims for unemployment insurance",
+        "text": [
+          "Claims count *layoffs*",
+          "LAID OFF",
+          "CLAIMS FILED"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Mid-December: just 181,000 in a week. That drain runs slow.",
+      "caption": "Mid-December:|just 181,000 in a week.|That drain runs slow.",
+      "speed": 1.14,
+      "subject": "the yellow drops thin out to a trickle; a big 181,000 appears",
+      "explain": {
+        "understand": "claims are very low: few layoffs are happening",
+        "objects": "thin yellow trickle into the claims box",
+        "change": "yellow drops slow down",
+        "cause": "DOL Dec 17 2026: 181,000 seasonally adjusted initial claims, week ending Dec 12",
+        "text": [
+          "Layoffs: a *trickle*",
+          "181,000",
+          "WEEK ENDING DEC 12 · DOL"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "But the faucet... hiring... is slow too.",
+      "caption": "But the faucet...|hiring...|is slow too.",
+      "speed": 1.1,
+      "subject": "camera swings to the faucet; it is turned low, a thin stream of blue drops falls in",
+      "explain": {
+        "understand": "the other side of the tub: hiring fills it, and hiring is also slow",
+        "objects": "faucet with a thin blue stream labeled HIRING",
+        "change": "faucet stream thins",
+        "cause": "AP (Dec 1): 'Hiring has remained sluggish'; JOLTS hires rate unchanged at 3.4%",
+        "text": [
+          "Hiring: *slow too*",
+          "HIRING"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "In October, employers hired 5.4 million people, and 5.2 million left.",
+      "caption": "In October, employers hired|5.4 million people,|and 5.2 million left.",
+      "speed": 1.16,
+      "subject": "side view: blue IN stream and OUT stream with two meters filling almost to the same height",
+      "explain": {
+        "understand": "every month millions are hired and millions leave; the flows are big and nearly equal",
+        "objects": "two to-scale bars beside the tub: IN 5.4M (hires), OUT 5.2M (separations)",
+        "change": "bars grow to scale",
+        "cause": "BLS JOLTS Oct 2026 (Dec 1): hires 5.4M, total separations 5.2M (quits 3.3M, layoffs 1.6M)",
+        "text": [
+          "October: *in vs out*",
+          "IN 5.4M",
+          "OUT 5.2M",
+          "BLS JOLTS · OCT 2026"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "In and out nearly match, so the level barely moves. November: minus 6,000.",
+      "caption": "In and out nearly match,|so the level barely moves.|November: minus 6,000.",
+      "speed": 1.16,
+      "subject": "a yellow water-line ring holds steady while drops flow in and out; big number -6,000",
+      "explain": {
+        "understand": "net change = in minus out; when both are slow and close, the total barely moves, so a small net loss is possible even with few layoffs",
+        "objects": "yellow waterline ring, in and out streams",
+        "change": "waterline dips a hair",
+        "cause": "BLS Dec 4 2026: payrolls 'essentially unchanged in November (-6,000)'",
+        "text": [
+          "Level: *barely moves*",
+          "−6,000",
+          "NOV PAYROLLS · BLS · 'ESSENTIALLY UNCHANGED'"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Have a job? Layoffs are rare. Need one? 28% of unemployed people have been out of work over six months.",
+      "caption": "Have a job? Layoffs are rare.|Need one? 28% of unemployed people|have been out of work|over six months.",
+      "speed": 1.24,
+      "subject": "a line of small figures waits by the slow faucet; one in four-ish turns yellow",
+      "explain": {
+        "understand": "what it means for you: job security is high for the employed, but job seekers wait longer",
+        "objects": "queue of figures by the faucet, a share highlighted",
+        "change": "figures appear; highlighted share",
+        "cause": "AP: low-fire, low-hire market; BLS Nov 2026: long-term unemployed (27+ weeks) 28.0% of unemployed",
+        "text": [
+          "Easy to *keep* a job. Hard to *find* one.",
+          "28%",
+          "OUT OF WORK 27+ WEEKS · BLS · NOV"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "One catch: cyberattacks hit state claims systems, so that low may be too low.",
+      "caption": "One catch: cyberattacks|hit state claims systems,|so that low may be too low.",
+      "speed": 1.16,
+      "subject": "the claims box flickers red; some yellow drops never reach it",
+      "explain": {
+        "understand": "caveat: state system disruptions may have kept some claims out of the count",
+        "objects": "claims box with red warning light, drops missing",
+        "change": "red flicker; drops skip the box",
+        "cause": "DOL release (Dec 17): 6 states' figures estimated (3 by states, 3 by DOL); AP Dec 9: cyberattacks hit at least 17 states' systems; Bloomberg Economics: claims 'likely were artificially depressed'",
+        "text": [
+          "A *catch*",
+          "6 STATES ESTIMATED",
+          "Bloomberg Economics: claims 'likely were artificially depressed'"
+        ]
+      }
+    },
+    {
+      "visual": "custom",
+      "tts": "Low fire, low hire. Follow for one bonus braincell per scroll.",
+      "caption": "Low fire, low hire.|Follow for one bonus braincell per scroll.",
+      "speed": 1.12,
+      "subject": "camera pulls back to the whole tub: slow faucet, slow drain, steady water",
+      "explain": {
+        "understand": "repeatable insight: few layoffs plus little hiring explains low claims and flat payrolls together",
+        "objects": "whole tub, both streams",
+        "change": "camera pulls back",
+        "cause": "recap; 'low-fire, low-hire' is AP's description",
+        "text": [
+          "Low fire, *low hire*",
+          "AS OF DEC 22, 2026"
+        ]
+      }
+    }
+  ]
+}

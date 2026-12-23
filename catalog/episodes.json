@@ -1302,6 +1302,32 @@
    "ending_pattern": "image to remember (a giant fan with a fire inside to spin it)",
    "environment": "studio3d",
    "narrator": "am_michael"
+  },
+  {
+   "id": "BB-20261222-055",
+   "date": "2026-12-22",
+   "title": "Jobless claims at a 1969 low, but jobs fell. Why?",
+   "series": "The Fine Print",
+   "premise_keywords": [
+    "jobless claims",
+    "initial claims 181,000 lowest since 1969",
+    "November payrolls -6,000",
+    "JOLTS hires 5.4M vs separations 5.2M",
+    "low fire low hire",
+    "long-term unemployed 28%",
+    "cyberattacks state UI systems",
+    "bathtub stock-and-flow model"
+   ],
+   "mix_lane": "news",
+   "look": "studio3d",
+   "narrative_structure": "mystery_resolved_through_evidence",
+   "animation_approach": "MINIATURE_WORLD",
+   "secondary_approach": "DATA_STORY",
+   "cover_composition": "miniature_world (bathtub job market 3/4 from the drain end, claims bin front; labels CLAIMS: 1969 LOW / JOBS: -6,000 IN NOV; question top)",
+   "opener_pattern": "tension/paradox (Jobless claims just hit their lowest since 1969. But U.S. payrolls fell. How?)",
+   "ending_pattern": "image to remember + phrase to repeat (Low fire, low hire)",
+   "environment": "studio3d",
+   "narrator": "af_sarah"
   }
  ]
 }

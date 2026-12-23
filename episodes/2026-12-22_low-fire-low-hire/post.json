@@ -1,0 +1,87 @@
+{
+ "post_id": "BB-20261222-055",
+ "slot_date": "2026-12-22",
+ "slot": "B",
+ "post_time_et": "~19:15",
+ "title": "Jobless claims at a 1969 low, but jobs fell. Why?",
+ "series": "The Fine Print",
+ "lane": "news",
+ "narrator": "af_sarah",
+ "look": "studio3d",
+ "look_reason": "no map story; a flow mechanism (in vs out) reads best as a code-built object metaphor (bathtub: faucet = hiring, drain = layoffs/quits)",
+ "design_system": "studio3d",
+ "workflow": "studio3d",
+ "duration_s": 50.2,
+ "status": "ready_to_upload",
+ "captions": {
+  "instagram": "TL;DR: Layoffs are low, but hiring is slow too, so total jobs barely move even with claims at a 1969 low.\n\nOne-liner: \"Jobless claims count who gets laid off, not who gets hired. Low fire, low hire.\"\n\nKnowledge pearl: The same jobs report also cut September and October payrolls by a combined 78,000, according to the Bureau of Labor Statistics.\n\nData as of Dec 22, 2026. Educational only.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFinePrint #jobsreport #economy #unemployment #explained",
+  "tiktok": "TL;DR: Layoffs are low, but hiring is slow too, so total jobs barely move even with claims at a 1969 low.\nOne-liner: \"Jobless claims count who gets laid off, not who gets hired. Low fire, low hire.\"\nKnowledge pearl: The same jobs report also cut September and October payrolls by a combined 78,000, according to the Bureau of Labor Statistics.\nData as of Dec 22, 2026. Educational only.\nFollow @bonusbraincell for one bonus braincell per scroll.\n#BBFinePrint #jobsreport #economy #unemployment #explained",
+  "pinned_comment": "Is it easier to keep a job right now, or harder to find one where you live? Tell us below."
+ },
+ "youtube": {
+  "title": "Jobless claims at a 1969 low, but jobs fell. Why?",
+  "description": "Jobless claims hit their lowest since 1969, yet U.S. payrolls dipped in November: layoffs are low, but hiring is slow too.\nWeekly jobless claims count laid-off people filing for benefits (181,000 in the week ending Dec 12, Labor Department). The monthly payroll change is roughly hires minus everyone who left: in October employers hired 5.4 million and 5.2 million left (BLS JOLTS), and November payrolls were essentially unchanged at -6,000 (BLS). Cyberattacks on state unemployment systems may have kept claims artificially low (Bloomberg Economics).\n\nKey moments\n0:00 Claims at a 1969 low, but jobs fell\n0:19 Hiring is slow too: in vs out\n0:46 Low fire, low hire\n\nSources: U.S. Department of Labor weekly claims release (Dec 17, 2026); BLS Employment Situation (Dec 4, 2026); BLS JOLTS (Dec 1, 2026); AP (Dec 1, 9 and 17, 2026); Bloomberg News (Dec 17, 2026).\nData as of Dec 22, 2026. Educational only, not financial advice.\nMore in this series: The Fine Print playlist https://www.youtube.com/playlist?list=PLMZBO_ORWou4\nNarration uses a synthetic (AI) voice. Graphics are original.\n#shorts #economy #jobsreport",
+  "tags": [
+   "jobless claims",
+   "jobs report",
+   "low hire low fire",
+   "unemployment claims explained",
+   "nonfarm payrolls",
+   "labor market",
+   "The Fine Print",
+   "explained",
+   "why did jobs fall",
+   "how jobless claims work"
+  ],
+  "categoryId": 27,
+  "privacyStatus": "public",
+  "playlist": "PLMZBO_ORWou4"
+ },
+ "qa": {
+  "qa_passed": true,
+  "editorial_gate": "PASS (0 warnings)",
+  "fact_check": {
+   "verdict": "PASS",
+   "rounds": 2,
+   "claims_checked": 14,
+   "swaps": 0,
+   "checker": "fresh general-purpose agent (WebFetch only) + desk pass 1",
+   "round1_must_fix": [
+    "Bloomberg quote missing 'were'",
+    "six estimated states not all by DOL"
+   ]
+  }
+ },
+ "record": {
+  "question": "Jobless claims hit their lowest since 1969, but U.S. payrolls fell in November. How can both be true?",
+  "audience_reason": "Everyone hears the jobs numbers, and this week they seem to contradict each other. So-what: the same mechanism decides how safe your current job is and how long it takes to find a new one (28% of the unemployed have been out of work 27+ weeks, BLS). Repeatable insight: low fire, low hire.",
+  "editorial_contribution": {
+   "type": "resolved contradiction / visual model",
+   "statement": "A code-built bathtub model of the job market: hiring is the faucet, layoffs and quits are the drain, and jobless claims only count the laid-off drops. With BLS JOLTS October flows to scale (hires 5.4M in, separations 5.2M out) it resolves why record-low claims (181,000, DOL; lowest since 1969, AP) and a November payroll dip (-6,000, BLS) are both true, plus the cyberattack caveat."
+  },
+  "narrative_structure": "mystery_resolved_through_evidence",
+  "animation_approach": "MINIATURE_WORLD",
+  "secondary_approach": "DATA_STORY",
+  "custom_scene": "3D studio (Blender Workbench, code-built models). A white bathtub of blue water sits on a studio floor with a faucet on the left and a drain pipe running out under the tub on the right. Blue drops fall from the faucet (hiring); white drops (quits) and yellow drops (layoffs) run out through the drain, and the yellow ones peel off into a small CLAIMS box. The yellow stream thins to a trickle (181,000 claims), the faucet stream thins too, two to-scale bars show October's 5.4M hires vs 5.2M separations, a yellow waterline ring holds level (-6,000), a queue of figures waits by the faucet (28% long-term unemployed), and the claims box flickers red for the cyberattack caveat.",
+  "cover_composition": {
+   "type": "miniature_world",
+   "layout": "question headline top (3 lines); tub in 3/4 view filling the lower middle with faucet and drain visible",
+   "environment": "studio3d",
+   "text_amount": "headline (one starred word) + 2 labels",
+   "main_object": "bathtub job market"
+  },
+  "sources_and_assumptions": "See sources-and-rights.md (claim ledger). Assumptions: the tub is a simplified model (labeled ILLUSTRATIVE); drop counts are illustrative; JOLTS (Oct) and payrolls (Nov) are different surveys and months, labeled; claims include only people who file (not all layoffs).",
+  "asset_provenance": "All visuals code-built with templates/studio3d (Blender/bpy Workbench, GPL tool; output ours) and Inter (SIL OFL 1.1); narration Kokoro af_sarah (Apache-2.0); music bed and sound effects synthesized (templates/sfx.py). No photos, stock or image models.",
+  "similar_recent_episodes": [
+   "BB-20261216-044 Prices fell in November. So why is inflation still 3.7%? (news, data paradox; this is labor flows, not prices)",
+   "BB-20261217-046 How does the power grid keep your lights on? (supply/demand balance; this applies in/out flows to jobs with a tub model)"
+  ],
+  "render_review_status": "qa_passed"
+ },
+ "platforms": {
+  "instagram": null,
+  "tiktok": null,
+  "youtube": null
+ },
+ "is_ai_generated": true
+}
