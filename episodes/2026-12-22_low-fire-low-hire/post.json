@@ -12,7 +12,7 @@
  "design_system": "studio3d",
  "workflow": "studio3d",
  "duration_s": 50.2,
- "status": "ready_to_upload",
+ "status": "published",
  "captions": {
   "instagram": "TL;DR: Layoffs are low, but hiring is slow too, so total jobs barely move even with claims at a 1969 low.\n\nOne-liner: \"Jobless claims count who gets laid off, not who gets hired. Low fire, low hire.\"\n\nKnowledge pearl: The same jobs report also cut September and October payrolls by a combined 78,000, according to the Bureau of Labor Statistics.\n\nData as of Dec 22, 2026. Educational only.\n\nFollow @bonusbraincell for one bonus braincell per scroll.\n\n#BBFinePrint #jobsreport #economy #unemployment #explained",
   "tiktok": "TL;DR: Layoffs are low, but hiring is slow too, so total jobs barely move even with claims at a 1969 low.\nOne-liner: \"Jobless claims count who gets laid off, not who gets hired. Low fire, low hire.\"\nKnowledge pearl: The same jobs report also cut September and October payrolls by a combined 78,000, according to the Bureau of Labor Statistics.\nData as of Dec 22, 2026. Educational only.\nFollow @bonusbraincell for one bonus braincell per scroll.\n#BBFinePrint #jobsreport #economy #unemployment #explained",
@@ -76,12 +76,28 @@
    "BB-20261216-044 Prices fell in November. So why is inflation still 3.7%? (news, data paradox; this is labor flows, not prices)",
    "BB-20261217-046 How does the power grid keep your lights on? (supply/demand balance; this applies in/out flows to jobs with a tub model)"
   ],
-  "render_review_status": "qa_passed"
+  "render_review_status": "published"
  },
  "platforms": {
-  "instagram": null,
-  "tiktok": null,
-  "youtube": null
+  "instagram": {
+   "url": "https://www.instagram.com/reel/DhRTUTkhwWi/",
+   "external_id": "18105751181064334",
+   "timestamp": "2026-12-23T00:07Z",
+   "pinned_comment_id": "17999461566063505"
+  },
+  "tiktok": {
+   "url": null,
+   "external_id": null,
+   "status": "completed (vidIQ delivered; no link returned)",
+   "timestamp": "2026-12-23T00:07:35Z"
+  },
+  "youtube": {
+   "url": "https://www.youtube.com/watch?v=pyeVati0F1w",
+   "external_id": "pyeVati0F1w",
+   "timestamp": "2026-12-23T00:07Z",
+   "youtube_playlist": "pending_rob"
+  },
+  "vidiq_post_id": "433da055-733f-4b2c-a963-57ba81d80694"
  },
  "is_ai_generated": true
 }
