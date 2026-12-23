@@ -1328,6 +1328,32 @@
    "ending_pattern": "image to remember + phrase to repeat (Low fire, low hire)",
    "environment": "studio3d",
    "narrator": "af_sarah"
+  },
+  {
+   "id": "BB-20261223-056",
+   "date": "2026-12-23",
+   "title": "Why do packages fly through Memphis?",
+   "series": "How Does That Even Work?",
+   "premise_keywords": [
+    "hub and spoke",
+    "FedEx Memphis hub",
+    "UPS Worldport Louisville",
+    "April 17 1973 186 packages 25 cities",
+    "300 routes vs 25",
+    "sort capacity 416,000 vs 484,000 per hour",
+    "2.4 billion peak packages forecast",
+    "hub stall tradeoff"
+   ],
+   "mix_lane": "built",
+   "look": "vox",
+   "narrative_structure": "calculation_reveal",
+   "animation_approach": "TWO_WORLDS",
+   "secondary_approach": "FOLLOW_THE_JOURNEY",
+   "cover_composition": "map_route (U.S. hub-and-spoke: 25 dots with yellow spokes into an ink-circled Memphis, plane on the Chicago leg; question FIG card top; ransom THE LONG WAY?)",
+   "opener_pattern": "tension/question (Why would FedEx fly a package from Chicago to Detroit... through Memphis?)",
+   "ending_pattern": "image to remember (your gift goes to the middle first)",
+   "environment": "vox_map",
+   "narrator": "af_sarah"
   }
  ]
 }
