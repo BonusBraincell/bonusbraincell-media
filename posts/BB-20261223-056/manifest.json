@@ -24,5 +24,25 @@
  "pinned_comment": "Which should we explain next: how a package gets scanned and tracked, or how the last mile to your door works?",
  "is_ai_generated": true,
  "package_folder": "Published/2026-12-23_BB-20261223-056_why-packages-fly-through-memphis",
- "published": null
+ "published": {
+  "instagram": {
+   "status": "published",
+   "url": "https://www.instagram.com/reel/DhTB9SdNLtW/",
+   "external_id": "18044678930888898",
+   "pinned_comment_id": "18047290391896781"
+  },
+  "tiktok": {
+   "status": "published",
+   "url": "https://www.tiktok.com/@bonusbraincell/video/7722533205349305613",
+   "external_id": "7722533205349305613"
+  },
+  "youtube": {
+   "status": "published",
+   "url": "https://www.youtube.com/watch?v=FU0JIaI1rPk",
+   "external_id": "FU0JIaI1rPk",
+   "youtube_playlist": "pending_rob"
+  },
+  "published_at_et": "2026-12-23 ~11:35",
+  "vidiq_post_id": "cde1c10f-07d9-4b1c-905e-56b667bf058d"
+ }
 }
